@@ -44,7 +44,9 @@ object ApiClient {
 }
 
 object ApiClientConfig {
-        private const val ConfigURL = "https://vungles.com/api/test/" // BASE 请求配置文件地址 见说明文档
+        // 2026-12: vungles.com 引导地址已失效（返回"站点建设中"页），切换到 Xboard 面板的引导配置
+        private const val ConfigURL = "https://tunnel.kunmetis.io/api/" // BASE 请求配置文件地址 见说明文档
+//    private const val ConfigURL = "https://vungles.com/api/test/" // 旧地址（已失效）
 //    private const val ConfigURL = "https://uuvpn.oss-cn-hongkong.aliyuncs.com/api/test/" // BASE 请求配置文件地址 见说明文档
     //这个链接主要是为了配置转化，一般有的订阅地址被墙之后国内无法访问，这里就是了防止被墙，使用我们的香港服务器进行顶级域名防护
     //const val ConfigNodeURL = "https://api.xxxx.com/api/parseyamlclash.php?target=clashmeta&url=" //通过香港服务器转接一次Clash转化的订阅地址

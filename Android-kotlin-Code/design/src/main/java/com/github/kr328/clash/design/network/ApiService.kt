@@ -369,9 +369,9 @@ data class PlanData (
     @SerializedName("transfer_enable") val transfer_enable : Long?,
     @SerializedName("name") val name : String,
     @SerializedName("speed_limit") val speed_limit : Long?,
-    @SerializedName("show") val show : Int?,
+    @SerializedName("show") val show : Any?, // Xboard 新版返回 boolean、旧版 int，字段未使用，Any 兼容两者
     @SerializedName("sort") val sort : Int?,
-    @SerializedName("renew") val renew : Int?,
+    @SerializedName("renew") val renew : Any?, // 同 show：新版 Xboard 返回 boolean
     @SerializedName("content") val content : String,
     @SerializedName("month_price") val month_price : Long?,
     @SerializedName("quarter_price") val quarter_price : Long?,
