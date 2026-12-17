@@ -140,3 +140,13 @@ app.*.symbols
 !/dev/ci/**/Gemfile.lock
 !.vscode/settings.json
 /Android-kotlin-Code/core/.cxx
+
+# Signing/credential material: local-only by policy, never commit (LinkVPN, 2026-12)
+*.jks
+*.keystore
+androidjks/
+signing.properties
+key.properties
+local.properties
+.env
+.env.*
