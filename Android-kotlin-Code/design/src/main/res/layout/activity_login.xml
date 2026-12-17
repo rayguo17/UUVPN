@@ -14,9 +14,9 @@
     <!-- Logo Image -->
     <ImageView
         android:id="@+id/login_logoImage"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:src="@drawable/appstore"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:src="@drawable/linkvpn_logo"
         android:layout_marginBottom="16dp" />
 
     <!-- Welcome Text -->

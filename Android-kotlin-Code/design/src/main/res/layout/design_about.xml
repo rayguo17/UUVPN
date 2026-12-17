@@ -13,7 +13,12 @@
         android:orientation="horizontal"
         android:padding="@dimen/dialog_padding">
 
-        <!-- 品牌 logo 待新素材：暂以纯文字展示（原 ic_clash 为上游 Clash 官方 logo，已移除） -->
+        <!-- 品牌重塑：About logo 换为 LinkVPN「盾环」标志（原 ic_clash 上游 logo 已删） -->
+        <ImageView
+            android:layout_width="@dimen/about_icon_size"
+            android:layout_height="@dimen/about_icon_size"
+            android:src="@drawable/linkvpn_about_logo" />
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
