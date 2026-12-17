@@ -504,10 +504,7 @@ class MainActivity : BaseActivity<MainDesign>() {
             //create(Profile.Type.Url, "VPN")
             withProfile{
                 println(">>>>>>>>>${subData}")
-                //https://hongxingdl.com/hxvip?token=bc2f2839ccc608f34d6a6fc90b6e7f15
-                //https://hongxingdl.com/api/v1/client/subscribe?token=bc2f2839ccc608f34d6a6fc90b6e7f15
-                //"https://api.0009.uk/api/v1/client/subscribe?token=5652e3eec20c553047dbe3fcf8754090"
-                if (subData?.subscribe_url != null && subData?.plan?.name != null  && subData?.plan?.id != null) {
+                if (subData?.subscribe_url != null && subData?.plan?.name != null && subData?.plan?.id != null) {
                     var suburl = subData?.subscribe_url ?: ""
                     var encodeURL = java.net.URLEncoder.encode(suburl, "utf-8")
                     encodeURL =  encodeURL.replace("?","%3F")

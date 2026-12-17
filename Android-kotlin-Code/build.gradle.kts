@@ -63,7 +63,7 @@ subprojects {
             if (!isApp) {
                 consumerProguardFiles("consumer-rules.pro")
             } else {
-                setProperty("archivesBaseName", "UUVPN-$versionName")
+                setProperty("archivesBaseName", "LinkVPN-$versionName")
             }
         }
 
@@ -89,8 +89,8 @@ subprojects {
 
                 buildConfigField("boolean", "PREMIUM", "Boolean.parseBoolean(\"false\")")
 
-                resValue("string", "launch_name", "UUVPN")
-                resValue("string", "application_name", "UUVPN")
+                resValue("string", "launch_name", "LinkVPN")
+                resValue("string", "application_name", "LinkVPN")
 
                 if (isApp) {
                     applicationIdSuffix = ".alpha"
@@ -104,8 +104,8 @@ subprojects {
 
                 buildConfigField("boolean", "PREMIUM", "Boolean.parseBoolean(\"false\")")
 
-                resValue("string", "launch_name", "UUVPN")//@string/launch_name_meta
-                resValue("string", "application_name", "UUVPN")//@string/application_name_meta
+                resValue("string", "launch_name", "LinkVPN")//@string/launch_name_meta
+                resValue("string", "application_name", "LinkVPN")//@string/application_name_meta
 
                 if (isApp) {
                    // applicationIdSuffix = ".meta"
@@ -130,7 +130,8 @@ subprojects {
                         keystore.inputStream().use(this::load)
                     }
 
-                    storeFile = rootProject.file("release.keystore")
+                    // keystore.path 支持仓库外路径（轮换窗口启用新密钥时使用）；缺省仍为仓内相对路径
+                    storeFile = rootProject.file(prop.getProperty("keystore.path") ?: "release.keystore")
                     storePassword = prop.getProperty("keystore.password")!!
                     keyAlias = prop.getProperty("key.alias")!!
                     keyPassword = prop.getProperty("key.password")!!

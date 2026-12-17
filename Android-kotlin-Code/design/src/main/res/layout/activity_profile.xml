@@ -269,19 +269,7 @@
         </androidx.cardview.widget.CardView>
 
 
-        <ImageView
-            android:layout_width="match_parent"
-            android:layout_height="90dp"
-            android:focusable="true"
-            android:src="@drawable/profile_buy"
-            android:layout_margin="4dp"
-            android:layout_gravity="center_horizontal"
-            android:textSize="16sp"
-            android:clickable="true"
-            android:textColor="@color/black"
-            android:onClick="@{() -> self.request(Request.OpenBuyPlan)}"
-
-            android:layout_marginBottom="16dp" />
+        <!-- 品牌重塑：旧 UUVPN 会员促销条(profile_buy)已移除；购买套餐入口保留于本页其他按钮(OpenBuyPlan) -->
 
 
         <!-- Other sections -->

@@ -13,11 +13,7 @@
         android:orientation="horizontal"
         android:padding="@dimen/dialog_padding">
 
-        <View
-            android:layout_width="@dimen/about_icon_size"
-            android:layout_height="@dimen/about_icon_size"
-            android:background="@drawable/ic_clash" />
-
+        <!-- 品牌 logo 待新素材：暂以纯文字展示（原 ic_clash 为上游 Clash 官方 logo，已移除） -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

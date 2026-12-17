@@ -22,7 +22,7 @@ object ApiClient {
         get() {
             val url = PreferenceManager.baseURL
             return if (url.isNullOrEmpty()) {
-                "https://vungles.com/" // Default fallback URL to prevent crash
+                "https://tunnel.kunmetis.io/" // Default fallback URL to prevent crash
             } else {
                 if (!url.startsWith("http://") && !url.startsWith("https://")) {
                     "https://$url"
