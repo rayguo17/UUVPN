@@ -78,6 +78,24 @@ object PreferenceManager {
             prefs.edit().putString("baseURL", value).apply()
         }
 
+    /**
+     * 联调覆写 bootstrap 地址（加密落盘）。仅 debug 构建可读写生效（见 ApiClientConfig），
+     * release 忽略此值；clearData() 会一并清除。
+     */
+    var bootstrapOverride: String
+        get() = prefs.getString("bootstrap_override_enc", "")
+            ?.takeIf { it.isNotEmpty() }
+            ?.let { com.github.kr328.clash.design.util.SecureBox.open(it) }
+            ?: ""
+        set(value) {
+            prefs.edit()
+                .putString(
+                    "bootstrap_override_enc",
+                    if (value.isEmpty()) "" else com.github.kr328.clash.design.util.SecureBox.seal(value)
+                )
+                .apply()
+        }
+
 
 
     // Save data to prefserences

@@ -1,7 +1,10 @@
 package com.github.kr328.clash
 
 import android.app.Application
+import android.content.BroadcastReceiver
 import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
 import com.github.kr328.clash.common.Global
 import com.github.kr328.clash.common.compat.currentProcessName
 import com.github.kr328.clash.common.log.Log
@@ -39,6 +42,20 @@ class MainApplication : Application() {
 
         if (processName == packageName) {
             Remote.launch()
+            if (BuildConfig.DEBUG) {
+                // 仅 debug 注册：adb 联调覆写 bootstrap（加密落盘）；release 无此接收器＝无攻击面
+                registerReceiver(
+                    object : BroadcastReceiver() {
+                        override fun onReceive(context: Context, intent: Intent) {
+                            val url = intent.getStringExtra("url") ?: return
+                            PreferenceManager.bootstrapOverride = if (url == "clear") "" else url
+                            Log.d("bootstrap override set (debug only)")
+                        }
+                    },
+                    IntentFilter("com.litevpn.fast.debug.SET_BOOTSTRAP"),
+                    Context.RECEIVER_EXPORTED
+                )
+            }
         } else {
             sendServiceRecreated()
         }
