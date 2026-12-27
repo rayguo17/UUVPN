@@ -103,7 +103,9 @@ tasks.getByName("clean", type = Delete::class) {
 android {
     buildTypes {
         getByName("release") {
-            signingConfig = signingConfigs.getByName("debug")
+            // 上线前一次性轮换：正式包用自有 release 密钥（signing.properties 仓外密钥路径）；
+            // 未配置 signing.properties 的克隆回退 debug，避免构建失败
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
         getByName("debug") {
             signingConfig = signingConfigs.getByName("debug")
