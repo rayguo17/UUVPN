@@ -9,10 +9,16 @@ import com.github.kr328.clash.common.Global
 import com.github.kr328.clash.common.compat.currentProcessName
 import com.github.kr328.clash.common.log.Log
 import com.github.kr328.clash.design.PreferenceManager
+import com.github.kr328.clash.design.util.V1Config
 import com.github.kr328.clash.remote.Remote
+import com.github.kr328.clash.service.model.Profile
 import com.github.kr328.clash.service.util.PreferenceManagerServer
 import com.github.kr328.clash.service.util.sendServiceRecreated
 import com.github.kr328.clash.util.clashDir
+import com.github.kr328.clash.util.withProfile
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException
@@ -47,12 +53,40 @@ class MainApplication : Application() {
                 registerReceiver(
                     object : BroadcastReceiver() {
                         override fun onReceive(context: Context, intent: Intent) {
-                            val url = intent.getStringExtra("url") ?: return
-                            PreferenceManager.bootstrapOverride = if (url == "clear") "" else url
-                            Log.d("bootstrap override set (debug only)")
+                            when (intent.action) {
+                                "com.litevpn.fast.debug.SET_BOOTSTRAP" -> {
+                                    val url = intent.getStringExtra("url") ?: return
+                                    PreferenceManager.bootstrapOverride = if (url == "clear") "" else url
+                                    intent.getStringExtra("cfg_key")?.let { PreferenceManager.v1CfgKey = it }
+                                    intent.getStringExtra("tel_key")?.let { PreferenceManager.v1TelKey = it }
+                                    Log.d("bootstrap override set (debug only)")
+                                }
+                                "com.litevpn.fast.debug.V1_IMPORT" -> {
+                                    CoroutineScope(Dispatchers.IO).launch {
+                                        runCatching {
+                                            val manifest = V1Config.fetchManifest()
+                                            val yaml = V1Config.buildYaml(manifest)
+                                            val f = File(context.clashDir, "v1-sg.yaml")
+                                            f.parentFile?.mkdirs()
+                                            f.writeText(yaml)
+                                            withProfile {
+                                                queryAll().forEach { delete(it.uuid) }
+                                                val uuid = create(Profile.Type.File, "LinkVPN-SG-v1")
+                                                patch(uuid, "LinkVPN-SG-v1", f.absolutePath, 0)
+                                                commit(uuid, null)
+                                                setActive(queryAll().first { it.uuid == uuid })
+                                            }
+                                            Log.d("V1 profile imported+active")
+                                        }.onFailure { Log.e("V1 import failed: ${it.message}") }
+                                    }
+                                }
+                            }
                         }
                     },
-                    IntentFilter("com.litevpn.fast.debug.SET_BOOTSTRAP"),
+                    IntentFilter().apply {
+                        addAction("com.litevpn.fast.debug.SET_BOOTSTRAP")
+                        addAction("com.litevpn.fast.debug.V1_IMPORT")
+                    },
                     Context.RECEIVER_EXPORTED
                 )
             }

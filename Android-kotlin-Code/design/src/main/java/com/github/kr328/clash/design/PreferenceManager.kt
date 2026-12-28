@@ -96,6 +96,30 @@ object PreferenceManager {
                 .apply()
         }
 
+    /** v1 配置通道 HMAC 密钥（加密落盘；debug 广播注入，release 不注入） */
+    var v1CfgKey: String
+        get() = prefs.getString("v1_cfg_key_enc", "")
+            ?.takeIf { it.isNotEmpty() }
+            ?.let { com.github.kr328.clash.design.util.SecureBox.open(it) }
+            ?: ""
+        set(value) {
+            prefs.edit()
+                .putString("v1_cfg_key_enc", if (value.isEmpty()) "" else com.github.kr328.clash.design.util.SecureBox.seal(value))
+                .apply()
+        }
+
+    /** v1 遥测 HMAC 密钥（加密落盘；同上） */
+    var v1TelKey: String
+        get() = prefs.getString("v1_tel_key_enc", "")
+            ?.takeIf { it.isNotEmpty() }
+            ?.let { com.github.kr328.clash.design.util.SecureBox.open(it) }
+            ?: ""
+        set(value) {
+            prefs.edit()
+                .putString("v1_tel_key_enc", if (value.isEmpty()) "" else com.github.kr328.clash.design.util.SecureBox.seal(value))
+                .apply()
+        }
+
 
 
     // Save data to prefserences
