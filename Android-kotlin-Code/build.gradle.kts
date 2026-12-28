@@ -111,6 +111,21 @@ subprojects {
                    // applicationIdSuffix = ".meta"
                 }
             }
+
+            // 缅甸真机网络验证测试包（协议参数清单 §6：独立包名/中性名称/与正式包隔离）
+            create("nettest") {
+                dimension = flavorDimensionList[0]
+                versionNameSuffix = ".NT"
+
+                buildConfigField("boolean", "PREMIUM", "Boolean.parseBoolean(\"false\")")
+
+                resValue("string", "launch_name", "NetProbe")
+                resValue("string", "application_name", "NetProbe")
+
+                if (isApp) {
+                    applicationIdSuffix = ".nettest"
+                }
+            }
         }
 
         sourceSets {
@@ -118,6 +133,9 @@ subprojects {
                 java.srcDirs("src/foss/java")
             }
             getByName("alpha") {
+                java.srcDirs("src/foss/java")
+            }
+            getByName("nettest") {
                 java.srcDirs("src/foss/java")
             }
         }

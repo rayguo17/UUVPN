@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- nettest flavor：中性名称覆盖（§6 通知栏/桌面不显示敏感名称）；覆盖 service/design 库同名 string -->
+<resources>
+    <string name="clash_service_status_channel">NetProbe Status</string>
+    <string name="clash_meta_for_android">NetProbe</string>
+</resources>
