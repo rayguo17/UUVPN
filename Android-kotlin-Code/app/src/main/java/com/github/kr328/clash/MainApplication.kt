@@ -65,6 +65,9 @@ class MainApplication : Application() {
                                     CoroutineScope(Dispatchers.IO).launch {
                                         runCatching {
                                             val manifest = V1Config.fetchManifest()
+                                            // v2 门禁：旧 pbk（gen_configs 解析器 bug）全部作废，仅接受 version>=2
+                                            val ver = manifest.optInt("version", 1)
+                                            check(ver >= 2) { "manifest v$ver: pbk deprecated, await v2" }
                                             val yaml = V1Config.buildYaml(manifest)
                                             val f = File(context.clashDir, "v1-sg.yaml")
                                             f.parentFile?.mkdirs()
