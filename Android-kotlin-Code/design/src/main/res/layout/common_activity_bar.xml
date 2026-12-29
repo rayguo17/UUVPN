@@ -16,8 +16,8 @@
         android:background="?attr/selectableItemBackgroundBorderless"
         android:clickable="true"
         android:contentDescription="@string/close"
-        app:tint="@color/white"
-        android:textColor="@color/white"
+        app:tint="@color/lv_text_primary"
+        android:textColor="@color/lv_text_primary"
         android:focusable="true"
         android:paddingHorizontal="@dimen/toolbar_image_action_padding"
         android:src="@drawable/ic_baseline_arrow_back" />
@@ -28,6 +28,6 @@
         android:layout_height="wrap_content"
         android:ellipsize="end"
         android:maxLines="1"
-        android:textColor="@android:color/white"
+        android:textColor="@color/lv_text_primary"
         android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6" />
 </LinearLayout>

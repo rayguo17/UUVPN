@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- 页面根背景单点换色：10+ 页面引用；lv_* day/night 自动双主题（原 #f5f5f5 深色下发白） -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
-<!--    <gradient-->
-<!--        android:startColor="#2f2152"-->
-<!--    android:endColor="#1c0d53"-->
-<!--    android:angle="270"/>-->
-
     <gradient
-        android:startColor="#f5f5f5"
-        android:endColor="#f5f5f5"
-        android:angle="0"/>
-
+        android:startColor="@color/lv_bg_gradient_end"
+        android:endColor="@color/lv_bg"
+        android:angle="270"/>
 </shape>

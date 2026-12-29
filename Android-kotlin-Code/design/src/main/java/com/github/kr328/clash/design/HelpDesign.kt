@@ -7,7 +7,7 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.Toast
 import androidx.core.content.ContextCompat.getSystemService
 import com.github.kr328.clash.design.MainDesign.Request
-import com.github.kr328.clash.design.databinding.DesignSettingsCommonBinding
+import com.github.kr328.clash.design.databinding.DesignHelpBinding
 import com.github.kr328.clash.design.preference.NullableTextAdapter
 import com.github.kr328.clash.design.preference.TextAdapter
 import com.github.kr328.clash.design.preference.category
@@ -38,7 +38,7 @@ class HelpDesign(
     context: Context,
     openLink: (Uri) -> Unit,
 ) : Design<HelpDesign.Request>(context) {
-    private val binding = DesignSettingsCommonBinding
+    private val binding = DesignHelpBinding
         .inflate(context.layoutInflater, context.root, false)
 
     enum class Request {

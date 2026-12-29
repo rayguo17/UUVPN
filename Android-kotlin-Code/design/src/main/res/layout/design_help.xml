@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable
+            name="surface"
+            type="com.github.kr328.clash.design.ui.Surface" />
+    </data>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/gradient_background"
+        android:paddingStart="@{surface.insets.start}"
+        android:paddingEnd="@{surface.insets.end}">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="16dp">
+
+            <!-- 工单标题 -->
+            <EditText
+                android:id="@+id/gondan_subText"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:hint="请输入工单标题"
+                android:padding="12dp"
+                android:textColor="@color/lv_text_primary"
+                android:textColorHint="@color/lv_text_muted"
+                android:background="@drawable/rounded_edittext"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:drawableTint="@color/lv_text_muted"
+                android:drawablePadding="10dp"
+                android:maxLines="6"
+                android:inputType="textMultiLine"
+                android:textSize="14sp"
+                android:gravity="top|start"
+                android:layout_marginBottom="8dp" />
+
+            <!-- 工单内容 -->
+            <EditText
+                android:id="@+id/gondan_subContent"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:hint="请输入工单内容"
+                android:textSize="14sp"
+                android:drawablePadding="10dp"
+                android:textColorHint="@color/lv_text_muted"
+                android:drawableTint="@color/lv_text_muted"
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:maxLines="16"
+                android:gravity="top|start"
+                android:textColor="@color/lv_text_primary"
+                android:background="@drawable/rounded_edittext"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/gongdan_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="提  交"
+                android:backgroundTint="@color/lv_blue"
+                android:textColor="@color/lv_on_accent"
+                android:layout_marginBottom="16dp" />
+
+            <com.github.kr328.clash.design.view.ObservableScrollView
+                android:id="@+id/scroll_root"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:scrollbars="none">
+
+                <FrameLayout
+                    android:id="@+id/content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@{(float) surface.insets.top + @dimen/toolbar_height}"
+                    android:paddingBottom="@{surface.insets.bottom}" />
+            </com.github.kr328.clash.design.view.ObservableScrollView>
+        </LinearLayout>
+
+        <com.github.kr328.clash.design.view.ActivityBarLayout
+            android:id="@+id/activity_bar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="@{surface.insets.top}"
+            android:paddingEnd="@dimen/item_tailing_margin">
+
+            <include layout="@layout/common_activity_bar" />
+        </com.github.kr328.clash.design.view.ActivityBarLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

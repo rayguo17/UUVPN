@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-
+<!-- 顶栏单点换色（设计师 review §4）：lv_* 为 day/night 限定色，双主题自动切换 -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
     <gradient
-        android:startColor="#93e379"
-        android:endColor="#45b160"
+        android:startColor="@color/lv_bg_gradient_end"
+        android:endColor="@color/lv_bg"
         android:angle="0"/>
 </shape>
