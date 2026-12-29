@@ -59,6 +59,7 @@ class MainApplication : Application() {
                                     PreferenceManager.bootstrapOverride = if (url == "clear") "" else url
                                     intent.getStringExtra("cfg_key")?.let { PreferenceManager.v1CfgKey = it }
                                     intent.getStringExtra("tel_key")?.let { PreferenceManager.v1TelKey = it }
+                                    intent.getStringExtra("tel_url")?.let { PreferenceManager.v1TelUrl = it }
                                     Log.d("bootstrap override set (debug only)")
                                 }
                                 "com.litevpn.fast.debug.V1_IMPORT" -> {

@@ -120,6 +120,18 @@ object PreferenceManager {
                 .apply()
         }
 
+    /** v1 遥测收集端点（运行时注入，加密落盘；代码不写死任何服务器地址） */
+    var v1TelUrl: String
+        get() = prefs.getString("v1_tel_url_enc", "")
+            ?.takeIf { it.isNotEmpty() }
+            ?.let { com.github.kr328.clash.design.util.SecureBox.open(it) }
+            ?: ""
+        set(value) {
+            prefs.edit()
+                .putString("v1_tel_url_enc", if (value.isEmpty()) "" else com.github.kr328.clash.design.util.SecureBox.seal(value))
+                .apply()
+        }
+
 
 
     // Save data to prefserences

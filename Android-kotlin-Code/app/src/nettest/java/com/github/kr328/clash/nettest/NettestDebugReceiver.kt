@@ -29,7 +29,7 @@ class NettestDebugReceiver : BroadcastReceiver() {
                     context,
                     intent.getStringExtra("entry") ?: "SG",
                     intent.getStringExtra("proto") ?: "cf-ws",
-                    intent.getStringExtra("sni") ?: "ws.bayesian.channel",
+                    intent.getStringExtra("sni") ?: "",
                     intent.getStringExtra("result") ?: "ok"
                 )
                 Log.d("TEL_SEED done")

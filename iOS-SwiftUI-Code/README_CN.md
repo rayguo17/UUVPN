@@ -95,7 +95,7 @@ public let configURL = "https://api.gooapis.com/api/vpnconfig.php"
   "telegramurl": "https://t.me/fastlink",
   "kefuurl": "https://gooapis.com/fastlink/",
   "websiteURL": "https://gooapis.com/fastlink/",
-  "crisptoken": "5546c6ea-4b1e-41bc-80e4-4b6648cbca76",
+  "crisptoken": "REMOVED-LEGACY-CRISP-TOKEN",
   "banners": [
     "https://image.gooapis.com/api/images/12-11-56.png",
     "https://image.gooapis.com/api/images/12-44-57.png",

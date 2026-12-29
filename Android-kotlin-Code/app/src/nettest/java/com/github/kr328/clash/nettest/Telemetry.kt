@@ -90,6 +90,8 @@ object Telemetry {
      */
     fun upload(context: Context): String? {
         val key = PreferenceManager.v1TelKey.takeIf { it.isNotEmpty() } ?: return null
+        // 端点运行时注入（debug SET_BOOTSTRAP tel_url）；代码不写死服务器地址
+        val endpoint = PreferenceManager.v1TelUrl.takeIf { it.isNotEmpty() } ?: return null
         val pending = dir(context).listFiles()?.filter { it.name.endsWith(".jsonl") }?.sortedBy { it.name }
             ?: return null
         if (pending.isEmpty()) return null
@@ -99,7 +101,7 @@ object Telemetry {
         mac.init(javax.crypto.spec.SecretKeySpec(key.toByteArray(Charsets.UTF_8), "HmacSHA256"))
         val sig = mac.doFinal((ts + "\n" + body).toByteArray(Charsets.UTF_8)).joinToString("") { "%02x".format(it) }
         val req = okhttp3.Request.Builder()
-            .url("https://t.bayesian.channel/v1/collect")
+            .url(endpoint)
             .header("X-LV-Ts", ts)
             .header("X-LV-Sig", sig)
             .header("User-Agent", "okhttp/4.12.0")

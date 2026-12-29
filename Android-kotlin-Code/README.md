@@ -58,7 +58,7 @@ Please read 服务器配置+Kotlin-Android 文档教程.docx
   "telegramurl": "https://t.me/fastlink",
   "kefuurl": "https://gooapis.com/fastlink/",
   "websiteURL": "https://gooapis.com/fastlink/",
-  "crisptoken": "5546c6ea-4b1e-41bc-80e4-4b6648cbca76",
+  "crisptoken": "REMOVED-LEGACY-CRISP-TOKEN",
   "banners": [
     "https://image.gooapis.com/api/images/12-11-56.png",
     "https://image.gooapis.com/api/images/12-44-57.png",
@@ -118,7 +118,7 @@ Tinkl123
 
 ### 8. **crisptoken**
    - **描述**：一个唯一的令牌，通常用于身份验证或授权。
-   - **示例值**：`5546c6ea-4b1e-41bc-80e4-4b6648cbca76`
+   - **示例值**：`REMOVED-LEGACY-CRISP-TOKEN`
    - **用途**：令牌用于验证请求的合法性，防止未经授权的访问。可能用于 API 请求中传递身份信息。
 
 ### 9. **banners**
