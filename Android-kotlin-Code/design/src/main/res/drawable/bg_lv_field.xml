@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_lv_field.xml — 登录输入框底（selector：聚焦 青描边 + 亮底；默认 灰描边） -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/lv_field_bg_focus" />
+            <corners android:radius="@dimen/lv_input_radius" />
+            <stroke android:width="1.5dp" android:color="@color/lv_field_border_focus" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/lv_field_bg" />
+            <corners android:radius="@dimen/lv_input_radius" />
+            <stroke android:width="1dp" android:color="@color/lv_field_border" />
+        </shape>
+    </item>
+</selector>

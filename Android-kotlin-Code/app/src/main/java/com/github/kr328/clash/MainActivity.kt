@@ -211,15 +211,18 @@ class MainActivity : BaseActivity<MainDesign>() {
                             MainDesign.Request.OpenSettingsKEFU ->
                                 startActivity(PlansActivity::class.intent)
 
-                            MainDesign.Request.OpenModeDirect ->
-
-                                 withClash {
-                                    PreferenceManager.modeName =  TunnelState.Mode.Direct.name
-                                    val override = queryOverride(Clash.OverrideSlot.Session)
-                                     override.mode = TunnelState.Mode.Direct
-                                    patchOverride(Clash.OverrideSlot.Session, override)
-
+                            MainDesign.Request.OpenModeDirect -> withClash {
+                                CoroutineScope(Dispatchers.Main).launch {
+                                    PreferenceManager.modeName = TunnelState.Mode.Direct.name
+                                    LoadingDialog.show(this@MainActivity, getString(R.string.linkvpn_switching))
+                                    withClash {
+                                        val o = queryOverride(Clash.OverrideSlot.Session)
+                                        o.mode = TunnelState.Mode.Direct
+                                        patchOverride(Clash.OverrideSlot.Session, o)
+                                    }
+                                    startServer()
                                 }
+                            }
 
                             MainDesign.Request.OpenModeGlobal ->  withClash {
                                 CoroutineScope(Dispatchers.Main).launch {
@@ -689,11 +692,11 @@ class MainActivity : BaseActivity<MainDesign>() {
                     // Query the current mode
                     val override = queryOverride(Clash.OverrideSlot.Session)
 
-                    // Toggle between Rule and Global modes
-                    if (PreferenceManager.modeName == TunnelState.Mode.Global.name){
-                        override.mode = TunnelState.Mode.Global
-                    }else{
-                        override.mode = TunnelState.Mode.Rule //第一次默认使用智能 模式连接
+                    // 尊重用户选择的三种模式（修复：Direct 曾被回写成 Rule）
+                    when (PreferenceManager.modeName) {
+                        TunnelState.Mode.Global.name -> override.mode = TunnelState.Mode.Global
+                        TunnelState.Mode.Direct.name -> override.mode = TunnelState.Mode.Direct
+                        else -> override.mode = TunnelState.Mode.Rule //第一次默认使用智能模式连接
                     }
                     // Apply the new mode`
                     patchOverride(Clash.OverrideSlot.Session, override)

@@ -261,9 +261,9 @@ class MainDesign(context: Context) : Design<MainDesign.Request>(context) ,PopupM
             val tabLayout = binding.tabLayout
             // 创建图片资源列表
            /* val imageList = listOf(
-                R.drawable.ad_banner,
-                R.drawable.ad_banner2,
-                R.drawable.ad_banner3
+                R.drawable.linkvpn_banner_placeholder_1,
+                R.drawable.linkvpn_banner_placeholder_2,
+                R.drawable.linkvpn_banner_placeholder_3
             )*/
 
             val imageList = PreferenceManager.getConfigFromPreferences(context)?.banners
@@ -282,6 +282,13 @@ class MainDesign(context: Context) : Design<MainDesign.Request>(context) ,PopupM
                 TabLayoutMediator(tabLayout, viewPager2) { tab, position ->
                     // Tab 的自定义逻辑可以放在这里
                 }.attach()
+            } else {
+                // 服务器未下发 banners 时的品牌兜底图（设计师 v2 物料）
+                val fallback = (1..3).map {
+                    "android.resource://${context.packageName}/drawable/linkvpn_banner_placeholder_$it"
+                }
+                viewPager2.adapter = ImageSliderImagesAdapter(fallback) { }
+                TabLayoutMediator(tabLayout, viewPager2) { _, _ -> }.attach()
             }
 
             val uncheckedColor = ColorStateList(

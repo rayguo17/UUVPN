@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <application>
         <!-- debug-only：供 V1_IMPORT 接收器以 content:// source 导入本地 yaml（release 无此组件） -->
         <provider
@@ -11,5 +12,30 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/debug_files" />
         </provider>
+        <!-- debug-only：UI 回归截图可 am start 直达（release 保持 exported=false） -->
+        <activity
+            android:name="com.github.kr328.clash.SettingsActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
+        <activity
+            android:name="com.github.kr328.clash.AppSettingsActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
+        <activity
+            android:name="com.github.kr328.clash.NetworkSettingsActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
+        <activity
+            android:name="com.github.kr328.clash.OverrideSettingsActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
+        <activity
+            android:name="com.github.kr328.clash.MetaFeatureSettingsActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
+        <activity
+            android:name="com.github.kr328.clash.ProxyActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
     </application>
 </manifest>

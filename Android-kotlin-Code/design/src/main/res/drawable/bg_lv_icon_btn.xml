@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_lv_icon_btn.xml — 顶栏 36dp 圆钮底（ripple + 圆形软底） -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/lv_chip_bg_pressed">
+    <item android:id="@android:id/mask">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/lv_chip_bg" />
+        </shape>
+    </item>
+</ripple>

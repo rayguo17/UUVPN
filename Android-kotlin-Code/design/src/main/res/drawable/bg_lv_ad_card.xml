@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_lv_ad_card.xml — 底部广告卡（120dp 高、圆角16、品牌渐变） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="0"
+        android:startColor="@color/lv_ad_start"
+        android:endColor="@color/lv_ad_end"
+        android:type="linear" />
+    <corners android:radius="@dimen/lv_banner_radius" />
+    <stroke android:width="1dp" android:color="@color/lv_stroke" />
+</shape>

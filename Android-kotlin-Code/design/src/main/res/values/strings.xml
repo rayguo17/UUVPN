@@ -339,4 +339,29 @@
     <string name="force_dns_mapping">Force DNS Mapping</string>
     <string name="parse_pure_ip">Parse Pure IP</string>
     <string name="override_destination">Override Destination</string>
+
+    <!-- LinkVPN v2 redesign (designer key list) -->
+    <string name="linkvpn_tap_to_connect">Tap to connect</string>
+    <string name="linkvpn_tap_to_disconnect">Tap to disconnect</string>
+    <string name="linkvpn_connecting">Connecting…</string>
+    <string name="linkvpn_connecting_time">Encrypted · %1$s</string>
+    <string name="linkvpn_tap_to_protect">Tap the button to start protection</string>
+    <string name="linkvpn_upload">Upload</string>
+    <string name="linkvpn_download">Download</string>
+    <string name="linkvpn_current_node">Current node</string>
+    <string name="linkvpn_subscription">Subscription</string>
+    <string name="linkvpn_no_subscription">No subscription yet</string>
+    <string name="linkvpn_go_subscribe">Subscribe</string>
+    <string name="linkvpn_route_mode">Routing mode</string>
+    <string name="linkvpn_ad">Ad</string>
+    <string name="linkvpn_welcome">Welcome to LinkVPN</string>
+    <string name="linkvpn_login_sub">Global acceleration. Free trial on sign-up.</string>
+    <string name="linkvpn_agree_prefix">I have read and agree to</string>
+    <string name="linkvpn_privacy">Privacy Policy</string>
+    <string name="linkvpn_terms">Terms of Service</string>
+    <string name="linkvpn_login">Sign in</string>
+    <string name="linkvpn_no_account">New here?</string>
+    <string name="linkvpn_register_now">Create account</string>
+    <string name="linkvpn_footer">© 2026 · LinkVPN</string>
+    <string name="linkvpn_switching">Switching…</string>
 </resources>

@@ -21,4 +21,26 @@
     <color name="lv_selected_bg">#2E3BA8FF</color>
     <color name="lv_selected_text">#8FD0FF</color>
     <color name="color_main_bg">#070D1B</color>
+    <color name="lv_stroke_strong">#24FFFFFF</color>
+    <color name="lv_selected_stroke">#473BA8FF</color>
+    <color name="lv_icon">#A9B9D9</color>
+    <color name="lv_node_icon_bg">#263BA8FF</color>
+    <color name="lv_link">#6FB8FF</color>
+    <color name="lv_on_accent">#04122A</color>
+    <color name="lv_chip_bg">#0FFFFFFF</color>
+    <color name="lv_chip_bg_pressed">#1CFFFFFF</color>
+    <color name="lv_seg_bg">#0CFFFFFF</color>
+    <color name="lv_field_bg">#0DFFFFFF</color>
+    <color name="lv_field_bg_focus">#12FFFFFF</color>
+    <color name="lv_field_border">#17FFFFFF</color>
+    <color name="lv_field_border_focus">#9958B8FF</color>
+    <color name="lv_checkbox_border">#47FFFFFF</color>
+    <color name="lv_ad_start">#16233F</color>
+    <color name="lv_ad_end">#0F1A31</color>
+    <color name="lv_ad_tag_bg">#52000000</color>
+    <color name="lv_status_dot">#3EE8C5</color>
+    <color name="lv_ring_c1">#3EE8C5</color>
+    <color name="lv_ring_c3">#4A7CFF</color>
+    <color name="lv_danger">#FF6B7A</color>
+    <color name="lv_danger_bg">#21FF6B7A</color>           <!-- 危险色底 13% -->
 </resources>
