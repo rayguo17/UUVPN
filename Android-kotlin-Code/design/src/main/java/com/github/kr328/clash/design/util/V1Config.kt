@@ -85,6 +85,7 @@ object V1Config {
     network: ws
     tls: true
     servername: ${cf.getString("sni")}
+    alpn: [http/1.1]
     ws-opts:
       path: ${cf.getString("path")}
       headers:
@@ -94,6 +95,7 @@ object V1Config {
     server: $host
     port: ${hy.getInt("port")}
     password: ${hy.getString("password")}
+    sni: ${hy.optString("sni", cf.getString("domain"))}
     obfs: ${hy.getString("obfs")}
     obfs-password: ${hy.getString("obfsPassword")}
     skip-cert-verify: ${hy.getBoolean("insecure")}
