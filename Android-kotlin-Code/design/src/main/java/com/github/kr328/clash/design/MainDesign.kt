@@ -83,47 +83,74 @@ class MainDesign(context: Context) : Design<MainDesign.Request>(context) ,PopupM
     }
 
     suspend fun setClashRunning(running: Boolean) {
-        withContext(Dispatchers.Main) {
-            binding.clashRunning = running
-            if (running){
-                binding.connectionButton.setAnimation("51a05581.json")
-                binding.serverSelection.visibility = View.VISIBLE
+        setConnState(if (running) ConnState.ON else ConnState.OFF)
+    }
 
-//                withContext(Dispatchers.Main){
-//                    LoadingDialog.hide()
-//                }
-                binding.trafficStats.visibility = View.VISIBLE
-//                binding.modeImg1.visibility = View.VISIBLE
-//                binding.modeImg2.visibility = View.VISIBLE
-//                binding.menuView.visibility = View.VISIBLE
-                binding.connectionButtonText.setText("点击断开")
-                binding.connectionButton.loop(false)
-                binding.connectionButtonText.setTextColor(ContextCompat.getColor(context, R.color.white))
-            }else{
-                binding.trafficStats.visibility = View.GONE
-                binding.connectionButton.setAnimation("1d2a0fe5.json")
-                binding.connectionButton.loop(true)
-                binding.serverSelection.visibility = View.GONE
-                binding.connectionButtonText.setText("点击连接")
-                binding.connectionButtonText.setTextColor(ContextCompat.getColor(context,R.color.black))
-//                binding.modeImg1.visibility = View.GONE
-//                binding.modeImg2.visibility = View.GONE
-//                binding.menuView.visibility = View.GONE
+    enum class ConnState { OFF, CONNECTING, ON }
+
+    suspend fun setConnState(state: ConnState) {
+        withContext(Dispatchers.Main) {
+            val on = state == ConnState.ON
+            binding.clashRunning = on
+            binding.connectionButton.state = when (state) {
+                ConnState.OFF -> com.github.kr328.clash.design.view.ConnectionRingView.RingState.OFF
+                ConnState.CONNECTING -> com.github.kr328.clash.design.view.ConnectionRingView.RingState.CONNECTING
+                ConnState.ON -> com.github.kr328.clash.design.view.ConnectionRingView.RingState.ON
             }
+            binding.connectionButtonText.setText(
+                when (state) {
+                    ConnState.ON -> R.string.linkvpn_tap_to_disconnect
+                    ConnState.CONNECTING -> R.string.linkvpn_connecting
+                    ConnState.OFF -> R.string.linkvpn_tap_to_connect
+                }
+            )
+            val ink = ContextCompat.getColor(
+                context,
+                when (state) {
+                    ConnState.ON -> R.color.lv_connected
+                    ConnState.CONNECTING -> R.color.lv_selected_text
+                    ConnState.OFF -> R.color.lv_text_secondary
+                }
+            )
+            binding.connectionButtonText.setTextColor(ink)
+            binding.connectionIcon.imageTintList = android.content.res.ColorStateList.valueOf(ink)
+            binding.connectionButton.isClickable = state != ConnState.CONNECTING
+            binding.connectionButton.isEnabled = state != ConnState.CONNECTING
+            binding.statusSub = when (state) {
+                ConnState.ON -> context.getString(R.string.linkvpn_connecting_time, "")
+                ConnState.CONNECTING -> context.getString(R.string.linkvpn_connecting)
+                ConnState.OFF -> context.getString(R.string.linkvpn_tap_to_protect)
+            }
+            // 节点卡常驻（设计师 v2）；速率卡仅已连接
+            binding.serverSelection.visibility = View.VISIBLE
+            binding.trafficStats.visibility = if (on) View.VISIBLE else View.GONE
+        }
+    }
+
+    suspend fun setSubscriptionEmpty(empty: Boolean) {
+        withContext(Dispatchers.Main) {
+            binding.serverSelection.visibility = if (empty) View.GONE else View.VISIBLE
+            binding.serverSelectionEmpty.visibility = if (empty) View.VISIBLE else View.GONE
+        }
+    }
+
+    suspend fun setStatusSub(text: String) {
+        withContext(Dispatchers.Main) {
+            binding.statusSub = text
         }
     }
 
 
     suspend fun setUploadedSeep(value: Long){
         withContext(Dispatchers.Main) {
-            binding.uploadedseed = value.trafficUpload()
+            binding.uploadedseed = value.trafficUpload() + "/s"
         }
     }
 
 
     suspend fun setDownloadedSeep(value: Long){
         withContext(Dispatchers.Main) {
-            binding.downloadseed = value.trafficDownload()
+            binding.downloadseed = value.trafficDownload() + "/s"
         }
     }
 
@@ -141,22 +168,22 @@ class MainDesign(context: Context) : Design<MainDesign.Request>(context) ,PopupM
                 TunnelState.Mode.Rule -> context.getString(R.string.rule_mode)
                 else -> context.getString(R.string.rule_mode)
             }
-
-            when (mode) {
-//                TunnelState.Mode.Direct -> {
-//                    binding.modeSelectionbutton1.backgroundTintList =  ColorStateList.valueOf(Color.parseColor("#2b9a45"))
-//                }
-//                TunnelState.Mode.Global -> binding.modeSelectionbutton2.backgroundTintList =  ColorStateList.valueOf(Color.parseColor("#2b9a45"))
-//                TunnelState.Mode.Rule -> binding.modeSelectionbutton3.backgroundTintList =  ColorStateList.valueOf(Color.parseColor("#2b9a45"))
-//                else -> binding.modeSelectionbutton3.backgroundTintList =  ColorStateList.valueOf(Color.parseColor("#2b9a45"))
-
-                TunnelState.Mode.Direct -> binding.selectnodeName =  context.getString(R.string.direct_mode)
-                TunnelState.Mode.Global -> binding.selectnodeName =  context.getString(R.string.global_mode)
-                TunnelState.Mode.Rule -> binding.selectnodeName =  context.getString(R.string.rule_mode)
-                else -> binding.selectnodeName =  context.getString(R.string.direct_mode)
+            // 三段控件选中态（不再覆盖节点名）
+            val selBg = ContextCompat.getColor(context, R.color.lv_selected_bg)
+            val selInk = ContextCompat.getColor(context, R.color.lv_selected_text)
+            val idleInk = ContextCompat.getColor(context, R.color.lv_text_secondary)
+            val buttons = listOf(
+                binding.modeSegRule to TunnelState.Mode.Rule,
+                binding.modeSegGlobal to TunnelState.Mode.Global,
+                binding.modeSegDirect to TunnelState.Mode.Direct
+            )
+            for ((b, m) in buttons) {
+                val sel = m == mode
+                b.backgroundTintList = android.content.res.ColorStateList.valueOf(
+                    if (sel) selBg else android.graphics.Color.TRANSPARENT
+                )
+                b.setTextColor(if (sel) selInk else idleInk)
             }
-
-
         }
     }
 
@@ -266,7 +293,10 @@ class MainDesign(context: Context) : Design<MainDesign.Request>(context) ,PopupM
                 R.drawable.linkvpn_banner_placeholder_3
             )*/
 
+            // 服务器下发 banners 优先；过滤旧作者遗留 CDN（gooapis），空则品牌兜底图
             val imageList = PreferenceManager.getConfigFromPreferences(context)?.banners
+                ?.filterNot { it.contains("gooapis") }
+                ?.takeIf { it.isNotEmpty() }
 
             //binding.menuView.text = PreferenceManager.modeName
             // 设置适配器

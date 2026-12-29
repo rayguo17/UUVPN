@@ -86,29 +86,29 @@
     <dimen name="logcat_padding_horizontal">12dp</dimen>
 
     <!-- LinkVPN 品牌 v2（设计师 token） -->
-    <dimen name="lv_page_h_margin">20dp</dimen>
+    <dimen name="lv_page_h_margin">16dp</dimen>
     <dimen name="lv_card_gap">12dp</dimen>
     <dimen name="lv_toolbar_h">52dp</dimen>
     <dimen name="lv_card_radius">16dp</dimen>
     <dimen name="lv_input_radius">14dp</dimen>
     <dimen name="lv_btn_radius">15dp</dimen>
-    <dimen name="lv_ring_size">208dp</dimen>
-    <dimen name="lv_ring_width">12dp</dimen>
+    <dimen name="lv_ring_size">184dp</dimen>
+    <dimen name="lv_ring_width">11dp</dimen>
     <dimen name="lv_node_icon">40dp</dimen>
     <dimen name="lv_top_btn">36dp</dimen>
     <dimen name="lv_segment_h">36dp</dimen>
     <dimen name="lv_segment_radius">10dp</dimen>
-    <dimen name="lv_banner_h">120dp</dimen>
+    <dimen name="lv_banner_h">108dp</dimen>
     <dimen name="lv_input_h">52dp</dimen>
-    <dimen name="lv_logo">26dp</dimen>
+    <dimen name="lv_logo">24dp</dimen>
     <dimen name="lv_card_pad_v">13dp</dimen>
     <dimen name="lv_card_pad_h">15dp</dimen>
     <dimen name="lv_banner_radius">16dp</dimen>
-    <dimen name="lv_brand_name">17sp</dimen>
+    <dimen name="lv_brand_name">16sp</dimen>
     <dimen name="lv_top_btn_icon">18dp</dimen>
-    <dimen name="lv_ring_icon">46dp</dimen>
-    <dimen name="lv_ring_label">14sp</dimen>
-    <dimen name="lv_status_title">22sp</dimen>
+    <dimen name="lv_ring_icon">42dp</dimen>
+    <dimen name="lv_ring_label">13sp</dimen>
+    <dimen name="lv_status_title">21sp</dimen>
     <dimen name="lv_status_sub">13sp</dimen>
     <dimen name="lv_status_dot">8dp</dimen>
     <dimen name="lv_node_icon_glyph">20dp</dimen>
@@ -122,8 +122,8 @@
     <dimen name="lv_segment_padding">4dp</dimen>
     <dimen name="lv_segment_text">13sp</dimen>
     <dimen name="lv_ad_tag">10sp</dimen>
-    <dimen name="lv_login_pad_h">24dp</dimen>
-    <dimen name="lv_login_logo">92dp</dimen>
+    <dimen name="lv_login_pad_h">20dp</dimen>
+    <dimen name="lv_login_logo">80dp</dimen>
     <dimen name="lv_login_title">22sp</dimen>
     <dimen name="lv_login_sub">13sp</dimen>
     <dimen name="lv_input_pad_h">14dp</dimen>
@@ -135,4 +135,6 @@
     <dimen name="lv_checkbox_radius">5dp</dimen>
     <dimen name="lv_agree_text">12sp</dimen>
     <dimen name="lv_footer_text">11sp</dimen>
+    <dimen name="lv_content_max_width">400dp</dimen>
+    <dimen name="lv_hero_margin_top">8dp</dimen>
 </resources>

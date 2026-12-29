@@ -178,8 +178,20 @@ class MainActivity : BaseActivity<MainDesign>() {
                         when (it) {
                             Event.ActivityStart,
                             Event.ServiceRecreated,
-                            Event.ClashStop, Event.ClashStart,
-                            Event.ProfileLoaded, Event.ProfileChanged -> design.fetch()
+                            Event.ProfileLoaded, Event.ProfileChanged -> {
+                                connectingSince = 0L
+                                design.fetch()
+                            }
+                            Event.ClashStart -> {
+                                connectingSince = 0L
+                                connectedSince = System.currentTimeMillis()
+                                design.fetch()
+                            }
+                            Event.ClashStop -> {
+                                connectingSince = 0L
+                                connectedSince = 0L
+                                design.fetch()
+                            }
                             else -> Unit
                         }
                     }
@@ -188,8 +200,14 @@ class MainActivity : BaseActivity<MainDesign>() {
                             MainDesign.Request.ToggleStatus -> {
                                 if (clashRunning)
                                     stopClashService()
-                                else
-                                    design.startClash()
+                                else {
+                                    // 三态：立即 CONNECTING（禁重复点），ClashStart/Stop/15s 超时收敛
+                                    connectingSince = System.currentTimeMillis()
+                                    kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch {
+                                        design.setConnState(MainDesign.ConnState.CONNECTING)
+                                        design.startClash()
+                                    }
+                                }
                             }
                             MainDesign.Request.OpenProxy ->
                                 startActivity(ProxyActivity::class.intent)
@@ -272,9 +290,22 @@ class MainActivity : BaseActivity<MainDesign>() {
                             }
                         }
                     }
-                    if (clashRunning) {
-                        ticker.onReceive {
+                    ticker.onReceive {
+                        if (clashRunning) {
                             design.fetchTraffic()
+                            if (connectedSince > 0) {
+                                val sec = (System.currentTimeMillis() - connectedSince) / 1000
+                                design.setStatusSub(
+                                    getString(R.string.linkvpn_connecting_time, String.format("%02d:%02d", sec / 60, sec % 60))
+                                )
+                            }
+                        }
+                        // CONNECTING 15s 超时兜底（授权取消/服务无响应）
+                        if (connectingSince > 0 && !clashRunning &&
+                            System.currentTimeMillis() - connectingSince > 15_000
+                        ) {
+                            connectingSince = 0L
+                            design.setConnState(MainDesign.ConnState.OFF)
                         }
                     }
                 }
@@ -460,17 +491,19 @@ class MainActivity : BaseActivity<MainDesign>() {
         withProfile {
             setProfileName(queryActive()?.name)
             setSelectNodeName(PreferenceManager.selectnodeName )
+            setSubscriptionEmpty(queryAll().isEmpty())
         }
     }
 
-    //查询上传速度和下载速度
+    // CONNECTING 起始时间戳（0=非连接中）；ClashStart/Stop 事件与 15s 超时清零
+    private var connectingSince = 0L
+    private var connectedSince = 0L
+
+    //查询上传速度和下载速度（实时秒速；累计量另由 forwarded 承载）
     private suspend fun MainDesign.fetchTraffic() {
         withClash {
-
-//            setForwarded(queryTrafficTotal())
-
-            setUploadedSeep(queryTrafficTotal())
-            setDownloadedSeep(queryTrafficTotal())
+            setUploadedSeep(queryTrafficNow())
+            setDownloadedSeep(queryTrafficNow())
         }
     }
 

@@ -48,6 +48,7 @@
             android:name=".MainActivity"
             android:configChanges="uiMode"
             android:exported="true"
+            android:screenOrientation="portrait"
             android:label="@string/launch_name"
             android:launchMode="singleTop" >
             <intent-filter>
@@ -183,6 +184,7 @@
             android:name=".ProfileActivity"
             android:configChanges="uiMode"
             android:exported="false"
+            android:screenOrientation="portrait"
             android:label="设置中心"
             />
 
@@ -190,6 +192,7 @@
             android:name=".LoginActivity"
             android:configChanges="uiMode"
             android:exported="false"
+            android:screenOrientation="portrait"
              />
 
         <activity

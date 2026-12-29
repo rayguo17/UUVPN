@@ -37,5 +37,9 @@
             android:name="com.github.kr328.clash.ProxyActivity"
             android:exported="true"
             tools:replace="android:exported" />
+        <activity
+            android:name="com.github.kr328.clash.LoginActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
     </application>
 </manifest>
