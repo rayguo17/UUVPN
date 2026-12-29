@@ -7,4 +7,10 @@
             <certificates src="user" />
         </trust-anchors>
     </base-config>
+    <!-- loopback-only cleartext: on-device profile import / regression harness
+         (http://127.0.0.1 via adb reverse). No real-network cleartext allowed. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
 </network-security-config>
