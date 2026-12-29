@@ -6,6 +6,7 @@ import android.telephony.TelephonyManager
 import androidx.core.content.FileProvider
 import com.github.kr328.clash.design.PreferenceManager
 import com.github.kr328.clash.util.clashDir
+import okhttp3.MediaType.Companion.toMediaTypeOrNull
 import org.json.JSONObject
 import java.io.File
 import java.text.SimpleDateFormat
@@ -112,8 +113,6 @@ object Telemetry {
                 return text
             }
     }
-
-    private fun String.toMediaTypeOrNull(): okhttp3.MediaType? = okhttp3.MediaType.parse(this)
 
     /** 一键清除所有痕迹：配置/prefs/缓存/遥测（geo 文件下次启动自动重解） */
     fun wipe(context: Context) {
