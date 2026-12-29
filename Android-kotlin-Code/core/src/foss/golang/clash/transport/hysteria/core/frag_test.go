@@ -20,13 +20,11 @@ func Test_fragUDPMessage(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 1,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 				100,
@@ -34,13 +32,11 @@ func Test_fragUDPMessage(t *testing.T) {
 			[]udpMessage{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 1,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 			},
@@ -50,13 +46,11 @@ func Test_fragUDPMessage(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 1,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 				22,
@@ -64,24 +58,20 @@ func Test_fragUDPMessage(t *testing.T) {
 			[]udpMessage{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 2,
-					DataLen:   4,
 					Data:      []byte("hell"),
 				},
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    1,
 					FragCount: 2,
-					DataLen:   1,
 					Data:      []byte("o"),
 				},
 			},
@@ -91,13 +81,11 @@ func Test_fragUDPMessage(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 1,
-					DataLen:   20,
 					Data:      []byte("wow wow wow lol lmao"),
 				},
 				23,
@@ -105,46 +93,38 @@ func Test_fragUDPMessage(t *testing.T) {
 			[]udpMessage{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 4,
-					DataLen:   5,
 					Data:      []byte("wow w"),
 				},
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    1,
 					FragCount: 4,
-					DataLen:   5,
 					Data:      []byte("ow wo"),
 				},
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    2,
 					FragCount: 4,
-					DataLen:   5,
 					Data:      []byte("w lol"),
 				},
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    3,
 					FragCount: 4,
-					DataLen:   5,
 					Data:      []byte(" lmao"),
 				},
 			},
@@ -174,25 +154,21 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     123,
 					FragID:    0,
 					FragCount: 1,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 			},
 			&udpMessage{
 				SessionID: 123,
-				HostLen:   4,
 				Host:      "test",
 				Port:      123,
 				MsgID:     123,
 				FragID:    0,
 				FragCount: 1,
-				DataLen:   5,
 				Data:      []byte("hello"),
 			},
 		},
@@ -201,13 +177,11 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     666,
 					FragID:    0,
 					FragCount: 3,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 			},
@@ -218,13 +192,11 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     666,
 					FragID:    1,
 					FragCount: 3,
-					DataLen:   8,
 					Data:      []byte(" shitty "),
 				},
 			},
@@ -235,25 +207,21 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     666,
 					FragID:    2,
 					FragCount: 3,
-					DataLen:   7,
 					Data:      []byte("world!!"),
 				},
 			},
 			&udpMessage{
 				SessionID: 123,
-				HostLen:   4,
 				Host:      "test",
 				Port:      123,
 				MsgID:     666,
 				FragID:    0,
 				FragCount: 1,
-				DataLen:   20,
 				Data:      []byte("hello shitty world!!"),
 			},
 		},
@@ -262,13 +230,11 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     777,
 					FragID:    0,
 					FragCount: 2,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 			},
@@ -279,13 +245,11 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     778,
 					FragID:    1,
 					FragCount: 2,
-					DataLen:   5,
 					Data:      []byte(" moto"),
 				},
 			},
@@ -296,13 +260,11 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     777,
 					FragID:    1,
 					FragCount: 2,
-					DataLen:   5,
 					Data:      []byte(" moto"),
 				},
 			},
@@ -313,25 +275,21 @@ func Test_defragger_Feed(t *testing.T) {
 			args{
 				udpMessage{
 					SessionID: 123,
-					HostLen:   4,
 					Host:      "test",
 					Port:      123,
 					MsgID:     777,
 					FragID:    0,
 					FragCount: 2,
-					DataLen:   5,
 					Data:      []byte("hello"),
 				},
 			},
 			&udpMessage{
 				SessionID: 123,
-				HostLen:   4,
 				Host:      "test",
 				Port:      123,
 				MsgID:     777,
 				FragID:    0,
 				FragCount: 1,
-				DataLen:   10,
 				Data:      []byte("hello moto"),
 			},
 		},
@@ -342,5 +300,20 @@ func Test_defragger_Feed(t *testing.T) {
 				t.Errorf("Feed() = %v, want %v", got, tt.want)
 			}
 		})
+	}
+}
+
+func Test_defragger_FeedFragCountChange(t *testing.T) {
+	var d defragger
+	if got := d.Feed(udpMessage{MsgID: 0, FragID: 0, FragCount: 2, Data: []byte("ab")}); got != nil {
+		t.Fatalf("unexpected early reassembly: %v", got)
+	}
+	got := d.Feed(udpMessage{MsgID: 0, FragID: 1, FragCount: 2, Data: []byte("cd")})
+	if got == nil || string(got.Data) != "abcd" {
+		t.Fatalf("got %v, want abcd", got)
+	}
+	d.Feed(udpMessage{MsgID: 7, FragID: 0, FragCount: 2, Data: []byte("1")})
+	if got := d.Feed(udpMessage{MsgID: 7, FragID: 3, FragCount: 4, Data: []byte("4")}); got != nil {
+		t.Fatalf("expected nil on mismatched FragCount reset, got %v", got)
 	}
 }

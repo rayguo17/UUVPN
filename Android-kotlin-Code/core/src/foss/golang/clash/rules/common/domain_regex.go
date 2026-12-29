@@ -2,12 +2,13 @@ package common
 
 import (
 	C "github.com/metacubex/mihomo/constant"
+	"strings"
 
 	"github.com/dlclark/regexp2"
 )
 
 type DomainRegex struct {
-	*Base
+	Base
 	regex   *regexp2.Regexp
 	adapter string
 }
@@ -16,8 +17,8 @@ func (dr *DomainRegex) RuleType() C.RuleType {
 	return C.DomainRegex
 }
 
-func (dr *DomainRegex) Match(metadata *C.Metadata) (bool, string) {
-	domain := metadata.RuleHost()
+func (dr *DomainRegex) Match(metadata *C.Metadata, helper C.RuleMatchHelper) (bool, string) {
+	domain := strings.ToLower(metadata.RuleHost())
 	match, _ := dr.regex.MatchString(domain)
 	return match, dr.adapter
 }
@@ -36,10 +37,10 @@ func NewDomainRegex(regex string, adapter string) (*DomainRegex, error) {
 		return nil, err
 	}
 	return &DomainRegex{
-		Base:    &Base{},
+		Base:    Base{},
 		regex:   r,
 		adapter: adapter,
 	}, nil
 }
 
-//var _ C.Rule = (*DomainRegex)(nil)
+var _ C.Rule = (*DomainRegex)(nil)
