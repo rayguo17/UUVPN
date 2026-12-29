@@ -23,7 +23,8 @@ object ApiClient {
         get() {
             val url = PreferenceManager.baseURL
             return if (url.isNullOrEmpty()) {
-                "https://tunnel.kunmetis.io/" // Default fallback URL to prevent crash
+                // 构建期注入＋混淆的引导基址；未注入→空串→上层错误提示（无明文兜底域名）
+                com.github.kr328.clash.design.util.Bootstrap.decode(BuildConfig.BOOTSTRAP_BASE)
             } else {
                 if (!url.startsWith("http://") && !url.startsWith("https://")) {
                     "https://$url"
@@ -45,11 +46,9 @@ object ApiClient {
 }
 
 object ApiClientConfig {
-        // 2026-12: vungles.com 引导地址已失效（返回"站点建设中"页），切换到 Xboard 面板的引导配置
-        // TODO(轮换): 工程师给匿名新域名后替换默认值并做混淆(拆分/XOR)，消除明文常量（Geedge 静态分析头号目标）
-        private const val DefaultBootstrap = "https://tunnel.kunmetis.io/api/" // 现引导地址，本轮不变
-//    private const val ConfigURL = "https://vungles.com/api/test/" // 旧地址（已失效）
-//    private const val ConfigURL = "https://uuvpn.oss-cn-hongkong.aliyuncs.com/api/test/" // BASE 请求配置文件地址 见说明文档
+        // 引导地址构建期自 bootstrap.properties（仓外）注入＋XOR/Base64 混淆；代码无明文域名
+        private val DefaultBootstrap: String
+            get() = com.github.kr328.clash.design.util.Bootstrap.decode(BuildConfig.BOOTSTRAP_API)
 
         /** debug 构建允许加密覆写（联调/测试包）；release 恒用默认，覆写值不生效 */
         val configURL: String

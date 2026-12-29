@@ -1,7 +1,31 @@
+import java.util.Properties
+import java.security.MessageDigest
+import java.util.Base64 as JBase64
+
 plugins {
     kotlin("android")
     kotlin("kapt")
     id("com.android.library")
+}
+
+// 引导地址构建期注入（bootstrap.properties，仓外 600/gitignore）＋XOR+Base64 混淆：
+// 代码仓与 APK 字符串表均无明文服务器域名（DPI 静态分析防护）；缺省文件→空串→运行时错误提示而非崩溃
+android {
+    defaultConfig {
+        val props = Properties()
+        val bp = rootProject.file("bootstrap.properties")
+        if (bp.exists()) bp.inputStream().use { props.load(it) }
+        fun enc(v: String): String {
+            if (v.isEmpty()) return ""
+            val key = MessageDigest.getInstance("SHA-256")
+                .digest("linkvpn-bootstrap-v1".toByteArray()).copyOf(16)
+            val b = v.toByteArray()
+            val x = ByteArray(b.size) { i -> (b[i].toInt() xor key[i % 16].toInt()).toByte() }
+            return JBase64.getEncoder().encodeToString(x)
+        }
+        buildConfigField("String", "BOOTSTRAP_API", "\"${enc(props.getProperty("bootstrap.api", ""))}\"")
+        buildConfigField("String", "BOOTSTRAP_BASE", "\"${enc(props.getProperty("bootstrap.base", ""))}\"")
+    }
 }
 
 dependencies {
