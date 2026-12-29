@@ -3,7 +3,7 @@
     <application>
         <!-- debug-only：供 V1_IMPORT 接收器以 content:// source 导入本地 yaml（release 无此组件） -->
         <provider
-            android:name="androidx.core.content.FileProvider"
+            android:name="com.github.kr328.clash.DebugFileProvider"
             android:authorities="${applicationId}.debugfiles"
             android:exported="false"
             android:grantUriPermissions="true">
