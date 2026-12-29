@@ -11,5 +11,13 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/telemetry_paths" />
         </provider>
+        <!-- debug-only 遥测 upload 回归触发器（release 代码内 return） -->
+        <receiver
+            android:name="com.github.kr328.clash.nettest.NettestDebugReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.litevpn.fast.debug.TEL_UPLOAD" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>
