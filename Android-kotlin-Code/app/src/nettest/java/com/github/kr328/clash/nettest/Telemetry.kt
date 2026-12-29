@@ -72,7 +72,7 @@ object Telemetry {
 
     /** 最新一份 JSONL 的分享 Intent；无数据返回 null */
     fun exportIntent(context: Context): Intent? {
-        val latest = dir(context).listFiles()?.filter { it.name.endsWith(".jsonl") }?.maxByOrNull { it.lastModified() }
+        val latest = dir(context).listFiles()?.filter { it.name.contains(".jsonl") }?.maxByOrNull { it.lastModified() }
             ?: return null
         val uri = FileProvider.getUriForFile(context, "${context.packageName}.telemetry", latest)
         return Intent(Intent.ACTION_SEND).apply {
@@ -81,6 +81,39 @@ object Telemetry {
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }
     }
+
+    /**
+     * HMAC 上报到收集端点（X-LV-Ts/X-LV-Sig=HMAC(ts+"\n"+body)）。
+     * UA 必须 okhttp：CF BIC 拦非浏览器 UA（python-urllib 实测 403/1010）。
+     * 成功后文件改名 .jsonl.up 防重复上报；密钥未注入（release/未联调）返回 null。
+     */
+    fun upload(context: Context): String? {
+        val key = PreferenceManager.v1TelKey.takeIf { it.isNotEmpty() } ?: return null
+        val pending = dir(context).listFiles()?.filter { it.name.endsWith(".jsonl") }?.sortedBy { it.name }
+            ?: return null
+        if (pending.isEmpty()) return null
+        val body = pending.joinToString("") { it.readText() }
+        val ts = (System.currentTimeMillis() / 1000).toString()
+        val mac = javax.crypto.Mac.getInstance("HmacSHA256")
+        mac.init(javax.crypto.spec.SecretKeySpec(key.toByteArray(Charsets.UTF_8), "HmacSHA256"))
+        val sig = mac.doFinal((ts + "\n" + body).toByteArray(Charsets.UTF_8)).joinToString("") { "%02x".format(it) }
+        val req = okhttp3.Request.Builder()
+            .url("https://t.bayesian.channel/v1/collect")
+            .header("X-LV-Ts", ts)
+            .header("X-LV-Sig", sig)
+            .header("User-Agent", "okhttp/4.12.0")
+            .post(okhttp3.RequestBody.create("application/x-ndjson".toMediaTypeOrNull(), body))
+            .build()
+        okhttp3.OkHttpClient.Builder().callTimeout(30, java.util.concurrent.TimeUnit.SECONDS).build()
+            .newCall(req).execute().use { resp ->
+                val text = resp.body?.string() ?: ""
+                if (!resp.isSuccessful) error("telemetry upload HTTP ${resp.code}: $text")
+                pending.forEach { it.renameTo(File(it.parentFile, it.name + ".up")) }
+                return text
+            }
+    }
+
+    private fun String.toMediaTypeOrNull(): okhttp3.MediaType? = okhttp3.MediaType.parse(this)
 
     /** 一键清除所有痕迹：配置/prefs/缓存/遥测（geo 文件下次启动自动重解） */
     fun wipe(context: Context) {
