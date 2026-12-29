@@ -20,7 +20,7 @@
     <color name="transparent">#20FFFFFF</color>
 
     <color name="color_navi">#2f2152</color>
-    <color name="color_main_bg">#2a2a2a</color>
+    <!-- color_main_bg 已移入 colors_brand.xml day/night（品牌底色） -->
 
     <!-- 定义点击时的颜色 -->
     <color name="colorPressed">#FFCCCCCC</color> <!-- 灰色点击效果 -->

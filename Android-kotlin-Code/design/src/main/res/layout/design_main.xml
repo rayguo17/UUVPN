@@ -692,18 +692,5 @@
                -->
             </LinearLayout>
         </ScrollView>
-
-        <RelativeLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_gravity="bottom"
-            >
-
-            <!-- 在底部绘制弧形渐变 -->
-            <com.github.kr328.clash.design.view.BottomArcGradientView
-                android:layout_width="match_parent"
-                android:layout_height="50dp" />
-
-        </RelativeLayout>
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
 </layout>

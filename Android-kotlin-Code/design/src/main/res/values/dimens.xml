@@ -84,4 +84,21 @@
     <!-- Logcat Design -->
     <dimen name="logcat_padding_vertical">12dp</dimen>
     <dimen name="logcat_padding_horizontal">12dp</dimen>
+
+    <!-- LinkVPN 品牌 v2（设计师 token） -->
+    <dimen name="lv_page_h_margin">20dp</dimen>
+    <dimen name="lv_card_gap">12dp</dimen>
+    <dimen name="lv_toolbar_h">52dp</dimen>
+    <dimen name="lv_card_radius">16dp</dimen>
+    <dimen name="lv_input_radius">14dp</dimen>
+    <dimen name="lv_btn_radius">15dp</dimen>
+    <dimen name="lv_ring_size">208dp</dimen>
+    <dimen name="lv_ring_width">12dp</dimen>
+    <dimen name="lv_node_icon">40dp</dimen>
+    <dimen name="lv_top_btn">36dp</dimen>
+    <dimen name="lv_segment_h">36dp</dimen>
+    <dimen name="lv_segment_radius">10dp</dimen>
+    <dimen name="lv_banner_h">120dp</dimen>
+    <dimen name="lv_input_h">52dp</dimen>
+    <dimen name="lv_logo">26dp</dimen>
 </resources>

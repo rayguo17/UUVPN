@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LinkVPN 品牌 token（设计师 v2，light/day 值）；night 见 values-night/colors.xml -->
+<resources>
+    <color name="lv_bg">#F5F9FF</color>
+    <color name="lv_bg_gradient_end">#E3EEFF</color>
+    <color name="lv_card">#FFFFFF</color>
+    <color name="lv_card_hover">#F2F6FD</color>
+    <color name="lv_stroke">#140E1B33</color>
+    <color name="lv_text_primary">#0E1B33</color>
+    <color name="lv_text_secondary">#5B6C8C</color>
+    <color name="lv_text_muted">#8A99B8</color>
+    <color name="lv_blue">#2F7BF6</color>
+    <color name="lv_cyan">#0E9BB5</color><!-- light 变体推导值，待设计师确认 -->
+    <color name="lv_connected">#0B9C82</color>
+    <color name="lv_grad_start">#39D2FF</color>
+    <color name="lv_grad_end">#2F7BF6</color>
+    <color name="lv_ring_idle_start">#DEE8F7</color>
+    <color name="lv_ring_idle_end">#C6D4EB</color>
+    <color name="lv_ring_core_start">#FFFFFF</color>
+    <color name="lv_ring_core_end">#EEF4FD</color>
+    <color name="lv_selected_bg">#1F2F7BF6</color>
+    <color name="lv_selected_text">#1E66D0</color>
+    <color name="color_main_bg">#F5F9FF</color>
+</resources>
