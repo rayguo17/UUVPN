@@ -18,7 +18,18 @@ esac
 APK=$(find "app/build/outputs/apk/$fl/$bt" -name '*universal*.apk' | head -1)
 OUT="${APK%.apk}-16k.apk"
 "$ANDROID_HOME/build-tools/34.0.0/zipalign" -f -p 4 "$APK" "$OUT"
-# zipalign 在签名后做会破坏 v2 签名 → 重签（debug 密钥；release 用 ~/keys/linkvpn/signing.properties）
-"$ANDROID_HOME/build-tools/34.0.0/apksigner" sign --ks "$HOME/.android/debug.keystore" \
-  --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey "$OUT"
+# zipalign 在签名后做会破坏 v2 签名 → 重签；release 必须用 release 密钥（signing.properties），
+# 否则最终包落 debug 证书（曾发生：-16k release 包 CN=Android Debug）
+if [[ "$VARIANT" == *Release ]]; then
+  KS=$(grep '^keystore.path=' signing.properties | cut -d= -f2-)
+  KP=$(grep '^keystore.password=' signing.properties | cut -d= -f2-)
+  AL=$(grep '^key.alias=' signing.properties | cut -d= -f2-)
+  KP2=$(grep '^key.password=' signing.properties | cut -d= -f2-)
+  case "$KS" in /*) ;; *) KS="$PWD/$KS" ;; esac
+  "$ANDROID_HOME/build-tools/34.0.0/apksigner" sign --ks "$KS" \
+    --ks-pass pass:"$KP" --ks-key-alias "$AL" --key-pass pass:"$KP2" "$OUT"
+else
+  "$ANDROID_HOME/build-tools/34.0.0/apksigner" sign --ks "$HOME/.android/debug.keystore" \
+    --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey "$OUT"
+fi
 "$ANDROID_HOME/build-tools/34.0.0/zipalign" -c -p 4 "$OUT" && echo "16KB ALIGNED OK: $OUT"
