@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"net/netip"
 	"strings"
 
 	"github.com/dlclark/regexp2"
@@ -22,6 +23,7 @@ var processors = []processor{
 	patchGeneral,
 	patchProfile,
 	patchDns,
+	sanitizeDnsFallbackIpCidr,
 	patchTun,
 	patchListeners,
 	patchProviders,
@@ -85,6 +87,40 @@ func patchDns(cfg *config.RawConfig, _ string) error {
 	}
 
 	return nil
+}
+
+// sanitizeDnsFallbackIpCidr normalizes bare IP entries in dns.fallback-filter.ipcidr
+// (e.g. "61.93.203.100" -> "61.93.203.100/32") so strict parsers accept panels that
+// emit CIDR lists without masks.
+func sanitizeDnsFallbackIpCidr(cfg *config.RawConfig, _ string) error {
+	for i, entry := range cfg.DNS.FallbackFilter.IPCIDR {
+		if normalized := normalizeIpCidr(entry); normalized != entry {
+			log.Infoln("Sanitize dns.fallback-filter.ipcidr[%d]: %s -> %s", i, entry, normalized)
+
+			cfg.DNS.FallbackFilter.IPCIDR[i] = normalized
+		}
+	}
+
+	return nil
+}
+
+func normalizeIpCidr(entry string) string {
+	s := strings.TrimSpace(entry)
+
+	if s == "" || strings.Contains(s, "/") {
+		return entry
+	}
+
+	addr, err := netip.ParseAddr(s)
+	if err != nil {
+		return entry
+	}
+
+	if addr.Is4() {
+		return s + "/32"
+	}
+
+	return s + "/128"
 }
 
 func patchTun(cfg *config.RawConfig, _ string) error {
