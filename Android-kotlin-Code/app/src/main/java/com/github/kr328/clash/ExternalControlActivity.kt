@@ -46,6 +46,9 @@ class ExternalControlActivity : Activity(), CoroutineScope by MainScope() {
                     startActivity(PropertiesActivity::class.intent.setUUID(uuid))
                     finish()
                 }
+                // keep activity alive until the async create/patch completes;
+                // finishing here (fall-through) killed the coroutine silently
+                return
             }
 
             Intents.ACTION_TOGGLE_CLASH -> if(Remote.broadcasts.clashRunning) {
