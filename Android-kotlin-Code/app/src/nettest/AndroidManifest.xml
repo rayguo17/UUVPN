@@ -17,6 +17,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="com.litevpn.fast.debug.TEL_UPLOAD" />
+                <action android:name="com.litevpn.fast.debug.TEL_SEED" />
             </intent-filter>
         </receiver>
     </application>

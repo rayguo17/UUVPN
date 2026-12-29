@@ -16,12 +16,24 @@ import kotlinx.coroutines.launch
 class NettestDebugReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         if (!com.github.kr328.clash.BuildConfig.DEBUG) return
-        if (intent.action != "com.litevpn.fast.debug.TEL_UPLOAD") return
-        CoroutineScope(Dispatchers.IO).launch {
-            runCatching {
-                val resp = Telemetry.upload(context)
-                Log.d("TEL_UPLOAD result: ${resp ?: "no pending/key"}")
-            }.onFailure { Log.e("TEL_UPLOAD failed: ${it.message}") }
+        when (intent.action) {
+            "com.litevpn.fast.debug.TEL_UPLOAD" -> CoroutineScope(Dispatchers.IO).launch {
+                runCatching {
+                    val resp = Telemetry.upload(context)
+                    Log.d("TEL_UPLOAD result: ${resp ?: "no pending/key"}")
+                }.onFailure { Log.e("TEL_UPLOAD failed: ${it.message}") }
+            }
+            // 回归 seed：以 App 自身 uid 写 jsonl（外部目录 FUSE 拒 shell/run-as）
+            "com.litevpn.fast.debug.TEL_SEED" -> {
+                Telemetry.record(
+                    context,
+                    intent.getStringExtra("entry") ?: "SG",
+                    intent.getStringExtra("proto") ?: "cf-ws",
+                    intent.getStringExtra("sni") ?: "ws.bayesian.channel",
+                    intent.getStringExtra("result") ?: "ok"
+                )
+                Log.d("TEL_SEED done")
+            }
         }
     }
 }
