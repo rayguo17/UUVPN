@@ -70,8 +70,12 @@ object V1Config {
     reality-opts:
       public-key: ${r.getString("pbk")}
       short-id: "${r.getJSONArray("sid").getString(0)}"
+      support-x25519mlkem768: true
 """
         return buildString {
+            // 端口段必填：bridge 启动读 socksaddr，缺则 Go panic "bad socksaddr"
+            // 不写 external-controller：App 自起控制监听（TunModule.listenHttp），profile 里写会冲突
+            append("mixed-port: 7890\nsocks-port: 7891\nallow-lan: false\nmode: rule\nlog-level: info\n")
             append("proxies:\n")
             append(reality("SG-R443", r0, uuids.getString(0)))
             append(reality("SG-R8443", r1, uuids.getString(1)))

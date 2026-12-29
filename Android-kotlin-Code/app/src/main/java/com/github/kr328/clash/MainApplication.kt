@@ -64,18 +64,31 @@ class MainApplication : Application() {
                                 "com.litevpn.fast.debug.V1_IMPORT" -> {
                                     CoroutineScope(Dispatchers.IO).launch {
                                         runCatching {
-                                            val manifest = V1Config.fetchManifest()
-                                            // v2 门禁：旧 pbk（gen_configs 解析器 bug）全部作废，仅接受 version>=2
-                                            val ver = manifest.optInt("version", 1)
-                                            check(ver >= 2) { "manifest v$ver: pbk deprecated, await v2" }
-                                            val yaml = V1Config.buildYaml(manifest)
+                                            // debug 二分用：yaml_path 指定本地 yaml 跳过拉取/生成
+                                            val yaml = intent.getStringExtra("yaml_path")?.let { File(it).readText() }
+                                                ?: run {
+                                                    val manifest = V1Config.fetchManifest()
+                                                    // v2 门禁：旧 pbk（gen_configs 解析器 bug）全部作废，仅接受 version>=2
+                                                    val ver = manifest.optInt("version", 1)
+                                                    check(ver >= 2) { "manifest v$ver: pbk deprecated, await v2" }
+                                                    V1Config.buildYaml(manifest)
+                                                }
                                             val f = File(context.clashDir, "v1-sg.yaml")
                                             f.parentFile?.mkdirs()
                                             f.writeText(yaml)
+                                            // source 必须 content://（enforceFieldValid 只认 https/http/content）
+                                            val src = androidx.core.content.FileProvider.getUriForFile(
+                                                context, "${context.packageName}.debugfiles", f
+                                            ).toString()
                                             withProfile {
                                                 queryAll().forEach { delete(it.uuid) }
                                                 val uuid = create(Profile.Type.File, "LinkVPN-SG-v1")
-                                                patch(uuid, "LinkVPN-SG-v1", f.absolutePath, 0)
+                                                // File 型：内容须先落 pending/<uuid>/config.yaml（同 service/document/Picker.kt）
+                                                File(context.filesDir, "pending/$uuid/config.yaml").apply {
+                                                    parentFile?.mkdirs()
+                                                    writeText(yaml)
+                                                }
+                                                patch(uuid, "LinkVPN-SG-v1", src, 0)
                                                 commit(uuid, null)
                                                 setActive(queryAll().first { it.uuid == uuid })
                                             }
