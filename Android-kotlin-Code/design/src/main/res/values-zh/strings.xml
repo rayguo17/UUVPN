@@ -278,4 +278,8 @@
     <string name="linkvpn_register_now">立即注册</string>
     <string name="linkvpn_footer">© 2026 · LinkVPN</string>
     <string name="linkvpn_switching">正在切换中…</string>
+    <string name="linkvpn_hint_email">请输入邮箱地址</string>
+    <string name="linkvpn_hint_password">请输入密码</string>
+    <string name="linkvpn_forgot">忘记密码？</string>
+    <string name="linkvpn_privacy_terms">《隐私政策》及《用户协议》</string>
 </resources>

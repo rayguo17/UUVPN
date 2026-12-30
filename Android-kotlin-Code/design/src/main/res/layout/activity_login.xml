@@ -1,4 +1,3 @@
-
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
@@ -17,7 +16,12 @@
     android:paddingVertical="16dp"
     android:background="@drawable/bg_lv_page">
 
-    <!-- Logo Image -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Logo：透明落底＋尺寸随桶 -->
     <ImageView
         android:id="@+id/login_logoImage"
         android:layout_width="@dimen/lv_login_logo"
@@ -25,165 +29,184 @@
         android:src="@drawable/linkvpn_logo"
         android:layout_marginBottom="16dp" />
 
-    <!-- Welcome Text -->
     <TextView
         android:id="@+id/login_welcomeText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="欢迎使用 LinkVPN"
-        android:textSize="20sp"
-        android:textColor="@color/black"
+        android:text="@string/linkvpn_welcome"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/lv_text_primary"
         android:layout_marginBottom="8dp" />
 
-    <!-- Subtext -->
     <TextView
         android:id="@+id/login_subText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="全球网络加速服务，注册即享免费试用"
-        android:textSize="14sp"
-        android:textColor="@color/gray"
+        android:text="@string/linkvpn_login_sub"
+        android:textSize="13sp"
+        android:textColor="@color/lv_text_secondary"
         android:layout_marginBottom="24dp" />
 
-    <!-- Email Input -->
     <EditText
         android:id="@+id/login_emailEditText"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="请输入邮箱地址"
+        android:layout_height="@dimen/lv_input_h"
+        android:hint="@string/linkvpn_hint_email"
         android:inputType="textEmailAddress"
         android:drawableStart="@drawable/mail_24px"
-        android:padding="12dp"
-        android:textColor="@color/black"
-        android:textColorHint="@color/gray"
-        android:background="@drawable/rounded_edittext"
-        android:paddingStart="12dp"
-        android:paddingEnd="12dp"
-        android:drawableTint="@color/gray"
+        android:paddingHorizontal="14dp"
+        android:textColor="@color/lv_text_primary"
+        android:textColorHint="@color/lv_text_muted"
+        android:background="@drawable/bg_lv_field"
+        android:drawableTint="@color/lv_text_muted"
         android:drawablePadding="10dp"
-        android:textSize="14sp"
-        android:layout_marginBottom="8dp" />
+        android:textSize="15sp"
+        android:maxLines="1"
+        android:layout_marginBottom="12dp" />
 
-    <!-- Password Input -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="8dp"
-        android:orientation="horizontal">
+        android:layout_marginBottom="12dp">
 
-    <EditText
-        android:id="@+id/login_passwordEditText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="请输入密码"
-        android:textSize="14sp"
-        android:drawablePadding="10dp"
-        android:textColorHint="@color/gray"
-        android:drawableTint="@color/gray"
-
-        android:drawableStart="@drawable/lock_24px"
-        android:inputType="textPassword"
-        android:padding="12dp"
-        android:paddingStart="12dp"
-        android:paddingEnd="12dp"
-
-        android:textColor="@color/black"
-        android:background="@drawable/rounded_edittext"
-         />
+        <EditText
+            android:id="@+id/login_passwordEditText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/lv_input_h"
+            android:hint="@string/linkvpn_hint_password"
+            android:textSize="15sp"
+            android:drawablePadding="10dp"
+            android:textColorHint="@color/lv_text_muted"
+            android:drawableTint="@color/lv_text_muted"
+            android:drawableStart="@drawable/lock_24px"
+            android:inputType="textPassword"
+            android:paddingHorizontal="14dp"
+            android:paddingEnd="48dp"
+            android:textColor="@color/lv_text_primary"
+            android:background="@drawable/bg_lv_field"
+            android:maxLines="1" />
 
         <ImageView
             android:id="@+id/togglePasswordVisibility"
             android:layout_width="44dp"
-            android:layout_height="wrap_content"
-            android:layout_marginRight="1dp"
-            android:layout_gravity="right"
+            android:layout_height="44dp"
+            android:layout_gravity="end|center_vertical"
             android:clickable="true"
-
             android:focusable="true"
             android:padding="12dp"
-            android:src="@drawable/ic_visibility_off_24px"/>
+            app:tint="@color/lv_text_muted"
+            android:src="@drawable/ic_visibility_off_24px" />
     </FrameLayout>
 
-    <!-- Forgot Password Text -->
     <Button
         android:id="@+id/login_forgotPassword"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="忘记密码？"
-        android:textSize="14sp"
-        android:textColor="@color/blue"
-android:visibility="gone"
+        android:minHeight="0dp"
+        android:minWidth="0dp"
+        android:text="@string/linkvpn_forgot"
+        android:textSize="13sp"
+        android:textAllCaps="false"
+        android:textColor="@color/lv_link"
+        android:visibility="gone"
         android:background="?android:attr/selectableItemBackground"
         android:layout_gravity="end"
         android:layout_marginBottom="16dp" />
 
-    <!-- Agreement Checkbox -->
+    <!-- 协议行：自绘 17dp 复选框 -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="24dp">
+
         <CheckBox
             android:id="@+id/login_agreementCheckBox"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="同意"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:button="@drawable/lv_checkbox_selector"
+            android:buttonTint="@null"
+            app:useMaterialThemeColors="false"
+            android:paddingStart="8dp"
+            android:text="@string/linkvpn_agree_prefix"
             android:textSize="12sp"
-            android:textColor="@color/black"
-            android:layout_marginBottom="24dp" />
+            android:textColor="@color/lv_text_secondary" />
 
         <Button
             android:id="@+id/login_privacy"
             android:layout_width="wrap_content"
-            android:textSize="12sp"
-            android:textColor="@color/black"
-            android:padding="0dp"
             android:layout_height="wrap_content"
-            android:text="《隐私政策》及《用户协议》"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:textSize="12sp"
+            android:textColor="@color/lv_link"
+            android:padding="0dp"
+            android:textAllCaps="false"
+            android:text="@string/linkvpn_privacy_terms"
             android:background="?android:attr/selectableItemBackground" />
     </LinearLayout>
 
-    <!-- Login Button -->
     <Button
         android:id="@+id/login_loginButton"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="登 录"
-        android:backgroundTint="@color/blue_gradient"
-        android:textColor="@color/white"
+        android:layout_height="@dimen/lv_button_h"
+        android:text="@string/linkvpn_login"
+        android:background="@drawable/bg_lv_button"
+        android:stateListAnimator="@null"
+        android:textAllCaps="false"
+        android:textColor="@color/lv_on_accent"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.12"
         android:layout_marginBottom="16dp" />
 
-    <!-- Register Text -->
-    <Button
-        android:id="@+id/login_register"
+    <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="没有账户？注册"
-        android:background="?android:attr/selectableItemBackground"
-        android:textSize="14sp"
-        android:textColor="@color/blue"
-        android:layout_marginTop="8dp" />
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
 
-    <!-- Footer -->
-
-
-    <RelativeLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
-
-        <!-- 你的其他布局组件 -->
-
-        <!-- Footer -->
         <TextView
-            android:id="@+id/login_footerText"
-            android:layout_width="match_parent"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="© 2026 · LinkVPN"
-            android:textSize="12sp"
-            android:textColor="@color/gray"
-            android:layout_marginTop="32dp"
-            android:gravity="center"
-            android:layout_alignParentBottom="true" />
+            android:text="@string/linkvpn_no_account"
+            android:textSize="13sp"
+            android:textColor="@color/lv_text_secondary" />
 
-    </RelativeLayout>
+        <Button
+            android:id="@+id/login_register"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="4dp"
+            android:padding="0dp"
+            android:text="@string/linkvpn_register_now"
+            android:background="?android:attr/selectableItemBackground"
+            android:textAllCaps="false"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/lv_link" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/login_footerText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/linkvpn_footer"
+        android:textSize="11sp"
+        android:textColor="@color/lv_text_muted"
+        android:layout_marginTop="32dp"
+        android:gravity="center" />
 
 </LinearLayout>
 </ScrollView>

@@ -364,4 +364,8 @@
     <string name="linkvpn_register_now">Create account</string>
     <string name="linkvpn_footer">© 2026 · LinkVPN</string>
     <string name="linkvpn_switching">Switching…</string>
+    <string name="linkvpn_hint_email">Email address</string>
+    <string name="linkvpn_hint_password">Password</string>
+    <string name="linkvpn_forgot">Forgot password?</string>
+    <string name="linkvpn_privacy_terms">Privacy Policy &amp; Terms of Service</string>
 </resources>
