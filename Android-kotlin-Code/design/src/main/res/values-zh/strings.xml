@@ -282,6 +282,7 @@
     <string name="linkvpn_hint_password">请输入密码</string>
     <string name="linkvpn_forgot">忘记密码？</string>
     <string name="linkvpn_privacy_terms">《隐私政策》及《用户协议》</string>
+    <string name="linkvpn_and">及</string>
     <string name="hc_sure">确定</string>
     <string name="hc_automatic_selection">自动选择</string>
     <string name="hc_cancel">取消</string>

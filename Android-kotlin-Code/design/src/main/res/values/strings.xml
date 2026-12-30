@@ -368,6 +368,7 @@
     <string name="linkvpn_hint_password">Password</string>
     <string name="linkvpn_forgot">Forgot password?</string>
     <string name="linkvpn_privacy_terms">Privacy Policy &amp; Terms of Service</string>
+    <string name="linkvpn_and">" and "</string>
     <string name="clash_wiki"></string>
     <string name="hc_sure">Sure</string>
     <string name="hc_automatic_selection">automatic selection</string>

@@ -114,40 +114,34 @@
         android:layout_gravity="end"
         android:layout_marginBottom="16dp" />
 
-    <!-- 协议行：自绘 17dp 复选框 -->
+    <!-- 协议行：CheckBox 顶对齐＋单 TextView 全文（ClickableSpan），自然换行 -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:gravity="center_vertical"
         android:layout_marginBottom="24dp">
 
         <CheckBox
             android:id="@+id/login_agreementCheckBox"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_gravity="top"
             android:minHeight="0dp"
             android:minWidth="0dp"
             android:button="@drawable/lv_checkbox_selector"
             android:buttonTint="@null"
-            app:useMaterialThemeColors="false"
-            android:paddingStart="8dp"
-            android:text="@string/linkvpn_agree_prefix"
-            android:textSize="12sp"
-            android:textColor="@color/lv_text_secondary" />
+            app:useMaterialThemeColors="false" />
 
-        <Button
+        <TextView
             android:id="@+id/login_privacy"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:minHeight="0dp"
-            android:minWidth="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:paddingTop="1dp"
             android:textSize="12sp"
-            android:textColor="@color/lv_link"
-            android:padding="0dp"
-            android:textAllCaps="false"
-            android:text="@string/linkvpn_privacy_terms"
-            android:background="?android:attr/selectableItemBackground" />
+            android:lineSpacingExtra="2dp"
+            android:textColor="@color/lv_text_secondary" />
     </LinearLayout>
 
     <Button

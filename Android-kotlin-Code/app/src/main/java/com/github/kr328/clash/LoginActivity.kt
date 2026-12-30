@@ -68,6 +68,39 @@ class LoginActivity : AppCompatActivity() {
 
         PreferenceManager.init(this)
 
+        // 协议行：单 TextView + ClickableSpan（整行自然换行，设计师 P3 nit）
+        // 暂指面板官网 websiteURL（隐私/条款专用 URL 待产品提供，已报设计师/PM）
+        val docUrl = PreferenceManager.getConfigFromPreferences(this)?.websiteURL
+            ?: PreferenceManager.baseURL.orEmpty()
+        val linkColor = androidx.core.content.ContextCompat.getColor(this, R.color.lv_link)
+        val openDoc = {
+            startActivity(H5WebActivity::class.intent.putExtra("url", docUrl))
+        }
+        val sb = android.text.SpannableStringBuilder()
+        sb.append(getString(R.string.linkvpn_agree_prefix)).append(' ')
+        val ps = sb.length
+        sb.append(getString(R.string.linkvpn_privacy))
+        sb.setSpan(object : android.text.style.ClickableSpan() {
+            override fun onClick(widget: android.view.View) = openDoc()
+            override fun updateDrawState(ds: android.text.TextPaint) {
+                ds.color = linkColor
+                ds.isUnderlineText = false
+            }
+        }, ps, sb.length, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        sb.append(getString(R.string.linkvpn_and))
+        val ts = sb.length
+        sb.append(getString(R.string.linkvpn_terms))
+        sb.setSpan(object : android.text.style.ClickableSpan() {
+            override fun onClick(widget: android.view.View) = openDoc()
+            override fun updateDrawState(ds: android.text.TextPaint) {
+                ds.color = linkColor
+                ds.isUnderlineText = false
+            }
+        }, ts, sb.length, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        binding.loginPrivacy.text = sb
+        binding.loginPrivacy.movementMethod = android.text.method.LinkMovementMethod.getInstance()
+        binding.loginPrivacy.highlightColor = android.graphics.Color.TRANSPARENT
+
         binding.togglePasswordVisibility.setOnClickListener {
 
             isPasswordVisible = !isPasswordVisible
