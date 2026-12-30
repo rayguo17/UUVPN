@@ -1,0 +1,517 @@
+﻿key,en,zh,my,src,note,ref
+_new,New,新建,အသစ်,strings,,
+about,About,关于,အကြောင်း,strings,,
+accept_http_content,Accept only http(s),仅接受 http(s) 和 content 类型,http(s) နှင့် အကြောင်းအရာအမျိုးအစားများကိုသာ လက်ခံသည်။,strings,,
+access_control_mode,Access Control Mode,访问控制模式,ဝင်ရောက်ထိန်းချုပ်မှုမုဒ်,strings,,
+access_control_packages,Access Control Packages,访问控制应用包列表,ဝင်ရောက်ထိန်းချုပ်ရေး အပလီကေးရှင်း အထုပ်စာရင်း,strings,,
+access_control_packages_summary,Configure access permission for apps,为应用配置访问权限,အက်ပ်များအတွက် အသုံးပြုခွင့်များကို စီစဉ်သတ်မှတ်ပါ။,strings,,
+active_unsaved_tips,Profile needs to be saved before activation,配置文件需要在激活之前保存,အသက်မသွင်းမီ ဖွဲ့စည်းမှုပုံစံဖိုင်ကို သိမ်းဆည်းထားရန် လိုအပ်သည်။,strings,,
+allow_all_apps,Allow all apps,允许所有应用,အက်ပ်အားလုံးကို ခွင့်ပြုပါ။,strings,,
+allow_bypass,Allow Bypass,允许应用绕过,အက်ပ်ကို ကျော်ဖြတ်ခွင့်ပြုပါ။,strings,,
+allow_bypass_summary,Allows all apps to bypass this VPN connection,允许其他应用绕过 VPN,VPN ကို ကျော်ဖြတ်ရန် အခြားအက်ပ်များကို ခွင့်ပြုပါ။,strings,,
+allow_clash_auto_restart,Allow App auto restart,允许 App 自动重启,အက်ပ်များအား အလိုအလျောက် ပြန်လည်စတင်ရန် ခွင့်ပြုပါ။,strings,,
+allow_ipv6,Allow Ipv6,允许Ipv6,IPv6 ကို ခွင့်ပြုပါ။,strings,,
+allow_ipv6_summary,Allows ipv6 traffic via VpnService,通过 VpnService 代理Ipv6流量,VpnService မှတဆင့် Proxy Ipv6 အသွားအလာ,strings,,
+allow_lan,Allow LAN,允许来自局域网的连接,LAN မှချိတ်ဆက်မှုများကို ခွင့်ပြုပါ။,strings,,
+allow_origins,External Controller Allow Origins,外部控制器允许来源,ပြင်ပ ထိန်းချုပ်ကိရိယာ အရင်းအမြစ်ကို ခွင့်ပြုသည်။,strings,zh auto-translated (was missing),
+allow_private_network,External Controller Allow Private Network,外部控制器允许专用网络,ပြင်ပထိန်းချုပ်ကိရိယာသည် သီးသန့်ကွန်ရက်ချိတ်ဆက်မှုကို ခွင့်ပြုသည်။,strings,zh auto-translated (was missing),
+allow_selected_apps,Allow selected apps,仅允许已选择的应用,ရွေးချယ်ထားသောအက်ပ်များကိုသာ ခွင့်ပြုပါ။,strings,,
+always,Always,Always,အမြဲတမ်း,strings,,
+always_dark,Always Dark,总是暗黑模式,အမြဲတမ်း အမှောင်မုဒ်,strings,,
+always_light,Always Light,总是明亮模式,အမြဲတမ်းတောက်ပသောမုဒ်,strings,,
+app,App,应用,လျှောက်လွှာ,strings,,
+append_system_dns,Append System DNS,追加系统 DNS,စနစ် DNS ကို ထပ်ထည့်ပါ။,strings,,
+application_broken,Application Broken,应用损坏,App ပျက်သွားတယ်။,strings,,
+application_broken_tips,"App lacks the necessary runtime components, which is usually caused by downloading an incomplete apk.",应用缺少必要的运行组件，这通常由于下载不完整的 apk 导致。,မကြာခဏ မပြည့်စုံသော apk ကို ဒေါင်းလုဒ်လုပ်ခြင်းကြောင့် လုပ်ဆောင်ရန် လိုအပ်သော အစိတ်အပိုင်းများ အက်ပ်တွင် ပျောက်ဆုံးနေပါသည်။,strings,,
+application_crashed,Application Crashed,应用崩溃,အက်ပ်ပျက်သွားသည်။,strings,,
+at_least_15_minutes,At least 15 minutes or empty,至少 15 分钟,အနည်းဆုံး 15 မိနစ်,strings,,
+authentication,Authentication,认证,အောင်လက်မှတ်,strings,,
+auto_restart,Auto Restart,自动重启,အလိုအလျောက်ပြန်လည်စတင်သည်။,strings,,
+auto_update,Auto Update,自动更新,အလိုအလျောက်အပ်ဒိတ်များ,strings,,
+auto_update_minutes,Auto Update (Minutes),自动更新 (分钟),အလိုအလျောက်အပ်ဒိတ် (မိနစ်),strings,,
+behavior,Behavior,行为,အနေအထိုင်,strings,,
+bind_address,Bind Address,监听地址,နားထောင်ရန်လိပ်စာ,strings,,
+blacklist,Black List,黑名单,အမည်ပျက်စာရင်း,strings,,
+block_loopback,Block Loopback,阻止本地回环,Local loopback ကို တားဆီးပါ။,strings,,
+block_loopback_summary,Block loopback connections,阻止本地回环连接,ဒေသတွင်း လှည့်ပတ်ချိတ်ဆက်မှုများကို တားဆီးပါ။,strings,,
+browse_configuration_providers,,浏览配置文件和外部资源,ဖွဲ့စည်းမှုပုံစံဖိုင်များနှင့် ပြင်ပအရင်းအမြစ်များကို ရှာဖွေကြည့်ရှုပါ။,strings,,
+browse_files,Browse Files,浏览文件,ဖိုင်များကိုကြည့်ရှုပါ။,strings,,
+bypass_private_network,Bypass Private Network,绕过私有网络,သီးသန့်ကွန်ရက်ကို ကျော်ဖြတ်ပါ။,strings,,
+bypass_private_network_summary,Bypass private network addresses,绕过私有网络地址,သီးသန့်ကွန်ရက်လိပ်စာများကို ရှောင်ပါ။,strings,,
+cancel,Cancel,取消,မလုပ်တော့,strings,,
+clash_logcat,LinkVPN Logcat,LinkVPN 日志捕捉工具,LinkVPN Log Capture Tool,strings,,
+clash_meta_core,Clash Meta Core,Clash Meta 核心,Clash Meta Core,strings,,
+clash_meta_for_android,LinkVPN,LinkVPN,LinkVPN,strings,,
+clash_meta_wiki,Clash Meta Wiki,Clash Meta Wiki,Clash Meta Wiki,strings,,
+clash_wiki,,Clash Wiki,Clash Wiki,strings,,
+close,Close,关闭,ပိတ်ခြင်း။,strings,,
+compatible,Compatible,兼容,သဟဇာတ,strings,,
+copied,Copied,已复制,ကူးယူသည်။,strings,,
+create_profile,Create Profile,创建配置,ဖွဲ့စည်းမှုပုံစံဖန်တီးပါ။,strings,,
+dark_mode,Dark Mode,暗黑模式,အမှောင်မုဒ်,strings,,
+debug,Debug,调试,အမှားအယွင်း,strings,,
+default_,Default,默认,ပုံသေ,strings,,
+default_name_server,Default Name Server,Default Name Server,မူရင်းအမည် ဆာဗာ,strings,,
+delay,Delay,延迟,နှောင့်နှေးခြင်း။,strings,,
+delay_test,Delay Test,延迟测试,စမ်းသပ်မှုနှောင့်နှေး,strings,,
+delete,Delete,删除,ဖျက်ပါ။,strings,,
+delete_all_logs,Delete All Logs,删除所有日志,မှတ်တမ်းအားလုံးကို ဖျက်ပါ။,strings,,
+delete_all_logs_warn,All historical logs will *LOST*,所有历史日志将丢失,သမိုင်းမှတ်တိုင်များ အားလုံး ပျောက်ကွယ်သွားမည်,strings,,
+deny_selected_apps,Deny selected apps,不允许已选择的应用,ရွေးချယ်ထားသောအက်ပ်များကို ခွင့်မပြုပါ။,strings,,
+detail,Detail,详情,အသေးစိတ်,strings,,
+direct_mode,Direct Mode,直连模式,တိုက်ရိုက်ချိတ်ဆက်မှုမုဒ်,strings,,
+disable_sniffer,Disable Sniffer,Disable Sniffer,Sniffer ကို ပိတ်ပါ။,strings,,
+disabled,Disabled,已禁用,မသန်စွမ်း,strings,,
+dns,DNS,DNS,DNS,strings,,
+dns_hijacking,DNS Hijacking,DNS 劫持,DNS အပိုင်စီးခြင်း။,strings,,
+dns_hijacking_summary,Handle all dns packet,处理所有 DNS 数据包,DNS packet အားလုံးကို လုပ်ဆောင်ပါ။,strings,,
+document,Document,文档,စာရွက်စာတမ်း,strings,,
+domain_fallback,Domain Fallback,域名 Fallback,ဒိုမိန်းအမည် Fallback,strings,,
+donate,Donate,捐赠,လှူပါ။,strings,,
+dont_modify,Do not modify,不修改,မပြင်ပါနှင့်,strings,,
+doubles,Double,双列,နှစ်ထပ်အတန်း,strings,,
+duplicate,Duplicate,复制,ကော်ပီ,strings,,
+edit,Edit,编辑,တည်းဖြတ်ပါ။,strings,,
+empty,Empty,置空,ကွက်လပ်ထားပါ။,strings,,
+empty_name,Empty Name,空名称,ဗလာအမည်,strings,,
+enabled,Enabled,已启用,ဖွင့်ထားသည်။,strings,,
+enhanced_mode,Enhanced Mode,增强模式,မြှင့်တင်မုဒ်,strings,,
+error,Error,错误,အမှား,strings,,
+exit_without_save,Exit without Save,退出而不保存,မသိမ်းဘဲ ထွက်လိုက်ပါ။,strings,,
+exit_without_save_warning,All changed will *LOST*,所有变更将会丢失,ပြောင်းလဲမှုအားလုံး ဆုံးရှုံးသွားပါမည်။,strings,,
+export,Export,导出,တင်ပို့ခြင်း။,strings,,
+export_to_clipboard,Export to Clipboard,导出至剪切板,ကလစ်ဘုတ်သို့ တင်ပို့ပါ။,strings,,
+external,External,外部,ပြင်ပ,strings,,
+external_control_activity,External Control,External Control,ပြင်ပထိန်းချုပ်မှု,strings,,
+external_control_started,LinkVPN service started,VPN服务已启动,VPN ဝန်ဆောင်မှုကို စတင်လိုက်ပါပြီ။,strings,,
+external_control_stopped,LinkVPN service stopped,VPN服务已停止,VPN ဝန်ဆောင်မှု ရပ်တန့်သွားပါပြီ။,strings,,
+external_controller,External Controller,外部控制器,ပြင်ပထိန်းချုပ်ကိရိယာ,strings,zh auto-translated (was missing),
+external_controller_tls,External Controller TLS,外部控制器 TLS,ပြင်ပ ထိန်းချုပ်ကိရိယာ TLS,strings,zh auto-translated (was missing),
+fakeip,Fake-IP to domain mapping,Fake-IP 至 域名映射,ဒိုမိန်းအမည်သို့ မြေပုံအတု-IP,strings,,
+fakeip_filter,Fake-IP Filter,FakeIP 过滤器,FakeIP စစ်ထုတ်မှု,strings,,
+fakeip_filter_mode,Fake-IP Filter Mode,FakeIP 过滤器模式,FakeIP စစ်ထုတ်မှုမုဒ်,strings,,
+fallback,Fallback Name Server,Fallback Name Server,Fallback အမည် ဆာဗာ,strings,,
+feedback,Feedback,反馈,တုံ့ပြန်ချက်,strings,,
+file,File,文件,စာရွက်စာတမ်း,strings,,
+file_exported,File Exported,文件已导出,ဖိုင်ကို တင်ပို့ပြီးပါပြီ။,strings,,
+file_name,File Name,文件名,ဖိုင်နာမည်,strings,,
+files,Files,文件,စာရွက်စာတမ်း,strings,,
+filter,Filter,过滤,ဇကာ,strings,,
+find_process_mode,Find Process Mode,Find Process Mode,လုပ်ငန်းစဉ်မုဒ်ကိုရှာပါ။,strings,,
+follow_system_android_10,Follow System (Android 10+),跟随系统 (Android 10+),စနစ်အား လိုက်နာပါ (Android 10+),strings,,
+force_dns_mapping,Force DNS Mapping,Force DNS Mapping,DNS Mapping ကို အတင်းလုပ်ပါ။,strings,,
+force_domain,Force Domain,Force Domain,အတင်းလုပ်လိုက်တယ်။,strings,,
+force_enable,Force Enable,强制启用,အတင်းဖွင့်ပါ။,strings,,
+format_days_ago,%d days ago,%d 天前,%d လွန်ခဲ့သည့်ရက်များ,strings,,
+format_elements,%d elements,%d 个条目,%d ပစ္စည်းများ,strings,,
+format_fetching_configuration,Fetching configuration from '%s',正在从 %s 下载配置文件,%sမှ စီစဉ်ဖွဲ့စည်းမှုဖိုင်ကို ဒေါင်းလုဒ်လုပ်နေသည်,strings,,
+format_fetching_provider,Fetching provider '%s',正在下载外部资源 %s,ပြင်ပအရင်းအမြစ်များကို ဒေါင်းလုဒ်လုပ်နေသည် %s,strings,,
+format_hours_ago,%d hours ago,%d 小时前,%d နာရီက,strings,,
+format_minutes,%d min,%d 分钟,%d မိနစ်,strings,,
+format_minutes_ago,%d min ago,%d 分钟前,%d လွန်ခဲ့သော မိနစ်က,strings,,
+format_months_ago,%d months ago,%d 月前,%d လွန်ခဲ့သောလ,strings,,
+format_profile_activated,%s Activated,%s 已激活,%s ရပါပြီ။,strings,,
+format_provider_type,%1$s(%2$s),%1$s(%2$s),%1$s(%2$s),strings,,
+format_traffic_forwarded,%s Forwarded,%s 已转发,%s ပြန်တင်ထားသည်။,strings,,
+format_type_unsaved,%s (Unsaved),%s (未保存),%s (မသိမ်းဆည်းပါ),strings,,
+format_update_provider_failure,Update %1$s: %2$s,更新 %1$s: %2$s,%1$s အပ်ဒိတ်- %2$s,strings,,
+format_years_ago,%d years ago,%d 年前,%d လွန်ခဲ့သောနှစ်များ,strings,,
+general,General,常规,သမားရိုးကျ,strings,,
+geodata_mode,Geodata Mode,Geodata Mode,Geodata မုဒ်,strings,,
+geofile_import_failed,Import failed,导入失败,တင်သွင်းမှု မအောင်မြင်ပါ။,strings,,
+geofile_imported,%1$s imported,%1$s 已导入,%1$s တင်သွင်းသည်။,strings,,
+geofile_unknown_db_format,Unknown Database format,数据库类型错误,ဒေတာဘေ့စ်အမျိုးအစား အမှားအယွင်း,strings,,
+geofile_unknown_db_format_message,Only %1$s are supported,只支持 %1$s 格式的Geo数据库,Geo ဒေတာဘေ့စ်ကို %1$s ဖော်မတ်ဖြင့်သာ ပံ့ပိုးသည်။,strings,,
+geoip_fallback,GeoIP Fallback,GeoIP Fallback,GeoIP Fallback,strings,,
+geoip_fallback_code,GeoIP Fallback Code,GeoIP Fallback 区域代码,GeoIP Fallback ဒေသကုဒ်,strings,,
+geox_files,Geo Files,Geo Files,ဘူမိဖိုင်များ,strings,,
+geox_geoip,GeoIp Url,GeoIp Url,GeoIpUrl,strings,,
+geox_geosite,Geosite Url,Geosite Url,Geosite Url,strings,,
+geox_mmdb,MMDB Url,MMDB Url,MMDB Url,strings,,
+geox_url_setting,GeoX Url Setting,GeoX Url Setting,GeoX Url ဆက်တင်,strings,,
+github_issues,Github Issues,Github Issues,Github ပြဿနာများ,strings,,
+github_releases,Github Releases,Github Releases,Github ထုတ်ဝေသည်။,strings,,
+global_mode,Global Mode,全局模式,ကမ္ဘာလုံးဆိုင်ရာမုဒ်,strings,,
+help,Help,帮助,ကူညီကြပါ,strings,,
+history,History,历史,သမိုင်း,strings,,
+hosts,Hosts,Hosts,မိတ်ဆုံစားပွဲ,strings,,
+http,HTTP,HTTP,HTTP,strings,,
+http_port,HTTP Port,HTTP 端口,HTTP ပေါက်,strings,,
+import_,Import,导入,တင်သွင်းခြင်း။,strings,,
+import_asn_file,Import ASN Database,导入 ASN 数据库,ASN ဒေတာဘေ့စ်ကို တင်သွင်းပါ။,strings,zh auto-translated (was missing),
+import_country_file,Import Country Database,导入 Country 数据库,နိုင်ငံဒေတာဘေ့စ်ကို တင်သွင်းပါ။,strings,,
+import_from_clipboard,Import from Clipboard,从剪切板导入,ကလစ်ဘုတ်မှ တင်သွင်းပါ။,strings,,
+import_from_file,Import from File,从文件导入,ဖိုင်မှတင်သွင်းပါ။,strings,,
+import_from_url,Import from URL,从 URL 导入,URL မှ တင်သွင်းပါ။,strings,,
+import_geoip_file,Import GeoIP Database,导入 GeoIP 数据库,GeoIP ဒေတာဘေ့စ်ကို တင်သွင်းပါ။,strings,,
+import_geosite_file,Import GeoSite Database,导入 GeoSite 数据库,GeoSite ဒေတာဘေ့စ်ကို တင်သွင်းပါ။,strings,,
+info,Info,消息,အချက်အလက်,strings,,
+initializing,Initializing,正在初始化,အစပြုခြင်း။,strings,,
+install_time,Install Time,安装时间,တပ်ဆင်ချိန်,strings,,
+interface_,Interface,界面,ကြားခံ,strings,,
+invalid_file_name,Invalid file name,非法的文件名称,တရားမဝင်ဖိုင်အမည်,strings,,
+invalid_log_file,Invalid log file,无效的日志文件,မှတ်တမ်းဖိုင် မမှန်ကန်ပါ။,strings,,
+invalid_url,Invalid URL,无效的 URL,မမှန်ကန်သော URL,strings,,
+ipcidr_fallback,IPCIDR Fallback,IPCIDR Fallback,IPCIDR Fallback,strings,,
+ipv6,IPv6,IPv6,IPv6,strings,,
+key,Key,键,သော့,strings,,
+keyword,Keyword,关键词,သော့ချက်စာလုံးများ,strings,,
+layout,Layout,布局,အပြင်အဆင်,strings,,
+linkvpn_ad,Ad,广告,Ad,strings,,
+linkvpn_agree_prefix,I have read and agree to,我已阅读并同意,ဖတ်ပြီး သဘောတူတယ်။,strings,,
+linkvpn_connecting,Connecting…,正在连接…,ချိတ်ဆက်နေသည်…,strings,,
+linkvpn_connecting_time,Encrypted · %1$s,已加密 · 连接 %1$s,ကုဒ်ဝှက်ထားသည် · ချိတ်ဆက်မှု %1$s,strings,,
+linkvpn_current_node,Current node,当前节点,လက်ရှိ node,strings,,
+linkvpn_download,Download,下载,ဒေါင်းလုဒ်လုပ်ပါ။,strings,,
+linkvpn_footer,© 2026 · LinkVPN,© 2026 · LinkVPN,© 2026 · LinkVPN,strings,,
+linkvpn_forgot,Forgot password?,忘记密码？,စကားဝှက်ကို မေ့နေသလား။,strings,,
+linkvpn_go_subscribe,Subscribe,去订阅,စာရင်းသွင်းရန် သွားပါ။,strings,,
+linkvpn_hint_email,Email address,请输入邮箱地址,ကျေးဇူးပြု၍ အီးမေးလ်လိပ်စာထည့်ပါ။,strings,,
+linkvpn_hint_password,Password,请输入密码,စကားဝှက်ထည့်ပါ။,strings,,
+linkvpn_login,Sign in,登 录,လော့ဂ်အင်,strings,,
+linkvpn_login_sub,Global acceleration. Free trial on sign-up.,全球网络加速，注册即享免费试用,ကမ္ဘာလုံးဆိုင်ရာကွန်ရက်အရှိန်မြှင့်ခြင်း၊ အခမဲ့အစမ်းသုံးခြင်းကိုခံစားရန် စာရင်းသွင်းပါ။,strings,,
+linkvpn_no_account,New here?,还没有账户？,အကောင့်မရှိသေးဘူးလား?,strings,,
+linkvpn_no_subscription,No subscription yet,还没有订阅,စာရင်းမသွင်းရသေးပါ။,strings,,
+linkvpn_privacy,Privacy Policy,《隐私政策》,"""ကိုယ်ရေးအချက်အလက်မူဝါဒ""",strings,,
+linkvpn_privacy_terms,Privacy Policy &amp; Terms of Service,《隐私政策》及《用户协议》,"""ကိုယ်ရေးကိုယ်တာမူဝါဒ"" နှင့် ""အသုံးပြုသူသဘောတူညီချက်""",strings,,
+linkvpn_register_now,Create account,立即注册,ယခု စာရင်းသွင်းပါ။,strings,,
+linkvpn_route_mode,Routing mode,路由模式,လမ်းကြောင်းမုဒ်,strings,,
+linkvpn_subscription,Subscription,订阅状态,စာရင်းသွင်းမှုအခြေအနေ,strings,,
+linkvpn_switching,Switching…,正在切换中…,ပြောင်းနေသည်...,strings,,
+linkvpn_tap_to_connect,Tap to connect,点击连接,ချိတ်ဆက်ရန် နှိပ်ပါ။,strings,,
+linkvpn_tap_to_disconnect,Tap to disconnect,点击断开,အဆက်ဖြတ်ရန် နှိပ်ပါ။,strings,,
+linkvpn_tap_to_protect,Tap the button to start protection,点击上方按钮，一键开启保护,တစ်ချက်နှိပ်ရုံဖြင့် ကာကွယ်မှုကို ဖွင့်ရန် အပေါ်က ခလုတ်ကို နှိပ်ပါ။,strings,,
+linkvpn_terms,Terms of Service,《用户协议》,"""အသုံးပြုသူသဘောတူညီချက်""",strings,,
+linkvpn_upload,Upload,上传,တင်သည်။,strings,,
+linkvpn_welcome,Welcome to LinkVPN,欢迎使用 LinkVPN,LinkVPN မှကြိုဆိုပါတယ်။,strings,,
+listen,Listen,监听,စောင့်ကြည့်,strings,,
+loading,Loading,载入中,ဒိန်း,strings,,
+log_level,Log Level,日志级别,မှတ်တမ်းအဆင့်,strings,,
+logcat,Logcat,Logcat,Logcat,strings,,
+logs,Logs,日志,မှတ်တမ်း,strings,,
+mapping,Real-IP to domain mapping,Real-IP 至 域名映射,ဒိုမိန်းအမည်သို့ အစစ်အမှန် IP ကို ​​ပုံဖော်ခြင်း။,strings,,
+meta_features,Meta Features,Meta Features,Meta အင်္ဂါရပ်များ,strings,,
+mixed_port,Mixed Port,复合端口,ပေါင်းစပ်ဆိပ်ကမ်း,strings,,
+mode,Mode,模式,မော်ဒယ်,strings,,
+mode_switch_tips,Valid only for current session,仅在本次会话中有效,ဤစက်ရှင်အတွက်သာ အကျုံးဝင်ပါသည်။,strings,,
+more,More,更多,နောက်ထပ်,strings,,
+multiple,Multiple,多列,ကော်လံမျိုးစုံ,strings,,
+name,Name,名称,နာမည်,strings,,
+name_server,Name Server,Name Server,အမည်ဆာဗာ,strings,,
+name_server_policy,Name Server Policy,Name Server 策略,ဆာဗာမူဝါဒအမည်,strings,,
+network,Network,网络,ကွန်ရက်,strings,,
+new_profile,New Profile,VPN,VPN,strings,,
+no_profile_selected,No profile selected,没有选择配置文件,ပရိုဖိုင်ကို ရွေးထားခြင်းမရှိပါ။,strings,,
+not_selectable,Not Selectable,不可选择,ရွေးချယ်၍မရပါ။,strings,,
+not_selected,Not selected,未选择,မရွေးချယ်ပါ။,strings,,
+off,OFF,OFF,ပိတ်ပါ။,strings,,
+ok,OK,确认,အတည်ပြုပါ။,strings,,
+options_unavailable,Options Unavailable until LinkVPN Stopped,选项在 LinkVPN 运行时不可用,LinkVPN လုပ်ဆောင်နေချိန်တွင် ရွေးချယ်ခွင့်မရနိုင်ပါ။,strings,,
+override,Override,覆写,ထပ်ရေးပါ။,strings,,
+override_destination,Override Destination,Override Destination,ဦးတည်ရာကို အစားထိုးပါ။,strings,,
+package_name,Package Name,应用包名称,လျှောက်လွှာပက်ကေ့ချ်အမည်,strings,,
+parse_pure_ip,Parse Pure IP,Parse Pure IP,Pure IP ကို ​​ပိုင်းခြားပါ။,strings,,
+port_whitelist,Port Whitelist,Port Whitelist,Port Whitelist,strings,,
+prefer_h3,Prefer h3,Prefer h3,h3 ကို ဦးစားပေးပါ။,strings,,
+press_to_import,Press to import...,Press to import...,တင်သွင်းရန် နှိပ်ပါ...,strings,,
+profile,Profile,配置,ဖွဲ့စည်းမှု,strings,,
+profile_name,Profile Name,配置名称,ဖွဲ့စည်းမှုအမည်,strings,,
+profile_url,Profile URL,配置 URL,URL ကို စီစဉ်သတ်မှတ်ပါ။,strings,,
+profiles,Profiles,配置,ဖွဲ့စည်းမှု,strings,,
+properties,Properties,参数,ကန့်သတ်ချက်,strings,,
+providers,Providers,外部资源,ပြင်ပအရင်းအမြစ်များ,strings,,
+proxy,Proxy,代理,သရုပ်ဆောင်,strings,,
+proxy_empty_tips,No groups can be displayed,没有数据,ဒေတာမရှိပါ။,strings,,
+recently,Recently,近期,မကြာသေးမီက,strings,,
+redirect_port,Redirect Port,Redirect 端口,ဆိပ်ကမ်းကို ပြန်ညွှန်းပါ။,strings,,
+reinstall,Reinstall,重新安装,ပြန်လည်တပ်ဆင်ပါ။,strings,,
+rename,Rename,重命名,အမည်ပြောင်းပါ။,strings,,
+reset,Reset,重置,ပြန်လည်သတ်မှတ်ပါ။,strings,,
+reset_override_settings,Reset Override Settings,重置覆写设置,ထပ်လောင်းဆက်တင်များကို ပြန်လည်သတ်မှတ်ပါ။,strings,,
+reset_override_settings_message,All override settings will be discarded,所有的覆写设置将会被擦除,ထပ်လောင်းဆက်တင်များအားလုံးကို ဖျက်လိုက်ပါမည်။,strings,,
+reverse,Reverse,反转,ပြောင်းပြန်,strings,,
+route_system_traffic,Route System Traffic,自动路由系统流量,စနစ်အသွားအလာကို အလိုအလျောက်လမ်းကြောင်းပြခြင်း။,strings,,
+routing_via_vpn_service,Auto routing all system traffic via VpnService,通过 VpnService 自动路由所有系统流量,VpnService မှတဆင့် စနစ်အသွားအလာအားလုံးကို အလိုအလျောက် လမ်းကြောင်းပေးသည်။,strings,,
+rule,Rule,规则,စည်းကမ်း,strings,,
+rule_mode,Rule Mode,智能模式,စမတ်မုဒ်,strings,,
+running,Running,已连接,ချိတ်ဆက်ထားသည်။,strings,,
+save,Save,保存,ကယ်တင်ပါ။,strings,,
+search,Search,查找,ရှာပါ။,strings,,
+secret,Secret,秘密,လျှို့ဝှက်ချက်,strings,zh auto-translated (was missing),
+select_all,Select All,全选,အားလုံးကို ရွေးပါ။,strings,,
+select_invert,Select Invert,反选,တန်ပြန် ရွေးကောက်ပွဲ,strings,,
+select_none,Select None,清除,ရှင်းပါတယ်။,strings,,
+service,Service,服务,အစေခံ,strings,,
+settings,Settings,设置,တည်ဆောက်သည်,strings,,
+should_not_be_blank,Should not be blank,不能为空,အလွတ်မရနိုင်ပါ။,strings,,
+show_traffic,Show Traffic,显示流量,လမ်းကြောင်းပြပါ။,strings,,
+show_traffic_summary,Auto refresh traffic in notification,在通知中自动刷新流量,အကြောင်းကြားချက်များတွင် ယာဉ်အသွားအလာကို အလိုအလျောက် ပြန်လည်စတင်ပါ။,strings,,
+silent,Silent,停用,ပိတ်လိုက်ပါ။,strings,,
+single,Single,单列,ကော်လံတစ်ခုတည်း,strings,,
+skip_domain,Skip Domain,Skip Domain,Skip Domain,strings,,
+sniffer,Sniffer,Sniffer,Sniffer,strings,,
+sniffer_config,Load Sniffer From Config,Load Sniffer From Config,Config မှ Sniffer ကိုဖွင့်ပါ။,strings,,
+sniffer_override,Override Sniffer Config,Override Sniffer Config,Sniffer Config ကို အစားထိုးပါ။,strings,,
+sniffer_setting,Sniffer Setting,Sniffer Setting,Sniffer ဆက်တင်,strings,,
+sniffing,Sniffer Mode,Sniffer Mode,Sniffer မုဒ်,strings,,
+socks_port,Socks Port,Socks 端口,ခြေအိတ်အပေါက်,strings,,
+sort,Sort,排序,အမျိုးအစား,strings,,
+sources,Sources,源代码,အရင်းအမြစ်ကုဒ်,strings,,
+stopped,Stopped,已断开连接,အဆက်ပြတ်သွားသည်။,strings,,
+strategy,Strategy,策略,ဗျူဟာ,strings,,
+strict,Strict,Strict,မထွက်ဘူး။,strings,,
+system_apps,System Apps,系统应用,စနစ်လျှောက်လွှာ,strings,,
+system_proxy,System Proxy,系统代理,စနစ်အေးဂျင့်,strings,,
+system_proxy_summary,Attach http proxy to VpnService,为 VpnService 附加 HTTP 代理,HTTP proxy ကို VpnService တွင် ပူးတွဲပါ။,strings,,
+tap_to_start,Tap to start,点此启动,စတင်ရန် ဤနေရာကိုနှိပ်ပါ။,strings,,
+tcp_concurrent,TCP Concurrent,TCP Concurrent,TCP Concurrent,strings,,
+tips_properties,LinkVPN Config(including Proxy/Rules)]]>,LinkVPN 配置文件(包含代理/规则)]]>,LinkVPN ဖွဲ့စည်းမှုဖိုင် (ပရောက်စီ/စည်းမျဉ်းများ အပါအဝင်)]]>,strings,,
+toast_profile_updated_complete,Update profile %s completed,更新配置 %s 成功,ဖွဲ့စည်းမှုပုံစံ %s အပ်ဒိတ်လုပ်ခြင်း အောင်မြင်ပါသည်။,strings,,
+toast_profile_updated_failed,Update profile %1$s failed: %2$s,更新配置 %1$s 失败: %2$s,ပြင်ဆင်သတ်မှတ်မှု %1$s အပ်ဒိတ် မအောင်မြင်ပါ- %2$s,strings,,
+tproxy_port,TProxy Port,TProxy 端口,TProxy အပေါက်,strings,,
+tun_stack_gvisor,Gvisor Stack,Gvisor堆栈,Gvisor stack,strings,zh auto-translated (was missing),
+tun_stack_mixed,Mixed Stack,混合堆栈,ရောနှောထားသောပုံ,strings,zh auto-translated (was missing),
+tun_stack_mode,Stack Mode,堆栈模式,stack မုဒ်,strings,zh auto-translated (was missing),
+tun_stack_system,System Stack,系统堆栈,စနစ်စတက်,strings,zh auto-translated (was missing),
+unable_to_start_vpn,Unable to start VPN component,无法启动 VPN 组件,VPN အစိတ်အပိုင်းကို စတင်၍မရပါ။,strings,,
+unavailable,Unavailable,不可用,မရရှိနိုင်ပါ,strings,,
+unified_delay,Unified Delay,Unified Delay,တစ်စုတစ်စည်းတည်းနှောင့်နှေးခြင်း။,strings,,
+update,Update,更新,သက်တမ်းတိုး,strings,,
+update_all,Update All,更新全部,အားလုံးကို အပ်ဒိတ်လုပ်ပါ။,strings,,
+update_time,Update Time,更新时间,Update အချိန်,strings,,
+url,URL,URL,URL,strings,,
+use_built_in,Use Built-in,使用内置,built-in ကိုသုံးပါ။,strings,,
+use_hosts,Use Hosts,使用 Hosts,Hosts ကိုအသုံးပြုခြင်း။,strings,,
+value,Value,值,တန်ဖိုး,strings,,
+verifying,Verifying,正在校验,စိစစ်ခြင်း။,strings,,
+version_updated,App Updated,应用已更新,အက်ပ်ကို မွမ်းမံပြီးပါပြီ။,strings,,
+version_updated_tips,The settings have been reseted and the old profiles needs to be saved again.,设置已被清除，旧的配置文件需要再次保存。,ဆက်တင်များကို ရှင်းပြီးဖြစ်၍ ဖိုင်ဟောင်းကို ထပ်မံသိမ်းဆည်းရန် လိုအပ်သည်။,strings,,
+vpn_service_options,VpnService Options,VpnService 选项,VpnService ရွေးစရာများ,strings,,
+warning,Warning,警告,သတိပေး,strings,,
+whitelist,White List,白名单,အဖြူရောင်စာရင်း,strings,,
+hc_sure,Sure,确定,သေချာတယ်။,hardcoded,,custom_dialog.xml
+hc_automatic_selection,automatic selection,自动选择,အလိုအလျောက်ရွေးချယ်မှု,hardcoded,,MainActivity.kt:755
+hc_cancel,Cancel,取消,မလုပ်တော့,hardcoded,,custom_dialog.xml
+hc_hint,hint,提示,အရိပ်အမြွက်,hardcoded,,ProfileActivity.kt:78
+hc_0_8_yuan_day,0.8 yuan/day,0.8元/天,0.8 ယွမ်/ရက်,hardcoded,,activity_item_subscription.xml
+hc_request_failed,Request failed,请求失败,တောင်းဆိုမှု မအောင်မြင်ပါ။,hardcoded,,GongdanActivity.kt:152
+hc_disposable,Disposable,一次性,တစ်ခါသုံး,hardcoded,,ConfigOrderDesign.kt:101
+hc_paid,paid,已支付,ပေးဆပ်ခဲ့သည်။,hardcoded,,ApiService.kt:273
+hc_smart_mode,Smart mode,智能模式,စမတ်မုဒ်,hardcoded,,PreferenceManager.kt:45
+hc_available_online,Available online,在线可用,အွန်လိုင်းတွင် ရနိုင်သည်။,hardcoded,,ProxyAdapter.kt:131
+hc_buy_a_subscription,Buy a subscription,购买订阅,စာရင်းသွင်းဝယ်ယူပါ။,hardcoded,,activity_profile.xml
+hc_my_work_order,My work order,我的工单,ငါ့အလုပ်အမိန့်,hardcoded,,activity_profile.xml
+hc_online_customer_service,Online customer service,在线客服,အွန်လိုင်းဖောက်သည်ဝန်ဆောင်မှု,hardcoded,,activity_profile.xml
+hc_order_total,Order total,订单总额,အော်ဒါစုစုပေါင်း,hardcoded,,activity_configorder.xml
+hc_total,total:,总计：,စုစုပေါင်း-,hardcoded,,activity_configorder.xml
+hc_half_a_year,half a year,半年,တစ်နှစ်ခွဲ,hardcoded,,activity_item_subscription.xml
+hc_please_enter_email_and_password,Please enter email and password,请输入邮箱和密码,ကျေးဇူးပြု၍ အီးမေးလ်နှင့် စကားဝှက်ကို ထည့်ပါ။,hardcoded,,LoginActivity.kt:95
+hc_please_agree_to_the_privacy_policy,Please agree to the Privacy Policy and User Agreement,请同意隐私政策和用户协议,ကိုယ်ရေးကိုယ်တာမူဝါဒနှင့် အသုံးပြုသူသဘောတူညီချက်ကို သဘောတူပါ။,hardcoded,,LoginActivity.kt:97
+hc_initialization_failed_please_check,"Initialization failed, please check whether the configuration is correct",初始化失败，请检查配置是否正确,ကနဦးသတ်မှတ်ခြင်း မအောင်မြင်ပါ၊ ကျေးဇူးပြု၍ ဖွဲ့စည်းမှုပုံစံမှန်ကန်မှုရှိမရှိ စစ်ဆေးပါ။,hardcoded,,LoginActivity.kt:154
+hc_there_is_currently_no_browser_inst,There is currently no browser installed on your phone,当前手机未安装浏览器,လက်ရှိတွင် သင့်ဖုန်းတွင် ဘရောက်ဆာ ထည့်သွင်းထားခြင်းမရှိပါ။,hardcoded,,ProfileActivity.kt:72
+hc_your_subscription_has_expired_plea,"Your subscription has expired, please renew your subscription to start the service",您的订阅已到期，请续费订阅开启服务,သင်၏ စာရင်းသွင်းမှု သက်တမ်းကုန်သွားပါပြီ၊ ဝန်ဆောင်မှုကို စတင်ရန် သင်၏ စာရင်းသွင်းမှုကို သက်တမ်းတိုးပါ။,hardcoded,,MainActivity.kt:136
+hc_switching,Switching...,正在切换中...,ပြောင်းနေသည်...,hardcoded,,MainActivity.kt:248
+hc_order_failed_requesting_data_faile,Order failed: Requesting data failed,下单失败:请求数据失败,မှာယူမှု မအောင်မြင်ပါ- ဒေတာတောင်းခံခြင်း မအောင်မြင်ပါ။,hardcoded,,ConfigOrderDesign.kt:85
+hc_by_month,by month,按月,လအလိုက်,hardcoded,,ConfigOrderDesign.kt:104
+hc_no_more_data,no more data,没有更多数据,ဒေတာမရှိတော့ပါ။,hardcoded,,BaseListActivity.kt:214
+hc_request_failed_error_code_response,"Request failed, error code: ${response.code()}",请求失败，错误码: ${response.code()},တောင်းဆိုမှု မအောင်မြင်ပါ၊ အမှားကုဒ်- ${response.code()},hardcoded,,ApiService.kt:142
+hc_request_timed_out_please_check_net,"Request timed out, please check network connection: ${e.message}",请求超时，请检查网络连接: ${e.message},တောင်းဆိုမှု အချိန်ကုန်သွားသည်၊ ကျေးဇူးပြု၍ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message},hardcoded,,ApiService.kt:146
+hc_network_error_please_check_network,"Network error, please check network connection: ${e.message}",网络错误，请检查网络连接: ${e.message},ကွန်ရက် အမှားအယွင်း၊ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message},hardcoded,,ApiService.kt:149
+hc_unknown_error_e_message,Unknown error: ${e.message},未知错误: ${e.message},အမည်မသိ အမှား- ${e.message},hardcoded,,ApiService.kt:152
+hc_to_be_paid,To be paid,待支付,ပေးဆပ်ရန်,hardcoded,,ApiService.kt:272
+hc_canceled,Canceled,已取消,ဖျက်သိမ်းလိုက်သည်။,hardcoded,,ApiService.kt:274
+hc_unknown,unknown,未知,မသိ,hardcoded,,ApiService.kt:276
+hc_monthly_payment,monthly payment,月付,လစဉ်ငွေပေးချေမှု,hardcoded,,ApiService.kt:281
+hc_quarterly_payment,quarterly payment,季付,သုံးလတစ်ကြိမ် ငွေပေးချေမှု,hardcoded,,ApiService.kt:282
+hc_paid_half_yearly,Paid half yearly,半年付,တစ်နှစ်ကို တစ်ဝက်ပေးရတယ်။,hardcoded,,ApiService.kt:283
+hc_annual_payment,Annual payment,年付,နှစ်စဉ်ပေးချေခြင်း။,hardcoded,,ApiService.kt:284
+hc_paid_for_two_years,Paid for two years,两年付,နှစ်နှစ်အတွင်း ပေးဆပ်ခဲ့သည်။,hardcoded,,ApiService.kt:285
+hc_pay_in_three_years,Pay in three years,三年付,သုံးနှစ်အတွင်း ပေးချေပါ။,hardcoded,,ApiService.kt:286
+hc_one_time_payment,One time payment,一次性付,တစ်ကြိမ်တည်းပေးချေခြင်း။,hardcoded,,ApiService.kt:287
+hc_the_node_data_is_refreshed_success,The node data is refreshed successfully. Please click Connect to VPN again.,刷新节点数据成功，请重新点击连接VPN,node ဒေတာကို အောင်မြင်စွာ ပြန်လည်စတင်ပြီးပါပြီ။ ကျေးဇူးပြု၍ ချိတ်ဆက်ရန် VPN ကို ထပ်မံနှိပ်ပါ။,hardcoded,,ConfigurationModule.kt:50
+hc_please_enter_the_title_of_the_work,Please enter the title of the work order,请输入工单标题,အလုပ်မှာယူမှု၏ ခေါင်းစဉ်ကို ထည့်သွင်းပါ။,hardcoded,,design_help.xml
+hc_please_enter_the_work_order_conten,Please enter the work order content,请输入工单内容,အလုပ်မှာယူမှု အကြောင်းအရာကို ထည့်သွင်းပါ။,hardcoded,,design_help.xml
+hc_submit,submit,提  交,တင်ပြပါ။,hardcoded,,design_help.xml
+hc_welcome_to_linkvpn,Welcome to LinkVPN,欢迎使用 LinkVPN,LinkVPN မှကြိုဆိုပါတယ်။,hardcoded,,activity_register.xml
+hc_global_network_acceleration_servic,"Global network acceleration service, sign up to enjoy a free trial",全球网络加速服务，注册即享免费试用,ကမ္ဘာလုံးဆိုင်ရာကွန်ရက်အရှိန်မြှင့်ခြင်းဝန်ဆောင်မှု၊ အခမဲ့အစမ်းသုံးခြင်းကိုခံစားရန် စာရင်းသွင်းပါ။,hardcoded,,activity_register.xml
+hc_please_enter_email_address,Please enter email address,请输入邮箱地址,ကျေးဇူးပြု၍ အီးမေးလ်လိပ်စာထည့်ပါ။,hardcoded,,activity_register.xml
+hc_please_enter_password,Please enter password,请输入密码,စကားဝှက်ထည့်ပါ။,hardcoded,,activity_register.xml
+hc_please_enter_password_again,Please enter password again,再次请输入密码,စကားဝှက်ကို ထပ်ထည့်ပါ။,hardcoded,,activity_register.xml
+hc_forget_the_password,forget the password?,忘记密码？,စကားဝှက်ကို မေ့နေသလား။,hardcoded,,activity_register.xml
+hc_agree,agree,同意,သဘောတူသည်။,hardcoded,,activity_register.xml
+hc_privacy_policy_and_user_agreement,"""Privacy Policy"" and ""User Agreement""",《隐私政策》及《用户协议》,"""ကိုယ်ရေးကိုယ်တာမူဝါဒ"" နှင့် ""အသုံးပြုသူသဘောတူညီချက်""",hardcoded,,activity_register.xml
+hc_register,register,注 册,မှတ်ပုံတင်,hardcoded,,activity_register.xml
+hc_already_have_an_account_log_in,Already have an account? Log in,已经有账户？登录,အကောင့်ရှိပြီးသားလား။ လော့ဂ်အင်,hardcoded,,activity_register.xml
+hc_account_information,Account information:,账号信息:,အကောင့်အချက်အလက်-,hardcoded,,activity_profile.xml
+hc_my_subscription,my subscription,我的订阅,ကျွန်ုပ်၏ စာရင်းသွင်းမှု,hardcoded,,activity_profile.xml
+hc_my_order,my order,我的订单,ငါ့အမိန့်,hardcoded,,activity_profile.xml
+hc_my_invitation,my invitation,我的邀请,ငါ့ဖိတ်စာ,hardcoded,,activity_profile.xml
+hc_current_version,Current version,当前版本,လက်ရှိဗားရှင်း,hardcoded,,activity_profile.xml
+hc_invitation_management,Invitation management,邀请管理,ဖိတ်ကြားချက်စီမံခန့်ခွဲမှု,hardcoded,,activity_profile.xml
+hc_faq,FAQ,常见问题,အမြဲမေးလေ့ရှိသောမေးခွန်းများ,hardcoded,,activity_profile.xml
+hc_ip_query,IP query,IP 查询,IP မေးမြန်းမှု,hardcoded,,activity_profile.xml
+hc_internet_speed_test,Internet speed test,网速测试,အင်တာနက်မြန်နှုန်းစမ်းသပ်မှု,hardcoded,,activity_profile.xml
+hc_log_out,Log out,退出登录,ထွက်လိုက်ပါ။,hardcoded,,activity_profile.xml
+hc_recommended_and_rewarded,Recommended and rewarded,推荐有奖,အကြံပြုပြီး ဆုချီးမြှင့်သည်။,hardcoded,,activity_invitation.xml
+hc_after_your_friend_installs_the_app,"After your friend installs the App and fills in your invitation code, the recommendation is considered successful; you will receive a 20% commission for each successful recommendation! Valid forever!",好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！,သင့်သူငယ်ချင်းသည် အက်ပ်ကို ထည့်သွင်းပြီး သင့်ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပြီးနောက်၊ အကြံပြုချက် အောင်မြင်သည်ဟု ယူဆပါသည်။ အောင်မြင်သောအကြံပြုချက်တစ်ခုစီအတွက် 20% ကော်မရှင်ကို သင်ရရှိမည်ဖြစ်သည်။ ထာဝရသက်တမ်း။,hardcoded,,activity_invitation.xml
+hc_share_via_link,Share via link,通过链接分享,လင့်ခ်မှတဆင့်မျှဝေပါ။,hardcoded,,activity_invitation.xml
+hc_successfully_recommended,Successfully recommended,成功推荐,အောင်မြင်စွာ အကြံပြုထားသည်။,hardcoded,,activity_invitation.xml
+hc_accumulated_gains,Accumulated gains,累计获得,စုပြုံအမြတ်များ,hardcoded,,activity_invitation.xml
+hc_commission_ratio,Commission ratio,佣金比例,ကော်မရှင်အချိုး,hardcoded,,activity_invitation.xml
+hc_commission_on_confirmation,Commission on confirmation,确认中的佣金,အတည်ပြုရေးကော်မရှင်,hardcoded,,activity_invitation.xml
+hc_invitation_code_management,Invitation code management,邀请码管理,ဖိတ်ကြားချက်ကုဒ်စီမံခန့်ခွဲမှု,hardcoded,,activity_invitation.xml
+hc_generate_invitation_code,Generate invitation code,生成邀请码,ဖိတ်ကြားချက်ကုဒ်ကို ဖန်တီးပါ။,hardcoded,,activity_invitation.xml
+hc_readingxasdjfkl_asjhklfjaskjdfkl_a,Readingxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;Reading,读书xasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;读书读的,စာဖတ်ခြင်းxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;စာဖတ်ခြင်း,hardcoded,,activity_item_message_left.xml
+hc_copy_link,Copy link,复制链接,လင့်ခ်ကို ကူးယူပါ။,hardcoded,,activity_invite_item.xml
+hc_wechat_alipay_ssssss,WeChat Alipay ssssss,微信支付宝ssssss,WeChat Alipay လို့ ပြောလေ,hardcoded,,activity_payment_item.xml
+hc_handling_fee_2,Handling fee: 2%,手续费:2%,ကိုင်တွယ်ခ- 2%,hardcoded,,activity_payment_item.xml
+hc_read_read_read_read_read_read_read,Read read read read read read read read read try try,读书读读书读读书读读书读读试试试试,ဖတ်ဖတ်ဖတ် ဖတ်ဖတ် ဖတ်ဖတ် ဖတ်စမ်းပါ,hardcoded,,activity_item_message_right.xml
+hc_subscription_details,Subscription details,订阅详情,စာရင်းသွင်းမှုအသေးစိတ်,hardcoded,,activity_configorder.xml
+hc_payment_cycle,payment cycle,付款周期,ငွေပေးချေမှုသံသရာ,hardcoded,,activity_configorder.xml
+hc_place_an_order,Place an order,下单,အော်ဒါတင်ပါ။,hardcoded,,activity_configorder.xml
+hc_germany_frankfurt_free,Germany - Frankfurt - Free,德国 - 法兰克福 - 免费,ဂျာမနီ - Frankfurt - အခမဲ့,hardcoded,,server_item_layout.xml
+hc_ban_bittorrent,Ban BitTorrent,禁止 BitTorrent,BitTorrent ကို တားမြစ်ပါ။,hardcoded,,server_item_layout.xml
+hc_1_month,1 month,1个月,၁ လ,hardcoded,,activity_item_subscription.xml
+hc_10_off,10% off,9折,10% လျှော့စျေး,hardcoded,,activity_item_subscription.xml
+hc_1_quarter,1 quarter,1个季度,1 ရပ်ကွက်,hardcoded,,activity_item_subscription.xml
+hc_20_off,20% off,8折,20% လျှော့စျေး,hardcoded,,activity_item_subscription.xml
+hc_22_off,22% off,7.8折,22% လျှော့စျေး,hardcoded,,activity_item_subscription.xml
+hc_1_year,1 year,1年,၁ နှစ်,hardcoded,,activity_item_subscription.xml
+hc_5_1_off,5.1% off,5.9折,5.1% လျှော့စျေး,hardcoded,,activity_item_subscription.xml
+hc_11_quick_and,#11 – Quick and,#11 - 速速与,#11 - လျင်မြန်စွာနှင့်,hardcoded,,activity_gondan_item.xml
+hc_creation_time_2024_11_07_21_18,Creation time: 2024-11-07 21:18,创建时间：2024-11-07 21:18,ဖန်တီးချိန်- 2024-11-07 21:18,hardcoded,,activity_gondan_item.xml
+hc_current_status_awaiting_reply,Current status: awaiting reply,当前状态：待回复,လက်ရှိအခြေအနေ- အကြောင်းပြန်ချက်ကို စောင့်ဆိုင်းနေသည်။,hardcoded,,activity_gondan_item.xml
+hc_closure,closure,关闭,ပိတ်ခြင်း။,hardcoded,,activity_gondan_item.xml
+hc_check,Check,查看,စစ်ဆေးပါ။,hardcoded,,activity_gondan_item.xml
+hc_order_information,Order information,订单信息,အမိန့်အချက်အလက်,hardcoded,,activity_submitorder.xml
+hc_state,state,状态,ပြည်နယ်,hardcoded,,activity_submitorder.xml
+hc_payment_method,Payment method,付款方式,ငွေပေးချေစနစ်,hardcoded,,activity_submitorder.xml
+hc_bill_please,"Bill, please",结账,ကျေးဇူးပြုပြီးကျသင့်ငွေစာရင်းပေးပါ,hardcoded,,activity_submitorder.xml
+hc_smart_mode_recommended,Smart mode (recommended),智能模式(推荐),စမတ်မုဒ် (အကြံပြုထားသည်),hardcoded,,bottom_sheet_layout.xml
+hc_global_mode_proxy_all_traffic,Global mode (proxy all traffic),全局模式 (代理所有流量),ကမ္ဘာလုံးဆိုင်ရာမုဒ် (အသွားအလာအားလုံးကို ပရောက်စီ),hardcoded,,bottom_sheet_layout.xml
+hc_initializing,Initializing...,正在初始化...,စတင်နေသည်...,hardcoded,,LoginActivity.kt:134
+hc_login,Login...,正在登录...,လော့ဂ်အင်...,hardcoded,,LoginActivity.kt:204
+hc_login_failed_message,Login failed: ${message},登录失败：${message},အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${message},hardcoded,,LoginActivity.kt:250
+hc_login_failed_e_message,Login failed: ${e.message},登录失败：${e.message},အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${e.message},hardcoded,,LoginActivity.kt:257
+hc_are_you_sure_you_want_to_exit,Are you sure you want to exit?,确定要退出吗？,ထွက်လိုသည်မှာ သေချာပါသလား။,hardcoded,,ProfileActivity.kt:79
+hc_exiting,Exiting...,正在退出...,ထွက်နေသည်...,hardcoded,,ProfileActivity.kt:83
+hc_delete_node_it_source,Delete node: ${it.source},删除节点：${it.source},node ကိုဖျက်ရန်- ${it.source},hardcoded,,ProfileActivity.kt:94
+hc_delayed_execution_in_coroutines,Delayed execution in coroutines,协程中的延迟执行,လုပ်ရိုးလုပ်စဉ်များတွင် လုပ်ဆောင်မှု နှောင့်နှေးခြင်း။,hardcoded,,ProfileActivity.kt:106
+hc_the_current_version_is_the_latest,The current version is the latest version,当前版本是最新版本,လက်ရှိဗားရှင်းသည် နောက်ဆုံးဗားရှင်းဖြစ်သည်။,hardcoded,,ProfileActivity.kt:122
+hc_api_error_request_failed,API Error: Request failed,API Error: 请求失败,API အမှား- တောင်းဆိုမှု မအောင်မြင်ပါ။,hardcoded,,RegisterActivity.kt:106
+hc_registering,Registering...,正在注册...,မှတ်ပုံတင်နေသည်...,hardcoded,,RegisterActivity.kt:156
+hc_registration_failed_message,Registration failed: ${message},注册失败：${message},မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${message},hardcoded,,RegisterActivity.kt:199
+hc_registration_failed_e_message,Registration failed: ${e.message},注册失败：${e.message},မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${e.message},hardcoded,,RegisterActivity.kt:206
+hc_select_node,Select node,选择节点,node ကို ရွေးပါ။,hardcoded,,ProxyActivity.kt:31
+hc_are_you_sure_you_want_to_close_the,Are you sure you want to close the current work order?,确定关闭当前工单吗？,လက်ရှိအလုပ်မှာယူမှုကို ပိတ်လိုသည်မှာ သေချာပါသလား။,hardcoded,,GongdanActivity.kt:42
+hc_closed_successfully,Closed successfully,关闭成功,အောင်မြင်စွာ ပိတ်ခဲ့သည်။,hardcoded,,GongdanActivity.kt:65
+hc_close_failed,Close failed,关闭失败,ပိတ်၍မရပါ။,hardcoded,,GongdanActivity.kt:74
+hc_create_new_work_order,Create new work order,新建工单,အလုပ်အစီအစဉ်အသစ်ဖန်တီးပါ။,hardcoded,,GongdanActivity.kt:92
+hc_enter_content_to_reply_to_the_tick,Enter content to reply to the ticket...,输入内容回复工单...,လက်မှတ်ကို အကြောင်းပြန်ရန် အကြောင်းအရာကို ထည့်သွင်းပါ...,hardcoded,,TicketDetailActivity.kt:112
+hc_reply,reply,回复,အကြောင်းပြန်ပါ။,hardcoded,,TicketDetailActivity.kt:140
+hc_reply_successful,Reply successful,回复成功,ဖြေဆိုအောင်မြင်ပါသည်။,hardcoded,,TicketDetailActivity.kt:178
+hc_reply_failed_submitresponse_messag,Reply failed: ${submitResponse.message},回复失败: ${submitResponse.message},ပြန်ကြားခြင်း မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,TicketDetailActivity.kt:194
+hc_reply_failed,Reply failed,回复失败,အကြောင်းပြန်ခြင်း မအောင်မြင်ပါ။,hardcoded,,TicketDetailActivity.kt:199
+hc_updating_node_data,Updating node data...,正在更新节点数据...,node ဒေတာကို အပ်ဒိတ်လုပ်နေသည်...,hardcoded,,MainActivity.kt:162
+hc_update_node_subscription_address_p,>>>>>>>>> Update node subscription address: ${profileActive.uuid} ${profileActive.source},>>>>>>>>> 更新节点订阅地址：${profileActive.uuid}  ${profileActive.source},>>>>>>>>> အပ်ဒိတ် node စာရင်းသွင်းမှုလိပ်စာ- ${profileActive.uuid} ${profileActive.source},hardcoded,,MainActivity.kt:452
+hc_update_node_subscription_address_c,>>>>>>>>> Update node subscription address catch: ${e.message},>>>>>>>>> 更新节点订阅地址 catch：${e.message},>>>>>>>>> အပ်ဒိတ် node စာရင်းသွင်းခြင်းလိပ်စာဖမ်းခြင်း- ${e.message},hardcoded,,MainActivity.kt:455
+hc_update_node_subscription_address_c_2,>>>>>>>>> Update node subscription address completed finally,>>>>>>>>> 更新节点订阅地址 完成 finally,>>>>>>>>> Update node subscription address ပြီးဆုံးသွားပါပြီ။,hardcoded,,MainActivity.kt:458
+hc_query_the_system_mode_at_runtime_s,Query the system mode at runtime: ${state},运行时查询系统mode模式： ${state},runtime တွင် စနစ်မုဒ်ကို မေးမြန်းပါ- ${state},hardcoded,,MainActivity.kt:477
+hc_mode_providers_providers,Mode providers: ${providers},模式providers： ${providers},မုဒ်ဝန်ဆောင်မှုပေးသူများ- ${providers},hardcoded,,MainActivity.kt:484
+hc_current_subscription_file_activepr,Current subscription file: ${activeProfile},当前订阅文件：${activeProfile},လက်ရှိ စာရင်းသွင်းမှု ဖိုင်- ${activeProfile},hardcoded,,MainActivity.kt:533
+hc_requesting_node_data,Requesting node data...,正在请求节点数据...,node ဒေတာကို တောင်းဆိုနေသည်...,hardcoded,,MainActivity.kt:536
+hc_failed_to_initialize_node_data_ple,"Failed to initialize node data, please check the network and try again",初始化节点数据失败，请检查网络重试,node ဒေတာကို အစပျိုးရန် မအောင်မြင်ပါ၊ ကျေးဇူးပြု၍ ကွန်ရက်ကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။,hardcoded,,MainActivity.kt:581
+hc_current_subscription_files_activep,Current subscription files >> ${activeProfile.type.name} ${activeProfile.uuid} ${activeProfile.imported},当前订阅文件>> ${activeProfile.type.name}  ${activeProfile.uuid} ${activeProfile.imported},လက်ရှိ စာရင်းသွင်းမှုဖိုင်များ >> ${activeProfile.type.name} ${activeProfile.uuid} ${activeProfile.imported},hardcoded,,MainActivity.kt:656
+hc_cache_configuration_mode_preferenc,Cache configuration mode: ${PreferenceManager.modeName},缓存配置模式：${PreferenceManager.modeName},ကက်ရှ်ဖွဲ့စည်းပုံမုဒ်- ${PreferenceManager.modeName},hardcoded,,MainActivity.kt:718
+hc_mode_switch_clash_mode_is_now_set,Mode switch Clash mode is now set to: ${override.mode},模式切换 Clash mode is now set to: ${override.mode},မုဒ်ပြောင်းခြင်း Clash mode ကို ယခုသတ်မှတ်ထားသည်- ${override.mode},hardcoded,,MainActivity.kt:738
+hc_mode_switching,Mode switching>>>>>>>>>>>>>>,模式切换>>>>>>>>>>>>>,မုဒ်ပြောင်းခြင်း>>>>>>>>>>>>>>,hardcoded,,MainActivity.kt:744
+hc_mode_switching_2,Mode switching>>>>>>>>>>>>>>:,模式切换>>>>>>>>>>>>>:,မုဒ်ပြောင်းခြင်း>>>>>>>>>>>>>>:,hardcoded,,MainActivity.kt:751
+hc_ordering_now,Ordering now...,正在下单中...,အခုပဲ အော်ဒါတင်လိုက်ပါတယ်...,hardcoded,,ConfigOrderDesign.kt:53
+hc_order_failed_submitresponse_messag,Order failed:${submitResponse.message},下单失败:${submitResponse.message},မှာယူမှု မအောင်မြင်ပါ-${submitResponse.message},hardcoded,,ConfigOrderDesign.kt:80
+hc_product_name_plan_name,Product name: ${plan?.name},商品名称：${plan?.name},ထုတ်ကုန်အမည်- ${plan?.name},hardcoded,,ConfigOrderDesign.kt:98
+hc_type_cycle_disposable,Type/Cycle: Disposable,类型/周期：一次性,အမျိုးအစား/သံသရာ- တစ်ခါသုံး,hardcoded,,ConfigOrderDesign.kt:100
+hc_type_period_monthly,Type/Period: Monthly,类型/周期：按月,အမျိုးအစား/ကာလ- လစဉ်,hardcoded,,ConfigOrderDesign.kt:103
+hc_product_traffic_plan_transfer_enab,Product traffic: ${plan?.transfer_enable} GB,商品流量：${plan?.transfer_enable} GB,ထုတ်ကုန်အသွားအလာ- ${plan?.transfer_enable} GB,hardcoded,,ConfigOrderDesign.kt:109
+hc_quarterly,quarterly,按季,သုံးလတစ်ကြိမ်,hardcoded,,ConfigOrderDesign.kt:148
+hc_one_year,one year,一年,တစ်နှစ်,hardcoded,,ConfigOrderDesign.kt:161
+hc_checking_out,Checking out...,正在结账中...,စစ်ဆေးနေသည်...,hardcoded,,SubmitOrderViewDesign.kt:65
+hc_kind_tips,Kind tips,温馨提示,ကြင်နာတတ်တဲ့ အကြံပြုချက်,hardcoded,,SubmitOrderViewDesign.kt:87
+hc_if_the_account_does_not_arrive_aft,"If the account does not arrive after completing the payment, please restart the client to synchronize the subscription package duration.",完成支付后若未到账，请重启一下客户端即可同步订阅套餐时长。,ငွေပေးချေမှုပြီးသည်နှင့် အကောင့်သို့ မရောက်ပါက၊ စာရင်းသွင်းမှုပက်ကေ့ချ်ကြာချိန်ကို ထပ်တူပြုရန် ဖောက်သည်အား ပြန်လည်စတင်ပါ။,hardcoded,,SubmitOrderViewDesign.kt:88
+hc_settlement_request_failed_submitre,Settlement request failed: ${submitResponse.message},结算请求失败:${submitResponse.message},ဖြေရှင်းရန် တောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,SubmitOrderViewDesign.kt:125
+hc_settlement_failed_requesting_data,Settlement failed: Requesting data failed,结算失败:请求数据失败,ဖြေရှင်းမှု မအောင်မြင်ပါ- ဒေတာတောင်းခံခြင်း မအောင်မြင်ပါ။,hardcoded,,SubmitOrderViewDesign.kt:130
+hc_request_order_data,Request order data...,请求订单数据...,မှာယူမှုဒေတာတောင်းရန်...,hardcoded,,SubmitOrderViewDesign.kt:147
+hc_handling_fee_item_handling_fee_per,Handling fee: ${item.handling_fee_percent ?:,手续费：${item.handling_fee_percent ?:,ကိုင်တွယ်ခ- ${item.handling_fee_percent ?:,hardcoded,,SubmitOrderViewDesign.kt:182
+hc_order_request_failed_submitrespons,Order request failed: ${submitResponse.message},订单请求失败:${submitResponse.message},မှာယူမှုတောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,SubmitOrderViewDesign.kt:239
+hc_product_name_data_plan_name,Product name: ${data?.plan?.name},商品名称：${data?.plan?.name},ထုတ်ကုန်အမည်- ${data?.plan?.name},hardcoded,,SubmitOrderViewDesign.kt:268
+hc_order_number_data_trade_no,Order number: ${data?.trade_no},订单号：${data?.trade_no},အော်ဒါနံပါတ်- ${data?.trade_no},hardcoded,,SubmitOrderViewDesign.kt:269
+hc_type_period_data_periodzh,Type/Period: ${data?.periodZh},类型/周期：${data?.periodZh},အမျိုးအစား/ကာလ- ${data?.periodZh},hardcoded,,SubmitOrderViewDesign.kt:273
+hc_product_traffic_data_plan_transfer,Product traffic: ${data?.plan?.transfer_enable} GB,商品流量：${data?.plan?.transfer_enable} GB,ထုတ်ကုန်အသွားအလာ- ${data?.plan?.transfer_enable} GB,hardcoded,,SubmitOrderViewDesign.kt:274
+hc_creation_time_formattimestamp_data,Creation time: ${ formatTimestamp((data?.created_at ?: 0) * 1000L)},创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)},ဖန်တီးချိန်- ${ formatTimestamp((data?.created_at ?: 0) * 1000L)},hardcoded,,SubmitOrderViewDesign.kt:275
+hc_please_enter_the_title_and_content,Please enter the title and content of the work order,请输入工单标题和内容,အလုပ်မှာယူမှု၏ ခေါင်းစဉ်နှင့် အကြောင်းအရာကို ကျေးဇူးပြု၍ ထည့်သွင်းပါ။,hardcoded,,HelpDesign.kt:160
+hc_submitting,Submitting...,正在提交...,တင်ပြနေသည်...,hardcoded,,HelpDesign.kt:204
+hc_submission_successful,Submission successful,提交成功,တင်ပြမှု အောင်မြင်ပါသည်။,hardcoded,,HelpDesign.kt:223
+hc_submission_failed_submitresponse_m,Submission failed: ${submitResponse.message},提交失败: ${submitResponse.message},တင်ပြမှု မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,HelpDesign.kt:236
+hc_submission_failed,Submission failed,提交失败,တင်ပြမှု မအောင်မြင်ပါ။,hardcoded,,HelpDesign.kt:241
+hc_this_subscription_is_valid_for_a_l,This subscription is valid for a long time,该订阅长期有效,ဤစာရင်းသွင်းမှုသည် အချိန်ကြာမြင့်စွာ အကျုံးဝင်ပါသည်။,hardcoded,,ProfileDesign.kt:96
+hc_expiration_time_formattimestamp_ap,Expiration time: ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)},到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)},သက်တမ်းကုန်ဆုံးချိန်- ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)},hardcoded,,ProfileDesign.kt:98
+hc_used_string_format,Used ${String.format(,已用 ${String.format(,${String.format(,hardcoded,,ProfileDesign.kt:104
+hc_usd_gb_total_total_gb,", usd)}GB/total ${total}GB",", usd)}GB/总计 ${total}GB",", usd)}GB/စုစုပေါင်း ${total}GB",hardcoded,,ProfileDesign.kt:104
+hc_not_subscribed_to_any_package,Not subscribed to any package,未订阅任何套餐,မည်သည့်ပက်ကေ့ဂျ်မှ စာရင်းသွင်းထားခြင်းမရှိပါ။,hardcoded,,ProfileDesign.kt:121
+hc_expired,Expired,已过期,သက်တမ်းကုန်သွားပြီ,hardcoded,,ProfileDesign.kt:122
+hc_0gb_used_0gb_total,0GB used/0GB total,已用 0GB/总计 0GB,0GB အသုံးပြုပြီး စုစုပေါင်း 0GB,hardcoded,,ProfileDesign.kt:123
+hc_loading_failed_error_message,Loading failed: ${error.message},加载失败: ${error.message},တင်ခြင်း မအောင်မြင်ပါ- ${error.message},hardcoded,,BaseListActivity.kt:269
+hc_generating,Generating...,正在生成中...,ထုတ်လုပ်နေသည်...,hardcoded,,InvitationDesign.kt:56
+hc_generation_failed_submitresponse_m,Generation failed: ${submitResponse.message},生成失败: ${submitResponse.message},မျိုးဆက် မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,InvitationDesign.kt:79
+hc_build_failed,Build failed,生成失败,တည်ဆောက်မှု မအောင်မြင်ပါ။,hardcoded,,InvitationDesign.kt:84
+hc_by_far_the_best_ladder_i_have_ever,"By far the best ladder I have ever used, playing HD videos from Youtube and Netflix has never been easier. \n\n",目前为止我用过最好的梯子，播放Youtube、Netflix高清视频从未如此轻松。\n\n,Youtube နှင့် Netflix တို့မှ HD ဗီဒီယိုများကို ကျွန်ုပ်အသုံးပြုဖူးသမျှ အကောင်းဆုံးလှေကားသည် မည်သည့်အခါမျှ မလွယ်ကူပါ။ \n\n,hardcoded,,InvitationDesign.kt:101
+hc_download_link_recommended_to_use_c,Download link (recommended to use Chrome browser): ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n,下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n,ဒေါင်းလုဒ်လင့်ခ် (Chrome ဘရောက်ဆာကို အသုံးပြုရန် အကြံပြုထားသည်- ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n,hardcoded,,InvitationDesign.kt:102
+hc_after_installation_open_and_fill_i,"After installation, open and fill in my invitation code: ${code} You can get 3 more days of membership! \n",安装后打开填写我的邀请码：${code} 你能多得3天会员!\n,ထည့်သွင်းပြီးနောက်၊ ဖွင့်ပြီး ကျွန်ုပ်၏ ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပါ- ${code} သင်သည် နောက်ထပ် 3 ရက်အဖွဲ့ဝင်ခြင်းကို ရနိုင်သည်။ \n,hardcoded,,InvitationDesign.kt:103
+hc_recommended_copy,Recommended copy,推荐文案,အကြံပြုမိတ္တူ,hardcoded,,InvitationDesign.kt:106
+hc_share_now,Share now,立即分享,ယခုမျှဝေပါ။,hardcoded,,InvitationDesign.kt:108
+hc_copy_recommendation_copy,Copy recommendation copy,复制推荐文案,အကြံပြုချက် မိတ္တူကူးယူပါ။,hardcoded,,InvitationDesign.kt:109
+hc_share_with_friends,Share with friends,分享给朋友,သူငယ်ချင်းများနှင့်မျှဝေပါ။,hardcoded,,InvitationDesign.kt:122
+hc_successfully_copied_to_clipboard,Successfully copied to clipboard,复制成功到剪切板,ကလစ်ဘုတ်သို့ အောင်မြင်စွာ ကူးယူထားပါသည်။,hardcoded,,InvitationDesign.kt:162
+hc_retrieving,Retrieving...,正在获取中...,ပြန်လည်ရယူနေသည်...,hardcoded,,InvitationDesign.kt:169
+hc_item_people,${item}people,${item}人,${item}လူတွေ,hardcoded,,InvitationDesign.kt:187
+hc_traffic_data_transfer_enable_0_gb,Traffic: ${data.transfer_enable ?: 0}GB,流量：${data.transfer_enable ?: 0}GB,ယာဉ်အသွားအလာ- ${data.transfer_enable ?: 0}GB,hardcoded,,PlanDataAdapter.kt:84
+hc_month_price_30_yuan_day,",month_price/30)}yuan/day",",month_price/30)}元/天",၊month_price/30)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:94
+hc_quarter_price_90_yuan_day,",quarter_price/90)}yuan/day",",quarter_price/90)}元/天",၊quarter_price/90)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:101
+hc_half_year_price_180_yuan_day,",half_year_price/180)}yuan/day",",half_year_price/180)}元/天",၊half_year_price/180)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:108
+hc_year_price_360_yuan_day,",year_price/360)}yuan/day",",year_price/360)}元/天",၊year_price/360)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:115
+hc_traffic_data_transfer_enable_0_gb_2,Traffic: ${data.transfer_enable ?: 0}GB one-time,流量：${data.transfer_enable ?: 0}GB 一次性,အသွားအလာ- ${data.transfer_enable ?: 0}GB တစ်ကြိမ်,hardcoded,,PlanDataAdapter.kt:123
+hc_month_price_transform_yuan_gb,",month_price/transform)}yuan/GB",",month_price/transform)}元/GB",၊month_price/transform)}ယွမ်/GB,hardcoded,,PlanDataAdapter.kt:128
+hc_flow,flow,流量,စီးဆင်း,hardcoded,,ServerListAdapter.kt:86
+hc_failover,failover,故障转移,ရှုံးနိမ့်မှု,hardcoded,,ServerListAdapter.kt:87
+hc_package_expires,Package expires,套餐到期,ပက်ကေ့ချ် သက်တမ်းကုန်သည်။,hardcoded,,ServerListAdapter.kt:88
+hc_node_abnormality,Node abnormality,节点异常,Node မူမမှန်ခြင်း။,hardcoded,,ServerListAdapter.kt:89
+hc_renewal,Renewal,续费,သက်တမ်းတိုးခြင်း။,hardcoded,,ServerListAdapter.kt:90
+hc_top_up,top up,充值,ငွေဖြည့်,hardcoded,,ServerListAdapter.kt:91
+hc_official_website,Official website,官网,တရားဝင်ဝဘ်ဆိုဒ်,hardcoded,,ServerListAdapter.kt:92
+hc_remaining,Remaining,剩余,လက်ကျန်,hardcoded,,ServerListAdapter.kt:93
+hc_usa,USA,美国,ယူအက်စ်အေ,hardcoded,,ServerListAdapter.kt:116
+hc_china,China,中国,တရုတ်,hardcoded,,ServerListAdapter.kt:118
+hc_hongkong,Hongkong,香港,ဟောင်ကောင်,hardcoded,,ServerListAdapter.kt:120
+hc_japan,Japan,日本,ဂျပန်,hardcoded,,ServerListAdapter.kt:122
+hc_singapore,Singapore,新加坡,စင်္ကာပူ,hardcoded,,ServerListAdapter.kt:124
+hc_vietnam,Vietnam,越南,ဗီယက်နမ်,hardcoded,,ServerListAdapter.kt:126
+hc_malaysia,Malaysia,马来西亚,မလေးရှား,hardcoded,,ServerListAdapter.kt:128
+hc_thailand,Thailand,泰国,ထိုင်း,hardcoded,,ServerListAdapter.kt:130
+hc_south_korea,South Korea,韩国,တောင်ကိုရီးယား,hardcoded,,ServerListAdapter.kt:132
+hc_brazil,Brazil,巴西,ဘရာဇီး,hardcoded,,ServerListAdapter.kt:134
+hc_india,India,印度,အိန္ဒိယ,hardcoded,,ServerListAdapter.kt:136
+hc_chile,Chile,智利,ချီလီ,hardcoded,,ServerListAdapter.kt:138
+hc_dubai,Dubai,迪拜,ဒူဘိုင်း,hardcoded,,ServerListAdapter.kt:140
+hc_germany,Germany,德国,ဂျာမနီ,hardcoded,,ServerListAdapter.kt:142
+hc_france,France,法国,ပြင်သစ်,hardcoded,,ServerListAdapter.kt:144
+hc_u_k,U.K.,英国,U.K.,hardcoded,,ServerListAdapter.kt:146
+hc_italy,Italy,意大利,အီတလီ,hardcoded,,ServerListAdapter.kt:148
+hc_australia,Australia,澳大利亚,သြစတြေးလျ,hardcoded,,ServerListAdapter.kt:150
+hc_t_rkiye,Türkiye,土耳其,Türkiye,hardcoded,,ServerListAdapter.kt:152
+hc_taiwan,Taiwan,台湾,ထိုင်ဝမ်,hardcoded,,ServerListAdapter.kt:153
+hc_intelligent_matching_of_optimal_ro,Intelligent matching of optimal routes,智能匹配最优路线,အကောင်းဆုံးလမ်းကြောင်းများကို ဉာဏ်ရည်ဉာဏ်သွေးနှင့် ကိုက်ညီမှုရှိသည်။,hardcoded,,ServerListAdapter.kt:203
+hc_creation_time_formattimestamp_data_2,Creation time: ${formatTimestamp(data.created_at ?: 0)},创建时间： ${formatTimestamp(data.created_at ?: 0)},ဖန်တီးချိန်- ${formatTimestamp(data.created_at ?: 0)},hardcoded,,TicketsDataAdapter.kt:82
+hc_current_status_awaiting_reply_2,Current status: awaiting reply,当前状态： 待回复,လက်ရှိအခြေအနေ- အကြောင်းပြန်ချက်ကို စောင့်ဆိုင်းနေသည်။,hardcoded,,TicketsDataAdapter.kt:84
+hc_current_status_closed,Current status: Closed,当前状态： 已关闭,လက်ရှိအခြေအနေ- ပိတ်ထားသည်။,hardcoded,,TicketsDataAdapter.kt:88
+hc_time_out,time out,超时,ခဏပွဲရပ်ခြင်း,hardcoded,,ProxyAdapter.kt:123
+hc_please_wait,Please wait...,请稍等...,ကျေးဇူးပြုပြီးခဏစောင့်ပါ...,hardcoded,,LoadingIndicator.kt:16
+hc_global_mode,global mode,全局模式,ကမ္ဘာလုံးဆိုင်ရာမုဒ်,hardcoded,,DynamicNotificationModule.kt:73

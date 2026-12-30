@@ -1,0 +1,3850 @@
+{
+ "version": 1,
+ "updated": "2026-12-30",
+ "languages": [
+  "en",
+  "zh",
+  "my"
+ ],
+ "notes": "design strings 沿用原 key；硬编码文本新 key 以 hc_ 开头（按英文自动 slug，可再改名）。my = Google Translate 初稿，待人工核对。",
+ "strings": {
+  "_new": {
+   "en": "New",
+   "zh": "新建",
+   "my": "အသစ်",
+   "src": "strings",
+   "note": ""
+  },
+  "about": {
+   "en": "About",
+   "zh": "关于",
+   "my": "အကြောင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "accept_http_content": {
+   "en": "Accept only http(s)",
+   "zh": "仅接受 http(s) 和 content 类型",
+   "my": "http(s) နှင့် အကြောင်းအရာအမျိုးအစားများကိုသာ လက်ခံသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "access_control_mode": {
+   "en": "Access Control Mode",
+   "zh": "访问控制模式",
+   "my": "ဝင်ရောက်ထိန်းချုပ်မှုမုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "access_control_packages": {
+   "en": "Access Control Packages",
+   "zh": "访问控制应用包列表",
+   "my": "ဝင်ရောက်ထိန်းချုပ်ရေး အပလီကေးရှင်း အထုပ်စာရင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "access_control_packages_summary": {
+   "en": "Configure access permission for apps",
+   "zh": "为应用配置访问权限",
+   "my": "အက်ပ်များအတွက် အသုံးပြုခွင့်များကို စီစဉ်သတ်မှတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "active_unsaved_tips": {
+   "en": "Profile needs to be saved before activation",
+   "zh": "配置文件需要在激活之前保存",
+   "my": "အသက်မသွင်းမီ ဖွဲ့စည်းမှုပုံစံဖိုင်ကို သိမ်းဆည်းထားရန် လိုအပ်သည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_all_apps": {
+   "en": "Allow all apps",
+   "zh": "允许所有应用",
+   "my": "အက်ပ်အားလုံးကို ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_bypass": {
+   "en": "Allow Bypass",
+   "zh": "允许应用绕过",
+   "my": "အက်ပ်ကို ကျော်ဖြတ်ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_bypass_summary": {
+   "en": "Allows all apps to bypass this VPN connection",
+   "zh": "允许其他应用绕过 VPN",
+   "my": "VPN ကို ကျော်ဖြတ်ရန် အခြားအက်ပ်များကို ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_clash_auto_restart": {
+   "en": "Allow App auto restart",
+   "zh": "允许 App 自动重启",
+   "my": "အက်ပ်များအား အလိုအလျောက် ပြန်လည်စတင်ရန် ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_ipv6": {
+   "en": "Allow Ipv6",
+   "zh": "允许Ipv6",
+   "my": "IPv6 ကို ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_ipv6_summary": {
+   "en": "Allows ipv6 traffic via VpnService",
+   "zh": "通过 VpnService 代理Ipv6流量",
+   "my": "VpnService မှတဆင့် Proxy Ipv6 အသွားအလာ",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_lan": {
+   "en": "Allow LAN",
+   "zh": "允许来自局域网的连接",
+   "my": "LAN မှချိတ်ဆက်မှုများကို ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "allow_origins": {
+   "en": "External Controller Allow Origins",
+   "zh": "外部控制器允许来源",
+   "my": "ပြင်ပ ထိန်းချုပ်ကိရိယာ အရင်းအမြစ်ကို ခွင့်ပြုသည်။",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "allow_private_network": {
+   "en": "External Controller Allow Private Network",
+   "zh": "外部控制器允许专用网络",
+   "my": "ပြင်ပထိန်းချုပ်ကိရိယာသည် သီးသန့်ကွန်ရက်ချိတ်ဆက်မှုကို ခွင့်ပြုသည်။",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "allow_selected_apps": {
+   "en": "Allow selected apps",
+   "zh": "仅允许已选择的应用",
+   "my": "ရွေးချယ်ထားသောအက်ပ်များကိုသာ ခွင့်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "always": {
+   "en": "Always",
+   "zh": "Always",
+   "my": "အမြဲတမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "always_dark": {
+   "en": "Always Dark",
+   "zh": "总是暗黑模式",
+   "my": "အမြဲတမ်း အမှောင်မုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "always_light": {
+   "en": "Always Light",
+   "zh": "总是明亮模式",
+   "my": "အမြဲတမ်းတောက်ပသောမုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "app": {
+   "en": "App",
+   "zh": "应用",
+   "my": "လျှောက်လွှာ",
+   "src": "strings",
+   "note": ""
+  },
+  "append_system_dns": {
+   "en": "Append System DNS",
+   "zh": "追加系统 DNS",
+   "my": "စနစ် DNS ကို ထပ်ထည့်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "application_broken": {
+   "en": "Application Broken",
+   "zh": "应用损坏",
+   "my": "App ပျက်သွားတယ်။",
+   "src": "strings",
+   "note": ""
+  },
+  "application_broken_tips": {
+   "en": "App lacks the necessary runtime components, which is usually caused by downloading an incomplete apk.",
+   "zh": "应用缺少必要的运行组件，这通常由于下载不完整的 apk 导致。",
+   "my": "မကြာခဏ မပြည့်စုံသော apk ကို ဒေါင်းလုဒ်လုပ်ခြင်းကြောင့် လုပ်ဆောင်ရန် လိုအပ်သော အစိတ်အပိုင်းများ အက်ပ်တွင် ပျောက်ဆုံးနေပါသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "application_crashed": {
+   "en": "Application Crashed",
+   "zh": "应用崩溃",
+   "my": "အက်ပ်ပျက်သွားသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "at_least_15_minutes": {
+   "en": "At least 15 minutes or empty",
+   "zh": "至少 15 分钟",
+   "my": "အနည်းဆုံး 15 မိနစ်",
+   "src": "strings",
+   "note": ""
+  },
+  "authentication": {
+   "en": "Authentication",
+   "zh": "认证",
+   "my": "အောင်လက်မှတ်",
+   "src": "strings",
+   "note": ""
+  },
+  "auto_restart": {
+   "en": "Auto Restart",
+   "zh": "自动重启",
+   "my": "အလိုအလျောက်ပြန်လည်စတင်သည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "auto_update": {
+   "en": "Auto Update",
+   "zh": "自动更新",
+   "my": "အလိုအလျောက်အပ်ဒိတ်များ",
+   "src": "strings",
+   "note": ""
+  },
+  "auto_update_minutes": {
+   "en": "Auto Update (Minutes)",
+   "zh": "自动更新 (分钟)",
+   "my": "အလိုအလျောက်အပ်ဒိတ် (မိနစ်)",
+   "src": "strings",
+   "note": ""
+  },
+  "behavior": {
+   "en": "Behavior",
+   "zh": "行为",
+   "my": "အနေအထိုင်",
+   "src": "strings",
+   "note": ""
+  },
+  "bind_address": {
+   "en": "Bind Address",
+   "zh": "监听地址",
+   "my": "နားထောင်ရန်လိပ်စာ",
+   "src": "strings",
+   "note": ""
+  },
+  "blacklist": {
+   "en": "Black List",
+   "zh": "黑名单",
+   "my": "အမည်ပျက်စာရင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "block_loopback": {
+   "en": "Block Loopback",
+   "zh": "阻止本地回环",
+   "my": "Local loopback ကို တားဆီးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "block_loopback_summary": {
+   "en": "Block loopback connections",
+   "zh": "阻止本地回环连接",
+   "my": "ဒေသတွင်း လှည့်ပတ်ချိတ်ဆက်မှုများကို တားဆီးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "browse_configuration_providers": {
+   "en": "",
+   "zh": "浏览配置文件和外部资源",
+   "my": "ဖွဲ့စည်းမှုပုံစံဖိုင်များနှင့် ပြင်ပအရင်းအမြစ်များကို ရှာဖွေကြည့်ရှုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "browse_files": {
+   "en": "Browse Files",
+   "zh": "浏览文件",
+   "my": "ဖိုင်များကိုကြည့်ရှုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "bypass_private_network": {
+   "en": "Bypass Private Network",
+   "zh": "绕过私有网络",
+   "my": "သီးသန့်ကွန်ရက်ကို ကျော်ဖြတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "bypass_private_network_summary": {
+   "en": "Bypass private network addresses",
+   "zh": "绕过私有网络地址",
+   "my": "သီးသန့်ကွန်ရက်လိပ်စာများကို ရှောင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "cancel": {
+   "en": "Cancel",
+   "zh": "取消",
+   "my": "မလုပ်တော့",
+   "src": "strings",
+   "note": ""
+  },
+  "clash_logcat": {
+   "en": "LinkVPN Logcat",
+   "zh": "LinkVPN 日志捕捉工具",
+   "my": "LinkVPN Log Capture Tool",
+   "src": "strings",
+   "note": ""
+  },
+  "clash_meta_core": {
+   "en": "Clash Meta Core",
+   "zh": "Clash Meta 核心",
+   "my": "Clash Meta Core",
+   "src": "strings",
+   "note": ""
+  },
+  "clash_meta_for_android": {
+   "en": "LinkVPN",
+   "zh": "LinkVPN",
+   "my": "LinkVPN",
+   "src": "strings",
+   "note": ""
+  },
+  "clash_meta_wiki": {
+   "en": "Clash Meta Wiki",
+   "zh": "Clash Meta Wiki",
+   "my": "Clash Meta Wiki",
+   "src": "strings",
+   "note": ""
+  },
+  "clash_wiki": {
+   "en": "",
+   "zh": "Clash Wiki",
+   "my": "Clash Wiki",
+   "src": "strings",
+   "note": ""
+  },
+  "close": {
+   "en": "Close",
+   "zh": "关闭",
+   "my": "ပိတ်ခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "compatible": {
+   "en": "Compatible",
+   "zh": "兼容",
+   "my": "သဟဇာတ",
+   "src": "strings",
+   "note": ""
+  },
+  "copied": {
+   "en": "Copied",
+   "zh": "已复制",
+   "my": "ကူးယူသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "create_profile": {
+   "en": "Create Profile",
+   "zh": "创建配置",
+   "my": "ဖွဲ့စည်းမှုပုံစံဖန်တီးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "dark_mode": {
+   "en": "Dark Mode",
+   "zh": "暗黑模式",
+   "my": "အမှောင်မုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "debug": {
+   "en": "Debug",
+   "zh": "调试",
+   "my": "အမှားအယွင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "default_": {
+   "en": "Default",
+   "zh": "默认",
+   "my": "ပုံသေ",
+   "src": "strings",
+   "note": ""
+  },
+  "default_name_server": {
+   "en": "Default Name Server",
+   "zh": "Default Name Server",
+   "my": "မူရင်းအမည် ဆာဗာ",
+   "src": "strings",
+   "note": ""
+  },
+  "delay": {
+   "en": "Delay",
+   "zh": "延迟",
+   "my": "နှောင့်နှေးခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "delay_test": {
+   "en": "Delay Test",
+   "zh": "延迟测试",
+   "my": "စမ်းသပ်မှုနှောင့်နှေး",
+   "src": "strings",
+   "note": ""
+  },
+  "delete": {
+   "en": "Delete",
+   "zh": "删除",
+   "my": "ဖျက်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "delete_all_logs": {
+   "en": "Delete All Logs",
+   "zh": "删除所有日志",
+   "my": "မှတ်တမ်းအားလုံးကို ဖျက်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "delete_all_logs_warn": {
+   "en": "All historical logs will *LOST*",
+   "zh": "所有历史日志将丢失",
+   "my": "သမိုင်းမှတ်တိုင်များ အားလုံး ပျောက်ကွယ်သွားမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "deny_selected_apps": {
+   "en": "Deny selected apps",
+   "zh": "不允许已选择的应用",
+   "my": "ရွေးချယ်ထားသောအက်ပ်များကို ခွင့်မပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "detail": {
+   "en": "Detail",
+   "zh": "详情",
+   "my": "အသေးစိတ်",
+   "src": "strings",
+   "note": ""
+  },
+  "direct_mode": {
+   "en": "Direct Mode",
+   "zh": "直连模式",
+   "my": "တိုက်ရိုက်ချိတ်ဆက်မှုမုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "disable_sniffer": {
+   "en": "Disable Sniffer",
+   "zh": "Disable Sniffer",
+   "my": "Sniffer ကို ပိတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "disabled": {
+   "en": "Disabled",
+   "zh": "已禁用",
+   "my": "မသန်စွမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "dns": {
+   "en": "DNS",
+   "zh": "DNS",
+   "my": "DNS",
+   "src": "strings",
+   "note": ""
+  },
+  "dns_hijacking": {
+   "en": "DNS Hijacking",
+   "zh": "DNS 劫持",
+   "my": "DNS အပိုင်စီးခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "dns_hijacking_summary": {
+   "en": "Handle all dns packet",
+   "zh": "处理所有 DNS 数据包",
+   "my": "DNS packet အားလုံးကို လုပ်ဆောင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "document": {
+   "en": "Document",
+   "zh": "文档",
+   "my": "စာရွက်စာတမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "domain_fallback": {
+   "en": "Domain Fallback",
+   "zh": "域名 Fallback",
+   "my": "ဒိုမိန်းအမည် Fallback",
+   "src": "strings",
+   "note": ""
+  },
+  "donate": {
+   "en": "Donate",
+   "zh": "捐赠",
+   "my": "လှူပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "dont_modify": {
+   "en": "Do not modify",
+   "zh": "不修改",
+   "my": "မပြင်ပါနှင့်",
+   "src": "strings",
+   "note": ""
+  },
+  "doubles": {
+   "en": "Double",
+   "zh": "双列",
+   "my": "နှစ်ထပ်အတန်း",
+   "src": "strings",
+   "note": ""
+  },
+  "duplicate": {
+   "en": "Duplicate",
+   "zh": "复制",
+   "my": "ကော်ပီ",
+   "src": "strings",
+   "note": ""
+  },
+  "edit": {
+   "en": "Edit",
+   "zh": "编辑",
+   "my": "တည်းဖြတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "empty": {
+   "en": "Empty",
+   "zh": "置空",
+   "my": "ကွက်လပ်ထားပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "empty_name": {
+   "en": "Empty Name",
+   "zh": "空名称",
+   "my": "ဗလာအမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "enabled": {
+   "en": "Enabled",
+   "zh": "已启用",
+   "my": "ဖွင့်ထားသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "enhanced_mode": {
+   "en": "Enhanced Mode",
+   "zh": "增强模式",
+   "my": "မြှင့်တင်မုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "error": {
+   "en": "Error",
+   "zh": "错误",
+   "my": "အမှား",
+   "src": "strings",
+   "note": ""
+  },
+  "exit_without_save": {
+   "en": "Exit without Save",
+   "zh": "退出而不保存",
+   "my": "မသိမ်းဘဲ ထွက်လိုက်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "exit_without_save_warning": {
+   "en": "All changed will *LOST*",
+   "zh": "所有变更将会丢失",
+   "my": "ပြောင်းလဲမှုအားလုံး ဆုံးရှုံးသွားပါမည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "export": {
+   "en": "Export",
+   "zh": "导出",
+   "my": "တင်ပို့ခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "export_to_clipboard": {
+   "en": "Export to Clipboard",
+   "zh": "导出至剪切板",
+   "my": "ကလစ်ဘုတ်သို့ တင်ပို့ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "external": {
+   "en": "External",
+   "zh": "外部",
+   "my": "ပြင်ပ",
+   "src": "strings",
+   "note": ""
+  },
+  "external_control_activity": {
+   "en": "External Control",
+   "zh": "External Control",
+   "my": "ပြင်ပထိန်းချုပ်မှု",
+   "src": "strings",
+   "note": ""
+  },
+  "external_control_started": {
+   "en": "LinkVPN service started",
+   "zh": "VPN服务已启动",
+   "my": "VPN ဝန်ဆောင်မှုကို စတင်လိုက်ပါပြီ။",
+   "src": "strings",
+   "note": ""
+  },
+  "external_control_stopped": {
+   "en": "LinkVPN service stopped",
+   "zh": "VPN服务已停止",
+   "my": "VPN ဝန်ဆောင်မှု ရပ်တန့်သွားပါပြီ။",
+   "src": "strings",
+   "note": ""
+  },
+  "external_controller": {
+   "en": "External Controller",
+   "zh": "外部控制器",
+   "my": "ပြင်ပထိန်းချုပ်ကိရိယာ",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "external_controller_tls": {
+   "en": "External Controller TLS",
+   "zh": "外部控制器 TLS",
+   "my": "ပြင်ပ ထိန်းချုပ်ကိရိယာ TLS",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "fakeip": {
+   "en": "Fake-IP to domain mapping",
+   "zh": "Fake-IP 至 域名映射",
+   "my": "ဒိုမိန်းအမည်သို့ မြေပုံအတု-IP",
+   "src": "strings",
+   "note": ""
+  },
+  "fakeip_filter": {
+   "en": "Fake-IP Filter",
+   "zh": "FakeIP 过滤器",
+   "my": "FakeIP စစ်ထုတ်မှု",
+   "src": "strings",
+   "note": ""
+  },
+  "fakeip_filter_mode": {
+   "en": "Fake-IP Filter Mode",
+   "zh": "FakeIP 过滤器模式",
+   "my": "FakeIP စစ်ထုတ်မှုမုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "fallback": {
+   "en": "Fallback Name Server",
+   "zh": "Fallback Name Server",
+   "my": "Fallback အမည် ဆာဗာ",
+   "src": "strings",
+   "note": ""
+  },
+  "feedback": {
+   "en": "Feedback",
+   "zh": "反馈",
+   "my": "တုံ့ပြန်ချက်",
+   "src": "strings",
+   "note": ""
+  },
+  "file": {
+   "en": "File",
+   "zh": "文件",
+   "my": "စာရွက်စာတမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "file_exported": {
+   "en": "File Exported",
+   "zh": "文件已导出",
+   "my": "ဖိုင်ကို တင်ပို့ပြီးပါပြီ။",
+   "src": "strings",
+   "note": ""
+  },
+  "file_name": {
+   "en": "File Name",
+   "zh": "文件名",
+   "my": "ဖိုင်နာမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "files": {
+   "en": "Files",
+   "zh": "文件",
+   "my": "စာရွက်စာတမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "filter": {
+   "en": "Filter",
+   "zh": "过滤",
+   "my": "ဇကာ",
+   "src": "strings",
+   "note": ""
+  },
+  "find_process_mode": {
+   "en": "Find Process Mode",
+   "zh": "Find Process Mode",
+   "my": "လုပ်ငန်းစဉ်မုဒ်ကိုရှာပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "follow_system_android_10": {
+   "en": "Follow System (Android 10+)",
+   "zh": "跟随系统 (Android 10+)",
+   "my": "စနစ်အား လိုက်နာပါ (Android 10+)",
+   "src": "strings",
+   "note": ""
+  },
+  "force_dns_mapping": {
+   "en": "Force DNS Mapping",
+   "zh": "Force DNS Mapping",
+   "my": "DNS Mapping ကို အတင်းလုပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "force_domain": {
+   "en": "Force Domain",
+   "zh": "Force Domain",
+   "my": "အတင်းလုပ်လိုက်တယ်။",
+   "src": "strings",
+   "note": ""
+  },
+  "force_enable": {
+   "en": "Force Enable",
+   "zh": "强制启用",
+   "my": "အတင်းဖွင့်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "format_days_ago": {
+   "en": "%d days ago",
+   "zh": "%d 天前",
+   "my": "%d လွန်ခဲ့သည့်ရက်များ",
+   "src": "strings",
+   "note": ""
+  },
+  "format_elements": {
+   "en": "%d elements",
+   "zh": "%d 个条目",
+   "my": "%d ပစ္စည်းများ",
+   "src": "strings",
+   "note": ""
+  },
+  "format_fetching_configuration": {
+   "en": "Fetching configuration from '%s'",
+   "zh": "正在从 %s 下载配置文件",
+   "my": "%sမှ စီစဉ်ဖွဲ့စည်းမှုဖိုင်ကို ဒေါင်းလုဒ်လုပ်နေသည်",
+   "src": "strings",
+   "note": ""
+  },
+  "format_fetching_provider": {
+   "en": "Fetching provider '%s'",
+   "zh": "正在下载外部资源 %s",
+   "my": "ပြင်ပအရင်းအမြစ်များကို ဒေါင်းလုဒ်လုပ်နေသည် %s",
+   "src": "strings",
+   "note": ""
+  },
+  "format_hours_ago": {
+   "en": "%d hours ago",
+   "zh": "%d 小时前",
+   "my": "%d နာရီက",
+   "src": "strings",
+   "note": ""
+  },
+  "format_minutes": {
+   "en": "%d min",
+   "zh": "%d 分钟",
+   "my": "%d မိနစ်",
+   "src": "strings",
+   "note": ""
+  },
+  "format_minutes_ago": {
+   "en": "%d min ago",
+   "zh": "%d 分钟前",
+   "my": "%d လွန်ခဲ့သော မိနစ်က",
+   "src": "strings",
+   "note": ""
+  },
+  "format_months_ago": {
+   "en": "%d months ago",
+   "zh": "%d 月前",
+   "my": "%d လွန်ခဲ့သောလ",
+   "src": "strings",
+   "note": ""
+  },
+  "format_profile_activated": {
+   "en": "%s Activated",
+   "zh": "%s 已激活",
+   "my": "%s ရပါပြီ။",
+   "src": "strings",
+   "note": ""
+  },
+  "format_provider_type": {
+   "en": "%1$s(%2$s)",
+   "zh": "%1$s(%2$s)",
+   "my": "%1$s(%2$s)",
+   "src": "strings",
+   "note": ""
+  },
+  "format_traffic_forwarded": {
+   "en": "%s Forwarded",
+   "zh": "%s 已转发",
+   "my": "%s ပြန်တင်ထားသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "format_type_unsaved": {
+   "en": "%s (Unsaved)",
+   "zh": "%s (未保存)",
+   "my": "%s (မသိမ်းဆည်းပါ)",
+   "src": "strings",
+   "note": ""
+  },
+  "format_update_provider_failure": {
+   "en": "Update %1$s: %2$s",
+   "zh": "更新 %1$s: %2$s",
+   "my": "%1$s အပ်ဒိတ်- %2$s",
+   "src": "strings",
+   "note": ""
+  },
+  "format_years_ago": {
+   "en": "%d years ago",
+   "zh": "%d 年前",
+   "my": "%d လွန်ခဲ့သောနှစ်များ",
+   "src": "strings",
+   "note": ""
+  },
+  "general": {
+   "en": "General",
+   "zh": "常规",
+   "my": "သမားရိုးကျ",
+   "src": "strings",
+   "note": ""
+  },
+  "geodata_mode": {
+   "en": "Geodata Mode",
+   "zh": "Geodata Mode",
+   "my": "Geodata မုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "geofile_import_failed": {
+   "en": "Import failed",
+   "zh": "导入失败",
+   "my": "တင်သွင်းမှု မအောင်မြင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "geofile_imported": {
+   "en": "%1$s imported",
+   "zh": "%1$s 已导入",
+   "my": "%1$s တင်သွင်းသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "geofile_unknown_db_format": {
+   "en": "Unknown Database format",
+   "zh": "数据库类型错误",
+   "my": "ဒေတာဘေ့စ်အမျိုးအစား အမှားအယွင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "geofile_unknown_db_format_message": {
+   "en": "Only %1$s are supported",
+   "zh": "只支持 %1$s 格式的Geo数据库",
+   "my": "Geo ဒေတာဘေ့စ်ကို %1$s ဖော်မတ်ဖြင့်သာ ပံ့ပိုးသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "geoip_fallback": {
+   "en": "GeoIP Fallback",
+   "zh": "GeoIP Fallback",
+   "my": "GeoIP Fallback",
+   "src": "strings",
+   "note": ""
+  },
+  "geoip_fallback_code": {
+   "en": "GeoIP Fallback Code",
+   "zh": "GeoIP Fallback 区域代码",
+   "my": "GeoIP Fallback ဒေသကုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "geox_files": {
+   "en": "Geo Files",
+   "zh": "Geo Files",
+   "my": "ဘူမိဖိုင်များ",
+   "src": "strings",
+   "note": ""
+  },
+  "geox_geoip": {
+   "en": "GeoIp Url",
+   "zh": "GeoIp Url",
+   "my": "GeoIpUrl",
+   "src": "strings",
+   "note": ""
+  },
+  "geox_geosite": {
+   "en": "Geosite Url",
+   "zh": "Geosite Url",
+   "my": "Geosite Url",
+   "src": "strings",
+   "note": ""
+  },
+  "geox_mmdb": {
+   "en": "MMDB Url",
+   "zh": "MMDB Url",
+   "my": "MMDB Url",
+   "src": "strings",
+   "note": ""
+  },
+  "geox_url_setting": {
+   "en": "GeoX Url Setting",
+   "zh": "GeoX Url Setting",
+   "my": "GeoX Url ဆက်တင်",
+   "src": "strings",
+   "note": ""
+  },
+  "github_issues": {
+   "en": "Github Issues",
+   "zh": "Github Issues",
+   "my": "Github ပြဿနာများ",
+   "src": "strings",
+   "note": ""
+  },
+  "github_releases": {
+   "en": "Github Releases",
+   "zh": "Github Releases",
+   "my": "Github ထုတ်ဝေသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "global_mode": {
+   "en": "Global Mode",
+   "zh": "全局模式",
+   "my": "ကမ္ဘာလုံးဆိုင်ရာမုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "help": {
+   "en": "Help",
+   "zh": "帮助",
+   "my": "ကူညီကြပါ",
+   "src": "strings",
+   "note": ""
+  },
+  "history": {
+   "en": "History",
+   "zh": "历史",
+   "my": "သမိုင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "hosts": {
+   "en": "Hosts",
+   "zh": "Hosts",
+   "my": "မိတ်ဆုံစားပွဲ",
+   "src": "strings",
+   "note": ""
+  },
+  "http": {
+   "en": "HTTP",
+   "zh": "HTTP",
+   "my": "HTTP",
+   "src": "strings",
+   "note": ""
+  },
+  "http_port": {
+   "en": "HTTP Port",
+   "zh": "HTTP 端口",
+   "my": "HTTP ပေါက်",
+   "src": "strings",
+   "note": ""
+  },
+  "import_": {
+   "en": "Import",
+   "zh": "导入",
+   "my": "တင်သွင်းခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "import_asn_file": {
+   "en": "Import ASN Database",
+   "zh": "导入 ASN 数据库",
+   "my": "ASN ဒေတာဘေ့စ်ကို တင်သွင်းပါ။",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "import_country_file": {
+   "en": "Import Country Database",
+   "zh": "导入 Country 数据库",
+   "my": "နိုင်ငံဒေတာဘေ့စ်ကို တင်သွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "import_from_clipboard": {
+   "en": "Import from Clipboard",
+   "zh": "从剪切板导入",
+   "my": "ကလစ်ဘုတ်မှ တင်သွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "import_from_file": {
+   "en": "Import from File",
+   "zh": "从文件导入",
+   "my": "ဖိုင်မှတင်သွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "import_from_url": {
+   "en": "Import from URL",
+   "zh": "从 URL 导入",
+   "my": "URL မှ တင်သွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "import_geoip_file": {
+   "en": "Import GeoIP Database",
+   "zh": "导入 GeoIP 数据库",
+   "my": "GeoIP ဒေတာဘေ့စ်ကို တင်သွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "import_geosite_file": {
+   "en": "Import GeoSite Database",
+   "zh": "导入 GeoSite 数据库",
+   "my": "GeoSite ဒေတာဘေ့စ်ကို တင်သွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "info": {
+   "en": "Info",
+   "zh": "消息",
+   "my": "အချက်အလက်",
+   "src": "strings",
+   "note": ""
+  },
+  "initializing": {
+   "en": "Initializing",
+   "zh": "正在初始化",
+   "my": "အစပြုခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "install_time": {
+   "en": "Install Time",
+   "zh": "安装时间",
+   "my": "တပ်ဆင်ချိန်",
+   "src": "strings",
+   "note": ""
+  },
+  "interface_": {
+   "en": "Interface",
+   "zh": "界面",
+   "my": "ကြားခံ",
+   "src": "strings",
+   "note": ""
+  },
+  "invalid_file_name": {
+   "en": "Invalid file name",
+   "zh": "非法的文件名称",
+   "my": "တရားမဝင်ဖိုင်အမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "invalid_log_file": {
+   "en": "Invalid log file",
+   "zh": "无效的日志文件",
+   "my": "မှတ်တမ်းဖိုင် မမှန်ကန်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "invalid_url": {
+   "en": "Invalid URL",
+   "zh": "无效的 URL",
+   "my": "မမှန်ကန်သော URL",
+   "src": "strings",
+   "note": ""
+  },
+  "ipcidr_fallback": {
+   "en": "IPCIDR Fallback",
+   "zh": "IPCIDR Fallback",
+   "my": "IPCIDR Fallback",
+   "src": "strings",
+   "note": ""
+  },
+  "ipv6": {
+   "en": "IPv6",
+   "zh": "IPv6",
+   "my": "IPv6",
+   "src": "strings",
+   "note": ""
+  },
+  "key": {
+   "en": "Key",
+   "zh": "键",
+   "my": "သော့",
+   "src": "strings",
+   "note": ""
+  },
+  "keyword": {
+   "en": "Keyword",
+   "zh": "关键词",
+   "my": "သော့ချက်စာလုံးများ",
+   "src": "strings",
+   "note": ""
+  },
+  "layout": {
+   "en": "Layout",
+   "zh": "布局",
+   "my": "အပြင်အဆင်",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_ad": {
+   "en": "Ad",
+   "zh": "广告",
+   "my": "Ad",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_agree_prefix": {
+   "en": "I have read and agree to",
+   "zh": "我已阅读并同意",
+   "my": "ဖတ်ပြီး သဘောတူတယ်။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_connecting": {
+   "en": "Connecting…",
+   "zh": "正在连接…",
+   "my": "ချိတ်ဆက်နေသည်…",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_connecting_time": {
+   "en": "Encrypted · %1$s",
+   "zh": "已加密 · 连接 %1$s",
+   "my": "ကုဒ်ဝှက်ထားသည် · ချိတ်ဆက်မှု %1$s",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_current_node": {
+   "en": "Current node",
+   "zh": "当前节点",
+   "my": "လက်ရှိ node",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_download": {
+   "en": "Download",
+   "zh": "下载",
+   "my": "ဒေါင်းလုဒ်လုပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_footer": {
+   "en": "© 2026 · LinkVPN",
+   "zh": "© 2026 · LinkVPN",
+   "my": "© 2026 · LinkVPN",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_forgot": {
+   "en": "Forgot password?",
+   "zh": "忘记密码？",
+   "my": "စကားဝှက်ကို မေ့နေသလား။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_go_subscribe": {
+   "en": "Subscribe",
+   "zh": "去订阅",
+   "my": "စာရင်းသွင်းရန် သွားပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_hint_email": {
+   "en": "Email address",
+   "zh": "请输入邮箱地址",
+   "my": "ကျေးဇူးပြု၍ အီးမေးလ်လိပ်စာထည့်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_hint_password": {
+   "en": "Password",
+   "zh": "请输入密码",
+   "my": "စကားဝှက်ထည့်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_login": {
+   "en": "Sign in",
+   "zh": "登 录",
+   "my": "လော့ဂ်အင်",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_login_sub": {
+   "en": "Global acceleration. Free trial on sign-up.",
+   "zh": "全球网络加速，注册即享免费试用",
+   "my": "ကမ္ဘာလုံးဆိုင်ရာကွန်ရက်အရှိန်မြှင့်ခြင်း၊ အခမဲ့အစမ်းသုံးခြင်းကိုခံစားရန် စာရင်းသွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_no_account": {
+   "en": "New here?",
+   "zh": "还没有账户？",
+   "my": "အကောင့်မရှိသေးဘူးလား?",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_no_subscription": {
+   "en": "No subscription yet",
+   "zh": "还没有订阅",
+   "my": "စာရင်းမသွင်းရသေးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_privacy": {
+   "en": "Privacy Policy",
+   "zh": "《隐私政策》",
+   "my": "\"ကိုယ်ရေးအချက်အလက်မူဝါဒ\"",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_privacy_terms": {
+   "en": "Privacy Policy &amp; Terms of Service",
+   "zh": "《隐私政策》及《用户协议》",
+   "my": "\"ကိုယ်ရေးကိုယ်တာမူဝါဒ\" နှင့် \"အသုံးပြုသူသဘောတူညီချက်\"",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_register_now": {
+   "en": "Create account",
+   "zh": "立即注册",
+   "my": "ယခု စာရင်းသွင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_route_mode": {
+   "en": "Routing mode",
+   "zh": "路由模式",
+   "my": "လမ်းကြောင်းမုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_subscription": {
+   "en": "Subscription",
+   "zh": "订阅状态",
+   "my": "စာရင်းသွင်းမှုအခြေအနေ",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_switching": {
+   "en": "Switching…",
+   "zh": "正在切换中…",
+   "my": "ပြောင်းနေသည်...",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_tap_to_connect": {
+   "en": "Tap to connect",
+   "zh": "点击连接",
+   "my": "ချိတ်ဆက်ရန် နှိပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_tap_to_disconnect": {
+   "en": "Tap to disconnect",
+   "zh": "点击断开",
+   "my": "အဆက်ဖြတ်ရန် နှိပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_tap_to_protect": {
+   "en": "Tap the button to start protection",
+   "zh": "点击上方按钮，一键开启保护",
+   "my": "တစ်ချက်နှိပ်ရုံဖြင့် ကာကွယ်မှုကို ဖွင့်ရန် အပေါ်က ခလုတ်ကို နှိပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_terms": {
+   "en": "Terms of Service",
+   "zh": "《用户协议》",
+   "my": "\"အသုံးပြုသူသဘောတူညီချက်\"",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_upload": {
+   "en": "Upload",
+   "zh": "上传",
+   "my": "တင်သည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "linkvpn_welcome": {
+   "en": "Welcome to LinkVPN",
+   "zh": "欢迎使用 LinkVPN",
+   "my": "LinkVPN မှကြိုဆိုပါတယ်။",
+   "src": "strings",
+   "note": ""
+  },
+  "listen": {
+   "en": "Listen",
+   "zh": "监听",
+   "my": "စောင့်ကြည့်",
+   "src": "strings",
+   "note": ""
+  },
+  "loading": {
+   "en": "Loading",
+   "zh": "载入中",
+   "my": "ဒိန်း",
+   "src": "strings",
+   "note": ""
+  },
+  "log_level": {
+   "en": "Log Level",
+   "zh": "日志级别",
+   "my": "မှတ်တမ်းအဆင့်",
+   "src": "strings",
+   "note": ""
+  },
+  "logcat": {
+   "en": "Logcat",
+   "zh": "Logcat",
+   "my": "Logcat",
+   "src": "strings",
+   "note": ""
+  },
+  "logs": {
+   "en": "Logs",
+   "zh": "日志",
+   "my": "မှတ်တမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "mapping": {
+   "en": "Real-IP to domain mapping",
+   "zh": "Real-IP 至 域名映射",
+   "my": "ဒိုမိန်းအမည်သို့ အစစ်အမှန် IP ကို ​​ပုံဖော်ခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "meta_features": {
+   "en": "Meta Features",
+   "zh": "Meta Features",
+   "my": "Meta အင်္ဂါရပ်များ",
+   "src": "strings",
+   "note": ""
+  },
+  "mixed_port": {
+   "en": "Mixed Port",
+   "zh": "复合端口",
+   "my": "ပေါင်းစပ်ဆိပ်ကမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "mode": {
+   "en": "Mode",
+   "zh": "模式",
+   "my": "မော်ဒယ်",
+   "src": "strings",
+   "note": ""
+  },
+  "mode_switch_tips": {
+   "en": "Valid only for current session",
+   "zh": "仅在本次会话中有效",
+   "my": "ဤစက်ရှင်အတွက်သာ အကျုံးဝင်ပါသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "more": {
+   "en": "More",
+   "zh": "更多",
+   "my": "နောက်ထပ်",
+   "src": "strings",
+   "note": ""
+  },
+  "multiple": {
+   "en": "Multiple",
+   "zh": "多列",
+   "my": "ကော်လံမျိုးစုံ",
+   "src": "strings",
+   "note": ""
+  },
+  "name": {
+   "en": "Name",
+   "zh": "名称",
+   "my": "နာမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "name_server": {
+   "en": "Name Server",
+   "zh": "Name Server",
+   "my": "အမည်ဆာဗာ",
+   "src": "strings",
+   "note": ""
+  },
+  "name_server_policy": {
+   "en": "Name Server Policy",
+   "zh": "Name Server 策略",
+   "my": "ဆာဗာမူဝါဒအမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "network": {
+   "en": "Network",
+   "zh": "网络",
+   "my": "ကွန်ရက်",
+   "src": "strings",
+   "note": ""
+  },
+  "new_profile": {
+   "en": "New Profile",
+   "zh": "VPN",
+   "my": "VPN",
+   "src": "strings",
+   "note": ""
+  },
+  "no_profile_selected": {
+   "en": "No profile selected",
+   "zh": "没有选择配置文件",
+   "my": "ပရိုဖိုင်ကို ရွေးထားခြင်းမရှိပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "not_selectable": {
+   "en": "Not Selectable",
+   "zh": "不可选择",
+   "my": "ရွေးချယ်၍မရပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "not_selected": {
+   "en": "Not selected",
+   "zh": "未选择",
+   "my": "မရွေးချယ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "off": {
+   "en": "OFF",
+   "zh": "OFF",
+   "my": "ပိတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "ok": {
+   "en": "OK",
+   "zh": "确认",
+   "my": "အတည်ပြုပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "options_unavailable": {
+   "en": "Options Unavailable until LinkVPN Stopped",
+   "zh": "选项在 LinkVPN 运行时不可用",
+   "my": "LinkVPN လုပ်ဆောင်နေချိန်တွင် ရွေးချယ်ခွင့်မရနိုင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "override": {
+   "en": "Override",
+   "zh": "覆写",
+   "my": "ထပ်ရေးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "override_destination": {
+   "en": "Override Destination",
+   "zh": "Override Destination",
+   "my": "ဦးတည်ရာကို အစားထိုးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "package_name": {
+   "en": "Package Name",
+   "zh": "应用包名称",
+   "my": "လျှောက်လွှာပက်ကေ့ချ်အမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "parse_pure_ip": {
+   "en": "Parse Pure IP",
+   "zh": "Parse Pure IP",
+   "my": "Pure IP ကို ​​ပိုင်းခြားပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "port_whitelist": {
+   "en": "Port Whitelist",
+   "zh": "Port Whitelist",
+   "my": "Port Whitelist",
+   "src": "strings",
+   "note": ""
+  },
+  "prefer_h3": {
+   "en": "Prefer h3",
+   "zh": "Prefer h3",
+   "my": "h3 ကို ဦးစားပေးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "press_to_import": {
+   "en": "Press to import...",
+   "zh": "Press to import...",
+   "my": "တင်သွင်းရန် နှိပ်ပါ...",
+   "src": "strings",
+   "note": ""
+  },
+  "profile": {
+   "en": "Profile",
+   "zh": "配置",
+   "my": "ဖွဲ့စည်းမှု",
+   "src": "strings",
+   "note": ""
+  },
+  "profile_name": {
+   "en": "Profile Name",
+   "zh": "配置名称",
+   "my": "ဖွဲ့စည်းမှုအမည်",
+   "src": "strings",
+   "note": ""
+  },
+  "profile_url": {
+   "en": "Profile URL",
+   "zh": "配置 URL",
+   "my": "URL ကို စီစဉ်သတ်မှတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "profiles": {
+   "en": "Profiles",
+   "zh": "配置",
+   "my": "ဖွဲ့စည်းမှု",
+   "src": "strings",
+   "note": ""
+  },
+  "properties": {
+   "en": "Properties",
+   "zh": "参数",
+   "my": "ကန့်သတ်ချက်",
+   "src": "strings",
+   "note": ""
+  },
+  "providers": {
+   "en": "Providers",
+   "zh": "外部资源",
+   "my": "ပြင်ပအရင်းအမြစ်များ",
+   "src": "strings",
+   "note": ""
+  },
+  "proxy": {
+   "en": "Proxy",
+   "zh": "代理",
+   "my": "သရုပ်ဆောင်",
+   "src": "strings",
+   "note": ""
+  },
+  "proxy_empty_tips": {
+   "en": "No groups can be displayed",
+   "zh": "没有数据",
+   "my": "ဒေတာမရှိပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "recently": {
+   "en": "Recently",
+   "zh": "近期",
+   "my": "မကြာသေးမီက",
+   "src": "strings",
+   "note": ""
+  },
+  "redirect_port": {
+   "en": "Redirect Port",
+   "zh": "Redirect 端口",
+   "my": "ဆိပ်ကမ်းကို ပြန်ညွှန်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "reinstall": {
+   "en": "Reinstall",
+   "zh": "重新安装",
+   "my": "ပြန်လည်တပ်ဆင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "rename": {
+   "en": "Rename",
+   "zh": "重命名",
+   "my": "အမည်ပြောင်းပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "reset": {
+   "en": "Reset",
+   "zh": "重置",
+   "my": "ပြန်လည်သတ်မှတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "reset_override_settings": {
+   "en": "Reset Override Settings",
+   "zh": "重置覆写设置",
+   "my": "ထပ်လောင်းဆက်တင်များကို ပြန်လည်သတ်မှတ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "reset_override_settings_message": {
+   "en": "All override settings will be discarded",
+   "zh": "所有的覆写设置将会被擦除",
+   "my": "ထပ်လောင်းဆက်တင်များအားလုံးကို ဖျက်လိုက်ပါမည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "reverse": {
+   "en": "Reverse",
+   "zh": "反转",
+   "my": "ပြောင်းပြန်",
+   "src": "strings",
+   "note": ""
+  },
+  "route_system_traffic": {
+   "en": "Route System Traffic",
+   "zh": "自动路由系统流量",
+   "my": "စနစ်အသွားအလာကို အလိုအလျောက်လမ်းကြောင်းပြခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "routing_via_vpn_service": {
+   "en": "Auto routing all system traffic via VpnService",
+   "zh": "通过 VpnService 自动路由所有系统流量",
+   "my": "VpnService မှတဆင့် စနစ်အသွားအလာအားလုံးကို အလိုအလျောက် လမ်းကြောင်းပေးသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "rule": {
+   "en": "Rule",
+   "zh": "规则",
+   "my": "စည်းကမ်း",
+   "src": "strings",
+   "note": ""
+  },
+  "rule_mode": {
+   "en": "Rule Mode",
+   "zh": "智能模式",
+   "my": "စမတ်မုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "running": {
+   "en": "Running",
+   "zh": "已连接",
+   "my": "ချိတ်ဆက်ထားသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "save": {
+   "en": "Save",
+   "zh": "保存",
+   "my": "ကယ်တင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "search": {
+   "en": "Search",
+   "zh": "查找",
+   "my": "ရှာပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "secret": {
+   "en": "Secret",
+   "zh": "秘密",
+   "my": "လျှို့ဝှက်ချက်",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "select_all": {
+   "en": "Select All",
+   "zh": "全选",
+   "my": "အားလုံးကို ရွေးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "select_invert": {
+   "en": "Select Invert",
+   "zh": "反选",
+   "my": "တန်ပြန် ရွေးကောက်ပွဲ",
+   "src": "strings",
+   "note": ""
+  },
+  "select_none": {
+   "en": "Select None",
+   "zh": "清除",
+   "my": "ရှင်းပါတယ်။",
+   "src": "strings",
+   "note": ""
+  },
+  "service": {
+   "en": "Service",
+   "zh": "服务",
+   "my": "အစေခံ",
+   "src": "strings",
+   "note": ""
+  },
+  "settings": {
+   "en": "Settings",
+   "zh": "设置",
+   "my": "တည်ဆောက်သည်",
+   "src": "strings",
+   "note": ""
+  },
+  "should_not_be_blank": {
+   "en": "Should not be blank",
+   "zh": "不能为空",
+   "my": "အလွတ်မရနိုင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "show_traffic": {
+   "en": "Show Traffic",
+   "zh": "显示流量",
+   "my": "လမ်းကြောင်းပြပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "show_traffic_summary": {
+   "en": "Auto refresh traffic in notification",
+   "zh": "在通知中自动刷新流量",
+   "my": "အကြောင်းကြားချက်များတွင် ယာဉ်အသွားအလာကို အလိုအလျောက် ပြန်လည်စတင်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "silent": {
+   "en": "Silent",
+   "zh": "停用",
+   "my": "ပိတ်လိုက်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "single": {
+   "en": "Single",
+   "zh": "单列",
+   "my": "ကော်လံတစ်ခုတည်း",
+   "src": "strings",
+   "note": ""
+  },
+  "skip_domain": {
+   "en": "Skip Domain",
+   "zh": "Skip Domain",
+   "my": "Skip Domain",
+   "src": "strings",
+   "note": ""
+  },
+  "sniffer": {
+   "en": "Sniffer",
+   "zh": "Sniffer",
+   "my": "Sniffer",
+   "src": "strings",
+   "note": ""
+  },
+  "sniffer_config": {
+   "en": "Load Sniffer From Config",
+   "zh": "Load Sniffer From Config",
+   "my": "Config မှ Sniffer ကိုဖွင့်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "sniffer_override": {
+   "en": "Override Sniffer Config",
+   "zh": "Override Sniffer Config",
+   "my": "Sniffer Config ကို အစားထိုးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "sniffer_setting": {
+   "en": "Sniffer Setting",
+   "zh": "Sniffer Setting",
+   "my": "Sniffer ဆက်တင်",
+   "src": "strings",
+   "note": ""
+  },
+  "sniffing": {
+   "en": "Sniffer Mode",
+   "zh": "Sniffer Mode",
+   "my": "Sniffer မုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "socks_port": {
+   "en": "Socks Port",
+   "zh": "Socks 端口",
+   "my": "ခြေအိတ်အပေါက်",
+   "src": "strings",
+   "note": ""
+  },
+  "sort": {
+   "en": "Sort",
+   "zh": "排序",
+   "my": "အမျိုးအစား",
+   "src": "strings",
+   "note": ""
+  },
+  "sources": {
+   "en": "Sources",
+   "zh": "源代码",
+   "my": "အရင်းအမြစ်ကုဒ်",
+   "src": "strings",
+   "note": ""
+  },
+  "stopped": {
+   "en": "Stopped",
+   "zh": "已断开连接",
+   "my": "အဆက်ပြတ်သွားသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "strategy": {
+   "en": "Strategy",
+   "zh": "策略",
+   "my": "ဗျူဟာ",
+   "src": "strings",
+   "note": ""
+  },
+  "strict": {
+   "en": "Strict",
+   "zh": "Strict",
+   "my": "မထွက်ဘူး။",
+   "src": "strings",
+   "note": ""
+  },
+  "system_apps": {
+   "en": "System Apps",
+   "zh": "系统应用",
+   "my": "စနစ်လျှောက်လွှာ",
+   "src": "strings",
+   "note": ""
+  },
+  "system_proxy": {
+   "en": "System Proxy",
+   "zh": "系统代理",
+   "my": "စနစ်အေးဂျင့်",
+   "src": "strings",
+   "note": ""
+  },
+  "system_proxy_summary": {
+   "en": "Attach http proxy to VpnService",
+   "zh": "为 VpnService 附加 HTTP 代理",
+   "my": "HTTP proxy ကို VpnService တွင် ပူးတွဲပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "tap_to_start": {
+   "en": "Tap to start",
+   "zh": "点此启动",
+   "my": "စတင်ရန် ဤနေရာကိုနှိပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "tcp_concurrent": {
+   "en": "TCP Concurrent",
+   "zh": "TCP Concurrent",
+   "my": "TCP Concurrent",
+   "src": "strings",
+   "note": ""
+  },
+  "tips_properties": {
+   "en": "LinkVPN Config(including Proxy/Rules)]]>",
+   "zh": "LinkVPN 配置文件(包含代理/规则)]]>",
+   "my": "LinkVPN ဖွဲ့စည်းမှုဖိုင် (ပရောက်စီ/စည်းမျဉ်းများ အပါအဝင်)]]>",
+   "src": "strings",
+   "note": ""
+  },
+  "toast_profile_updated_complete": {
+   "en": "Update profile %s completed",
+   "zh": "更新配置 %s 成功",
+   "my": "ဖွဲ့စည်းမှုပုံစံ %s အပ်ဒိတ်လုပ်ခြင်း အောင်မြင်ပါသည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "toast_profile_updated_failed": {
+   "en": "Update profile %1$s failed: %2$s",
+   "zh": "更新配置 %1$s 失败: %2$s",
+   "my": "ပြင်ဆင်သတ်မှတ်မှု %1$s အပ်ဒိတ် မအောင်မြင်ပါ- %2$s",
+   "src": "strings",
+   "note": ""
+  },
+  "tproxy_port": {
+   "en": "TProxy Port",
+   "zh": "TProxy 端口",
+   "my": "TProxy အပေါက်",
+   "src": "strings",
+   "note": ""
+  },
+  "tun_stack_gvisor": {
+   "en": "Gvisor Stack",
+   "zh": "Gvisor堆栈",
+   "my": "Gvisor stack",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "tun_stack_mixed": {
+   "en": "Mixed Stack",
+   "zh": "混合堆栈",
+   "my": "ရောနှောထားသောပုံ",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "tun_stack_mode": {
+   "en": "Stack Mode",
+   "zh": "堆栈模式",
+   "my": "stack မုဒ်",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "tun_stack_system": {
+   "en": "System Stack",
+   "zh": "系统堆栈",
+   "my": "စနစ်စတက်",
+   "src": "strings",
+   "note": "zh auto-translated (was missing)"
+  },
+  "unable_to_start_vpn": {
+   "en": "Unable to start VPN component",
+   "zh": "无法启动 VPN 组件",
+   "my": "VPN အစိတ်အပိုင်းကို စတင်၍မရပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "unavailable": {
+   "en": "Unavailable",
+   "zh": "不可用",
+   "my": "မရရှိနိုင်ပါ",
+   "src": "strings",
+   "note": ""
+  },
+  "unified_delay": {
+   "en": "Unified Delay",
+   "zh": "Unified Delay",
+   "my": "တစ်စုတစ်စည်းတည်းနှောင့်နှေးခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "update": {
+   "en": "Update",
+   "zh": "更新",
+   "my": "သက်တမ်းတိုး",
+   "src": "strings",
+   "note": ""
+  },
+  "update_all": {
+   "en": "Update All",
+   "zh": "更新全部",
+   "my": "အားလုံးကို အပ်ဒိတ်လုပ်ပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "update_time": {
+   "en": "Update Time",
+   "zh": "更新时间",
+   "my": "Update အချိန်",
+   "src": "strings",
+   "note": ""
+  },
+  "url": {
+   "en": "URL",
+   "zh": "URL",
+   "my": "URL",
+   "src": "strings",
+   "note": ""
+  },
+  "use_built_in": {
+   "en": "Use Built-in",
+   "zh": "使用内置",
+   "my": "built-in ကိုသုံးပါ။",
+   "src": "strings",
+   "note": ""
+  },
+  "use_hosts": {
+   "en": "Use Hosts",
+   "zh": "使用 Hosts",
+   "my": "Hosts ကိုအသုံးပြုခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "value": {
+   "en": "Value",
+   "zh": "值",
+   "my": "တန်ဖိုး",
+   "src": "strings",
+   "note": ""
+  },
+  "verifying": {
+   "en": "Verifying",
+   "zh": "正在校验",
+   "my": "စိစစ်ခြင်း။",
+   "src": "strings",
+   "note": ""
+  },
+  "version_updated": {
+   "en": "App Updated",
+   "zh": "应用已更新",
+   "my": "အက်ပ်ကို မွမ်းမံပြီးပါပြီ။",
+   "src": "strings",
+   "note": ""
+  },
+  "version_updated_tips": {
+   "en": "The settings have been reseted and the old profiles needs to be saved again.",
+   "zh": "设置已被清除，旧的配置文件需要再次保存。",
+   "my": "ဆက်တင်များကို ရှင်းပြီးဖြစ်၍ ဖိုင်ဟောင်းကို ထပ်မံသိမ်းဆည်းရန် လိုအပ်သည်။",
+   "src": "strings",
+   "note": ""
+  },
+  "vpn_service_options": {
+   "en": "VpnService Options",
+   "zh": "VpnService 选项",
+   "my": "VpnService ရွေးစရာများ",
+   "src": "strings",
+   "note": ""
+  },
+  "warning": {
+   "en": "Warning",
+   "zh": "警告",
+   "my": "သတိပေး",
+   "src": "strings",
+   "note": ""
+  },
+  "whitelist": {
+   "en": "White List",
+   "zh": "白名单",
+   "my": "အဖြူရောင်စာရင်း",
+   "src": "strings",
+   "note": ""
+  },
+  "hc_sure": {
+   "en": "Sure",
+   "zh": "确定",
+   "my": "သေချာတယ်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "custom_dialog.xml"
+  },
+  "hc_automatic_selection": {
+   "en": "automatic selection",
+   "zh": "自动选择",
+   "my": "အလိုအလျောက်ရွေးချယ်မှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:755"
+  },
+  "hc_cancel": {
+   "en": "Cancel",
+   "zh": "取消",
+   "my": "မလုပ်တော့",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "custom_dialog.xml"
+  },
+  "hc_hint": {
+   "en": "hint",
+   "zh": "提示",
+   "my": "အရိပ်အမြွက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:78"
+  },
+  "hc_0_8_yuan_day": {
+   "en": "0.8 yuan/day",
+   "zh": "0.8元/天",
+   "my": "0.8 ယွမ်/ရက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_request_failed": {
+   "en": "Request failed",
+   "zh": "请求失败",
+   "my": "တောင်းဆိုမှု မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "GongdanActivity.kt:152"
+  },
+  "hc_disposable": {
+   "en": "Disposable",
+   "zh": "一次性",
+   "my": "တစ်ခါသုံး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:101"
+  },
+  "hc_paid": {
+   "en": "paid",
+   "zh": "已支付",
+   "my": "ပေးဆပ်ခဲ့သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:273"
+  },
+  "hc_smart_mode": {
+   "en": "Smart mode",
+   "zh": "智能模式",
+   "my": "စမတ်မုဒ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PreferenceManager.kt:45"
+  },
+  "hc_available_online": {
+   "en": "Available online",
+   "zh": "在线可用",
+   "my": "အွန်လိုင်းတွင် ရနိုင်သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProxyAdapter.kt:131"
+  },
+  "hc_buy_a_subscription": {
+   "en": "Buy a subscription",
+   "zh": "购买订阅",
+   "my": "စာရင်းသွင်းဝယ်ယူပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_my_work_order": {
+   "en": "My work order",
+   "zh": "我的工单",
+   "my": "ငါ့အလုပ်အမိန့်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_online_customer_service": {
+   "en": "Online customer service",
+   "zh": "在线客服",
+   "my": "အွန်လိုင်းဖောက်သည်ဝန်ဆောင်မှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_order_total": {
+   "en": "Order total",
+   "zh": "订单总额",
+   "my": "အော်ဒါစုစုပေါင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_configorder.xml"
+  },
+  "hc_total": {
+   "en": "total:",
+   "zh": "总计：",
+   "my": "စုစုပေါင်း-",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_configorder.xml"
+  },
+  "hc_half_a_year": {
+   "en": "half a year",
+   "zh": "半年",
+   "my": "တစ်နှစ်ခွဲ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_please_enter_email_and_password": {
+   "en": "Please enter email and password",
+   "zh": "请输入邮箱和密码",
+   "my": "ကျေးဇူးပြု၍ အီးမေးလ်နှင့် စကားဝှက်ကို ထည့်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:95"
+  },
+  "hc_please_agree_to_the_privacy_policy": {
+   "en": "Please agree to the Privacy Policy and User Agreement",
+   "zh": "请同意隐私政策和用户协议",
+   "my": "ကိုယ်ရေးကိုယ်တာမူဝါဒနှင့် အသုံးပြုသူသဘောတူညီချက်ကို သဘောတူပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:97"
+  },
+  "hc_initialization_failed_please_check": {
+   "en": "Initialization failed, please check whether the configuration is correct",
+   "zh": "初始化失败，请检查配置是否正确",
+   "my": "ကနဦးသတ်မှတ်ခြင်း မအောင်မြင်ပါ၊ ကျေးဇူးပြု၍ ဖွဲ့စည်းမှုပုံစံမှန်ကန်မှုရှိမရှိ စစ်ဆေးပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:154"
+  },
+  "hc_there_is_currently_no_browser_inst": {
+   "en": "There is currently no browser installed on your phone",
+   "zh": "当前手机未安装浏览器",
+   "my": "လက်ရှိတွင် သင့်ဖုန်းတွင် ဘရောက်ဆာ ထည့်သွင်းထားခြင်းမရှိပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:72"
+  },
+  "hc_your_subscription_has_expired_plea": {
+   "en": "Your subscription has expired, please renew your subscription to start the service",
+   "zh": "您的订阅已到期，请续费订阅开启服务",
+   "my": "သင်၏ စာရင်းသွင်းမှု သက်တမ်းကုန်သွားပါပြီ၊ ဝန်ဆောင်မှုကို စတင်ရန် သင်၏ စာရင်းသွင်းမှုကို သက်တမ်းတိုးပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:136"
+  },
+  "hc_switching": {
+   "en": "Switching...",
+   "zh": "正在切换中...",
+   "my": "ပြောင်းနေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:248"
+  },
+  "hc_order_failed_requesting_data_faile": {
+   "en": "Order failed: Requesting data failed",
+   "zh": "下单失败:请求数据失败",
+   "my": "မှာယူမှု မအောင်မြင်ပါ- ဒေတာတောင်းခံခြင်း မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:85"
+  },
+  "hc_by_month": {
+   "en": "by month",
+   "zh": "按月",
+   "my": "လအလိုက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:104"
+  },
+  "hc_no_more_data": {
+   "en": "no more data",
+   "zh": "没有更多数据",
+   "my": "ဒေတာမရှိတော့ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "BaseListActivity.kt:214"
+  },
+  "hc_request_failed_error_code_response": {
+   "en": "Request failed, error code: ${response.code()}",
+   "zh": "请求失败，错误码: ${response.code()}",
+   "my": "တောင်းဆိုမှု မအောင်မြင်ပါ၊ အမှားကုဒ်- ${response.code()}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:142"
+  },
+  "hc_request_timed_out_please_check_net": {
+   "en": "Request timed out, please check network connection: ${e.message}",
+   "zh": "请求超时，请检查网络连接: ${e.message}",
+   "my": "တောင်းဆိုမှု အချိန်ကုန်သွားသည်၊ ကျေးဇူးပြု၍ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:146"
+  },
+  "hc_network_error_please_check_network": {
+   "en": "Network error, please check network connection: ${e.message}",
+   "zh": "网络错误，请检查网络连接: ${e.message}",
+   "my": "ကွန်ရက် အမှားအယွင်း၊ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:149"
+  },
+  "hc_unknown_error_e_message": {
+   "en": "Unknown error: ${e.message}",
+   "zh": "未知错误: ${e.message}",
+   "my": "အမည်မသိ အမှား- ${e.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:152"
+  },
+  "hc_to_be_paid": {
+   "en": "To be paid",
+   "zh": "待支付",
+   "my": "ပေးဆပ်ရန်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:272"
+  },
+  "hc_canceled": {
+   "en": "Canceled",
+   "zh": "已取消",
+   "my": "ဖျက်သိမ်းလိုက်သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:274"
+  },
+  "hc_unknown": {
+   "en": "unknown",
+   "zh": "未知",
+   "my": "မသိ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:276"
+  },
+  "hc_monthly_payment": {
+   "en": "monthly payment",
+   "zh": "月付",
+   "my": "လစဉ်ငွေပေးချေမှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:281"
+  },
+  "hc_quarterly_payment": {
+   "en": "quarterly payment",
+   "zh": "季付",
+   "my": "သုံးလတစ်ကြိမ် ငွေပေးချေမှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:282"
+  },
+  "hc_paid_half_yearly": {
+   "en": "Paid half yearly",
+   "zh": "半年付",
+   "my": "တစ်နှစ်ကို တစ်ဝက်ပေးရတယ်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:283"
+  },
+  "hc_annual_payment": {
+   "en": "Annual payment",
+   "zh": "年付",
+   "my": "နှစ်စဉ်ပေးချေခြင်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:284"
+  },
+  "hc_paid_for_two_years": {
+   "en": "Paid for two years",
+   "zh": "两年付",
+   "my": "နှစ်နှစ်အတွင်း ပေးဆပ်ခဲ့သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:285"
+  },
+  "hc_pay_in_three_years": {
+   "en": "Pay in three years",
+   "zh": "三年付",
+   "my": "သုံးနှစ်အတွင်း ပေးချေပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:286"
+  },
+  "hc_one_time_payment": {
+   "en": "One time payment",
+   "zh": "一次性付",
+   "my": "တစ်ကြိမ်တည်းပေးချေခြင်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ApiService.kt:287"
+  },
+  "hc_the_node_data_is_refreshed_success": {
+   "en": "The node data is refreshed successfully. Please click Connect to VPN again.",
+   "zh": "刷新节点数据成功，请重新点击连接VPN",
+   "my": "node ဒေတာကို အောင်မြင်စွာ ပြန်လည်စတင်ပြီးပါပြီ။ ကျေးဇူးပြု၍ ချိတ်ဆက်ရန် VPN ကို ထပ်မံနှိပ်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigurationModule.kt:50"
+  },
+  "hc_please_enter_the_title_of_the_work": {
+   "en": "Please enter the title of the work order",
+   "zh": "请输入工单标题",
+   "my": "အလုပ်မှာယူမှု၏ ခေါင်းစဉ်ကို ထည့်သွင်းပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "design_help.xml"
+  },
+  "hc_please_enter_the_work_order_conten": {
+   "en": "Please enter the work order content",
+   "zh": "请输入工单内容",
+   "my": "အလုပ်မှာယူမှု အကြောင်းအရာကို ထည့်သွင်းပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "design_help.xml"
+  },
+  "hc_submit": {
+   "en": "submit",
+   "zh": "提  交",
+   "my": "တင်ပြပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "design_help.xml"
+  },
+  "hc_welcome_to_linkvpn": {
+   "en": "Welcome to LinkVPN",
+   "zh": "欢迎使用 LinkVPN",
+   "my": "LinkVPN မှကြိုဆိုပါတယ်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_global_network_acceleration_servic": {
+   "en": "Global network acceleration service, sign up to enjoy a free trial",
+   "zh": "全球网络加速服务，注册即享免费试用",
+   "my": "ကမ္ဘာလုံးဆိုင်ရာကွန်ရက်အရှိန်မြှင့်ခြင်းဝန်ဆောင်မှု၊ အခမဲ့အစမ်းသုံးခြင်းကိုခံစားရန် စာရင်းသွင်းပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_please_enter_email_address": {
+   "en": "Please enter email address",
+   "zh": "请输入邮箱地址",
+   "my": "ကျေးဇူးပြု၍ အီးမေးလ်လိပ်စာထည့်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_please_enter_password": {
+   "en": "Please enter password",
+   "zh": "请输入密码",
+   "my": "စကားဝှက်ထည့်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_please_enter_password_again": {
+   "en": "Please enter password again",
+   "zh": "再次请输入密码",
+   "my": "စကားဝှက်ကို ထပ်ထည့်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_forget_the_password": {
+   "en": "forget the password?",
+   "zh": "忘记密码？",
+   "my": "စကားဝှက်ကို မေ့နေသလား။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_agree": {
+   "en": "agree",
+   "zh": "同意",
+   "my": "သဘောတူသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_privacy_policy_and_user_agreement": {
+   "en": "\"Privacy Policy\" and \"User Agreement\"",
+   "zh": "《隐私政策》及《用户协议》",
+   "my": "\"ကိုယ်ရေးကိုယ်တာမူဝါဒ\" နှင့် \"အသုံးပြုသူသဘောတူညီချက်\"",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_register": {
+   "en": "register",
+   "zh": "注 册",
+   "my": "မှတ်ပုံတင်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_already_have_an_account_log_in": {
+   "en": "Already have an account? Log in",
+   "zh": "已经有账户？登录",
+   "my": "အကောင့်ရှိပြီးသားလား။ လော့ဂ်အင်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_register.xml"
+  },
+  "hc_account_information": {
+   "en": "Account information:",
+   "zh": "账号信息:",
+   "my": "အကောင့်အချက်အလက်-",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_my_subscription": {
+   "en": "my subscription",
+   "zh": "我的订阅",
+   "my": "ကျွန်ုပ်၏ စာရင်းသွင်းမှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_my_order": {
+   "en": "my order",
+   "zh": "我的订单",
+   "my": "ငါ့အမိန့်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_my_invitation": {
+   "en": "my invitation",
+   "zh": "我的邀请",
+   "my": "ငါ့ဖိတ်စာ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_current_version": {
+   "en": "Current version",
+   "zh": "当前版本",
+   "my": "လက်ရှိဗားရှင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_invitation_management": {
+   "en": "Invitation management",
+   "zh": "邀请管理",
+   "my": "ဖိတ်ကြားချက်စီမံခန့်ခွဲမှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_faq": {
+   "en": "FAQ",
+   "zh": "常见问题",
+   "my": "အမြဲမေးလေ့ရှိသောမေးခွန်းများ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_ip_query": {
+   "en": "IP query",
+   "zh": "IP 查询",
+   "my": "IP မေးမြန်းမှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_internet_speed_test": {
+   "en": "Internet speed test",
+   "zh": "网速测试",
+   "my": "အင်တာနက်မြန်နှုန်းစမ်းသပ်မှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_log_out": {
+   "en": "Log out",
+   "zh": "退出登录",
+   "my": "ထွက်လိုက်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_profile.xml"
+  },
+  "hc_recommended_and_rewarded": {
+   "en": "Recommended and rewarded",
+   "zh": "推荐有奖",
+   "my": "အကြံပြုပြီး ဆုချီးမြှင့်သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_after_your_friend_installs_the_app": {
+   "en": "After your friend installs the App and fills in your invitation code, the recommendation is considered successful; you will receive a 20% commission for each successful recommendation! Valid forever!",
+   "zh": "好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！",
+   "my": "သင့်သူငယ်ချင်းသည် အက်ပ်ကို ထည့်သွင်းပြီး သင့်ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပြီးနောက်၊ အကြံပြုချက် အောင်မြင်သည်ဟု ယူဆပါသည်။ အောင်မြင်သောအကြံပြုချက်တစ်ခုစီအတွက် 20% ကော်မရှင်ကို သင်ရရှိမည်ဖြစ်သည်။ ထာဝရသက်တမ်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_share_via_link": {
+   "en": "Share via link",
+   "zh": "通过链接分享",
+   "my": "လင့်ခ်မှတဆင့်မျှဝေပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_successfully_recommended": {
+   "en": "Successfully recommended",
+   "zh": "成功推荐",
+   "my": "အောင်မြင်စွာ အကြံပြုထားသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_accumulated_gains": {
+   "en": "Accumulated gains",
+   "zh": "累计获得",
+   "my": "စုပြုံအမြတ်များ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_commission_ratio": {
+   "en": "Commission ratio",
+   "zh": "佣金比例",
+   "my": "ကော်မရှင်အချိုး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_commission_on_confirmation": {
+   "en": "Commission on confirmation",
+   "zh": "确认中的佣金",
+   "my": "အတည်ပြုရေးကော်မရှင်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_invitation_code_management": {
+   "en": "Invitation code management",
+   "zh": "邀请码管理",
+   "my": "ဖိတ်ကြားချက်ကုဒ်စီမံခန့်ခွဲမှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_generate_invitation_code": {
+   "en": "Generate invitation code",
+   "zh": "生成邀请码",
+   "my": "ဖိတ်ကြားချက်ကုဒ်ကို ဖန်တီးပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invitation.xml"
+  },
+  "hc_readingxasdjfkl_asjhklfjaskjdfkl_a": {
+   "en": "Readingxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;Reading",
+   "zh": "读书xasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;读书读的",
+   "my": "စာဖတ်ခြင်းxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;စာဖတ်ခြင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_message_left.xml"
+  },
+  "hc_copy_link": {
+   "en": "Copy link",
+   "zh": "复制链接",
+   "my": "လင့်ခ်ကို ကူးယူပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_invite_item.xml"
+  },
+  "hc_wechat_alipay_ssssss": {
+   "en": "WeChat Alipay ssssss",
+   "zh": "微信支付宝ssssss",
+   "my": "WeChat Alipay လို့ ပြောလေ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_payment_item.xml"
+  },
+  "hc_handling_fee_2": {
+   "en": "Handling fee: 2%",
+   "zh": "手续费:2%",
+   "my": "ကိုင်တွယ်ခ- 2%",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_payment_item.xml"
+  },
+  "hc_read_read_read_read_read_read_read": {
+   "en": "Read read read read read read read read read try try",
+   "zh": "读书读读书读读书读读书读读试试试试",
+   "my": "ဖတ်ဖတ်ဖတ် ဖတ်ဖတ် ဖတ်ဖတ် ဖတ်စမ်းပါ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_message_right.xml"
+  },
+  "hc_subscription_details": {
+   "en": "Subscription details",
+   "zh": "订阅详情",
+   "my": "စာရင်းသွင်းမှုအသေးစိတ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_configorder.xml"
+  },
+  "hc_payment_cycle": {
+   "en": "payment cycle",
+   "zh": "付款周期",
+   "my": "ငွေပေးချေမှုသံသရာ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_configorder.xml"
+  },
+  "hc_place_an_order": {
+   "en": "Place an order",
+   "zh": "下单",
+   "my": "အော်ဒါတင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_configorder.xml"
+  },
+  "hc_germany_frankfurt_free": {
+   "en": "Germany - Frankfurt - Free",
+   "zh": "德国 - 法兰克福 - 免费",
+   "my": "ဂျာမနီ - Frankfurt - အခမဲ့",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "server_item_layout.xml"
+  },
+  "hc_ban_bittorrent": {
+   "en": "Ban BitTorrent",
+   "zh": "禁止 BitTorrent",
+   "my": "BitTorrent ကို တားမြစ်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "server_item_layout.xml"
+  },
+  "hc_1_month": {
+   "en": "1 month",
+   "zh": "1个月",
+   "my": "၁ လ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_10_off": {
+   "en": "10% off",
+   "zh": "9折",
+   "my": "10% လျှော့စျေး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_1_quarter": {
+   "en": "1 quarter",
+   "zh": "1个季度",
+   "my": "1 ရပ်ကွက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_20_off": {
+   "en": "20% off",
+   "zh": "8折",
+   "my": "20% လျှော့စျေး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_22_off": {
+   "en": "22% off",
+   "zh": "7.8折",
+   "my": "22% လျှော့စျေး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_1_year": {
+   "en": "1 year",
+   "zh": "1年",
+   "my": "၁ နှစ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_5_1_off": {
+   "en": "5.1% off",
+   "zh": "5.9折",
+   "my": "5.1% လျှော့စျေး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_item_subscription.xml"
+  },
+  "hc_11_quick_and": {
+   "en": "#11 – Quick and",
+   "zh": "#11 - 速速与",
+   "my": "#11 - လျင်မြန်စွာနှင့်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_gondan_item.xml"
+  },
+  "hc_creation_time_2024_11_07_21_18": {
+   "en": "Creation time: 2024-11-07 21:18",
+   "zh": "创建时间：2024-11-07 21:18",
+   "my": "ဖန်တီးချိန်- 2024-11-07 21:18",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_gondan_item.xml"
+  },
+  "hc_current_status_awaiting_reply": {
+   "en": "Current status: awaiting reply",
+   "zh": "当前状态：待回复",
+   "my": "လက်ရှိအခြေအနေ- အကြောင်းပြန်ချက်ကို စောင့်ဆိုင်းနေသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_gondan_item.xml"
+  },
+  "hc_closure": {
+   "en": "closure",
+   "zh": "关闭",
+   "my": "ပိတ်ခြင်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_gondan_item.xml"
+  },
+  "hc_check": {
+   "en": "Check",
+   "zh": "查看",
+   "my": "စစ်ဆေးပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_gondan_item.xml"
+  },
+  "hc_order_information": {
+   "en": "Order information",
+   "zh": "订单信息",
+   "my": "အမိန့်အချက်အလက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_submitorder.xml"
+  },
+  "hc_state": {
+   "en": "state",
+   "zh": "状态",
+   "my": "ပြည်နယ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_submitorder.xml"
+  },
+  "hc_payment_method": {
+   "en": "Payment method",
+   "zh": "付款方式",
+   "my": "ငွေပေးချေစနစ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_submitorder.xml"
+  },
+  "hc_bill_please": {
+   "en": "Bill, please",
+   "zh": "结账",
+   "my": "ကျေးဇူးပြုပြီးကျသင့်ငွေစာရင်းပေးပါ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "activity_submitorder.xml"
+  },
+  "hc_smart_mode_recommended": {
+   "en": "Smart mode (recommended)",
+   "zh": "智能模式(推荐)",
+   "my": "စမတ်မုဒ် (အကြံပြုထားသည်)",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "bottom_sheet_layout.xml"
+  },
+  "hc_global_mode_proxy_all_traffic": {
+   "en": "Global mode (proxy all traffic)",
+   "zh": "全局模式 (代理所有流量)",
+   "my": "ကမ္ဘာလုံးဆိုင်ရာမုဒ် (အသွားအလာအားလုံးကို ပရောက်စီ)",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "bottom_sheet_layout.xml"
+  },
+  "hc_initializing": {
+   "en": "Initializing...",
+   "zh": "正在初始化...",
+   "my": "စတင်နေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:134"
+  },
+  "hc_login": {
+   "en": "Login...",
+   "zh": "正在登录...",
+   "my": "လော့ဂ်အင်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:204"
+  },
+  "hc_login_failed_message": {
+   "en": "Login failed: ${message}",
+   "zh": "登录失败：${message}",
+   "my": "အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:250"
+  },
+  "hc_login_failed_e_message": {
+   "en": "Login failed: ${e.message}",
+   "zh": "登录失败：${e.message}",
+   "my": "အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${e.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoginActivity.kt:257"
+  },
+  "hc_are_you_sure_you_want_to_exit": {
+   "en": "Are you sure you want to exit?",
+   "zh": "确定要退出吗？",
+   "my": "ထွက်လိုသည်မှာ သေချာပါသလား။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:79"
+  },
+  "hc_exiting": {
+   "en": "Exiting...",
+   "zh": "正在退出...",
+   "my": "ထွက်နေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:83"
+  },
+  "hc_delete_node_it_source": {
+   "en": "Delete node: ${it.source}",
+   "zh": "删除节点：${it.source}",
+   "my": "node ကိုဖျက်ရန်- ${it.source}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:94"
+  },
+  "hc_delayed_execution_in_coroutines": {
+   "en": "Delayed execution in coroutines",
+   "zh": "协程中的延迟执行",
+   "my": "လုပ်ရိုးလုပ်စဉ်များတွင် လုပ်ဆောင်မှု နှောင့်နှေးခြင်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:106"
+  },
+  "hc_the_current_version_is_the_latest": {
+   "en": "The current version is the latest version",
+   "zh": "当前版本是最新版本",
+   "my": "လက်ရှိဗားရှင်းသည် နောက်ဆုံးဗားရှင်းဖြစ်သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileActivity.kt:122"
+  },
+  "hc_api_error_request_failed": {
+   "en": "API Error: Request failed",
+   "zh": "API Error: 请求失败",
+   "my": "API အမှား- တောင်းဆိုမှု မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "RegisterActivity.kt:106"
+  },
+  "hc_registering": {
+   "en": "Registering...",
+   "zh": "正在注册...",
+   "my": "မှတ်ပုံတင်နေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "RegisterActivity.kt:156"
+  },
+  "hc_registration_failed_message": {
+   "en": "Registration failed: ${message}",
+   "zh": "注册失败：${message}",
+   "my": "မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "RegisterActivity.kt:199"
+  },
+  "hc_registration_failed_e_message": {
+   "en": "Registration failed: ${e.message}",
+   "zh": "注册失败：${e.message}",
+   "my": "မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${e.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "RegisterActivity.kt:206"
+  },
+  "hc_select_node": {
+   "en": "Select node",
+   "zh": "选择节点",
+   "my": "node ကို ရွေးပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProxyActivity.kt:31"
+  },
+  "hc_are_you_sure_you_want_to_close_the": {
+   "en": "Are you sure you want to close the current work order?",
+   "zh": "确定关闭当前工单吗？",
+   "my": "လက်ရှိအလုပ်မှာယူမှုကို ပိတ်လိုသည်မှာ သေချာပါသလား။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "GongdanActivity.kt:42"
+  },
+  "hc_closed_successfully": {
+   "en": "Closed successfully",
+   "zh": "关闭成功",
+   "my": "အောင်မြင်စွာ ပိတ်ခဲ့သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "GongdanActivity.kt:65"
+  },
+  "hc_close_failed": {
+   "en": "Close failed",
+   "zh": "关闭失败",
+   "my": "ပိတ်၍မရပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "GongdanActivity.kt:74"
+  },
+  "hc_create_new_work_order": {
+   "en": "Create new work order",
+   "zh": "新建工单",
+   "my": "အလုပ်အစီအစဉ်အသစ်ဖန်တီးပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "GongdanActivity.kt:92"
+  },
+  "hc_enter_content_to_reply_to_the_tick": {
+   "en": "Enter content to reply to the ticket...",
+   "zh": "输入内容回复工单...",
+   "my": "လက်မှတ်ကို အကြောင်းပြန်ရန် အကြောင်းအရာကို ထည့်သွင်းပါ...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketDetailActivity.kt:112"
+  },
+  "hc_reply": {
+   "en": "reply",
+   "zh": "回复",
+   "my": "အကြောင်းပြန်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketDetailActivity.kt:140"
+  },
+  "hc_reply_successful": {
+   "en": "Reply successful",
+   "zh": "回复成功",
+   "my": "ဖြေဆိုအောင်မြင်ပါသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketDetailActivity.kt:178"
+  },
+  "hc_reply_failed_submitresponse_messag": {
+   "en": "Reply failed: ${submitResponse.message}",
+   "zh": "回复失败: ${submitResponse.message}",
+   "my": "ပြန်ကြားခြင်း မအောင်မြင်ပါ- ${submitResponse.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketDetailActivity.kt:194"
+  },
+  "hc_reply_failed": {
+   "en": "Reply failed",
+   "zh": "回复失败",
+   "my": "အကြောင်းပြန်ခြင်း မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketDetailActivity.kt:199"
+  },
+  "hc_updating_node_data": {
+   "en": "Updating node data...",
+   "zh": "正在更新节点数据...",
+   "my": "node ဒေတာကို အပ်ဒိတ်လုပ်နေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:162"
+  },
+  "hc_update_node_subscription_address_p": {
+   "en": ">>>>>>>>> Update node subscription address: ${profileActive.uuid} ${profileActive.source}",
+   "zh": ">>>>>>>>> 更新节点订阅地址：${profileActive.uuid}  ${profileActive.source}",
+   "my": ">>>>>>>>> အပ်ဒိတ် node စာရင်းသွင်းမှုလိပ်စာ- ${profileActive.uuid} ${profileActive.source}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:452"
+  },
+  "hc_update_node_subscription_address_c": {
+   "en": ">>>>>>>>> Update node subscription address catch: ${e.message}",
+   "zh": ">>>>>>>>> 更新节点订阅地址 catch：${e.message}",
+   "my": ">>>>>>>>> အပ်ဒိတ် node စာရင်းသွင်းခြင်းလိပ်စာဖမ်းခြင်း- ${e.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:455"
+  },
+  "hc_update_node_subscription_address_c_2": {
+   "en": ">>>>>>>>> Update node subscription address completed finally",
+   "zh": ">>>>>>>>> 更新节点订阅地址 完成 finally",
+   "my": ">>>>>>>>> Update node subscription address ပြီးဆုံးသွားပါပြီ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:458"
+  },
+  "hc_query_the_system_mode_at_runtime_s": {
+   "en": "Query the system mode at runtime: ${state}",
+   "zh": "运行时查询系统mode模式： ${state}",
+   "my": "runtime တွင် စနစ်မုဒ်ကို မေးမြန်းပါ- ${state}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:477"
+  },
+  "hc_mode_providers_providers": {
+   "en": "Mode providers: ${providers}",
+   "zh": "模式providers： ${providers}",
+   "my": "မုဒ်ဝန်ဆောင်မှုပေးသူများ- ${providers}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:484"
+  },
+  "hc_current_subscription_file_activepr": {
+   "en": "Current subscription file: ${activeProfile}",
+   "zh": "当前订阅文件：${activeProfile}",
+   "my": "လက်ရှိ စာရင်းသွင်းမှု ဖိုင်- ${activeProfile}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:533"
+  },
+  "hc_requesting_node_data": {
+   "en": "Requesting node data...",
+   "zh": "正在请求节点数据...",
+   "my": "node ဒေတာကို တောင်းဆိုနေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:536"
+  },
+  "hc_failed_to_initialize_node_data_ple": {
+   "en": "Failed to initialize node data, please check the network and try again",
+   "zh": "初始化节点数据失败，请检查网络重试",
+   "my": "node ဒေတာကို အစပျိုးရန် မအောင်မြင်ပါ၊ ကျေးဇူးပြု၍ ကွန်ရက်ကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:581"
+  },
+  "hc_current_subscription_files_activep": {
+   "en": "Current subscription files >> ${activeProfile.type.name} ${activeProfile.uuid} ${activeProfile.imported}",
+   "zh": "当前订阅文件>> ${activeProfile.type.name}  ${activeProfile.uuid} ${activeProfile.imported}",
+   "my": "လက်ရှိ စာရင်းသွင်းမှုဖိုင်များ >> ${activeProfile.type.name} ${activeProfile.uuid} ${activeProfile.imported}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:656"
+  },
+  "hc_cache_configuration_mode_preferenc": {
+   "en": "Cache configuration mode: ${PreferenceManager.modeName}",
+   "zh": "缓存配置模式：${PreferenceManager.modeName}",
+   "my": "ကက်ရှ်ဖွဲ့စည်းပုံမုဒ်- ${PreferenceManager.modeName}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:718"
+  },
+  "hc_mode_switch_clash_mode_is_now_set": {
+   "en": "Mode switch Clash mode is now set to: ${override.mode}",
+   "zh": "模式切换 Clash mode is now set to: ${override.mode}",
+   "my": "မုဒ်ပြောင်းခြင်း Clash mode ကို ယခုသတ်မှတ်ထားသည်- ${override.mode}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:738"
+  },
+  "hc_mode_switching": {
+   "en": "Mode switching>>>>>>>>>>>>>>",
+   "zh": "模式切换>>>>>>>>>>>>>",
+   "my": "မုဒ်ပြောင်းခြင်း>>>>>>>>>>>>>>",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:744"
+  },
+  "hc_mode_switching_2": {
+   "en": "Mode switching>>>>>>>>>>>>>>:",
+   "zh": "模式切换>>>>>>>>>>>>>:",
+   "my": "မုဒ်ပြောင်းခြင်း>>>>>>>>>>>>>>:",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "MainActivity.kt:751"
+  },
+  "hc_ordering_now": {
+   "en": "Ordering now...",
+   "zh": "正在下单中...",
+   "my": "အခုပဲ အော်ဒါတင်လိုက်ပါတယ်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:53"
+  },
+  "hc_order_failed_submitresponse_messag": {
+   "en": "Order failed:${submitResponse.message}",
+   "zh": "下单失败:${submitResponse.message}",
+   "my": "မှာယူမှု မအောင်မြင်ပါ-${submitResponse.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:80"
+  },
+  "hc_product_name_plan_name": {
+   "en": "Product name: ${plan?.name}",
+   "zh": "商品名称：${plan?.name}",
+   "my": "ထုတ်ကုန်အမည်- ${plan?.name}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:98"
+  },
+  "hc_type_cycle_disposable": {
+   "en": "Type/Cycle: Disposable",
+   "zh": "类型/周期：一次性",
+   "my": "အမျိုးအစား/သံသရာ- တစ်ခါသုံး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:100"
+  },
+  "hc_type_period_monthly": {
+   "en": "Type/Period: Monthly",
+   "zh": "类型/周期：按月",
+   "my": "အမျိုးအစား/ကာလ- လစဉ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:103"
+  },
+  "hc_product_traffic_plan_transfer_enab": {
+   "en": "Product traffic: ${plan?.transfer_enable} GB",
+   "zh": "商品流量：${plan?.transfer_enable} GB",
+   "my": "ထုတ်ကုန်အသွားအလာ- ${plan?.transfer_enable} GB",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:109"
+  },
+  "hc_quarterly": {
+   "en": "quarterly",
+   "zh": "按季",
+   "my": "သုံးလတစ်ကြိမ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:148"
+  },
+  "hc_one_year": {
+   "en": "one year",
+   "zh": "一年",
+   "my": "တစ်နှစ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ConfigOrderDesign.kt:161"
+  },
+  "hc_checking_out": {
+   "en": "Checking out...",
+   "zh": "正在结账中...",
+   "my": "စစ်ဆေးနေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:65"
+  },
+  "hc_kind_tips": {
+   "en": "Kind tips",
+   "zh": "温馨提示",
+   "my": "ကြင်နာတတ်တဲ့ အကြံပြုချက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:87"
+  },
+  "hc_if_the_account_does_not_arrive_aft": {
+   "en": "If the account does not arrive after completing the payment, please restart the client to synchronize the subscription package duration.",
+   "zh": "完成支付后若未到账，请重启一下客户端即可同步订阅套餐时长。",
+   "my": "ငွေပေးချေမှုပြီးသည်နှင့် အကောင့်သို့ မရောက်ပါက၊ စာရင်းသွင်းမှုပက်ကေ့ချ်ကြာချိန်ကို ထပ်တူပြုရန် ဖောက်သည်အား ပြန်လည်စတင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:88"
+  },
+  "hc_settlement_request_failed_submitre": {
+   "en": "Settlement request failed: ${submitResponse.message}",
+   "zh": "结算请求失败:${submitResponse.message}",
+   "my": "ဖြေရှင်းရန် တောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:125"
+  },
+  "hc_settlement_failed_requesting_data": {
+   "en": "Settlement failed: Requesting data failed",
+   "zh": "结算失败:请求数据失败",
+   "my": "ဖြေရှင်းမှု မအောင်မြင်ပါ- ဒေတာတောင်းခံခြင်း မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:130"
+  },
+  "hc_request_order_data": {
+   "en": "Request order data...",
+   "zh": "请求订单数据...",
+   "my": "မှာယူမှုဒေတာတောင်းရန်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:147"
+  },
+  "hc_handling_fee_item_handling_fee_per": {
+   "en": "Handling fee: ${item.handling_fee_percent ?:",
+   "zh": "手续费：${item.handling_fee_percent ?:",
+   "my": "ကိုင်တွယ်ခ- ${item.handling_fee_percent ?:",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:182"
+  },
+  "hc_order_request_failed_submitrespons": {
+   "en": "Order request failed: ${submitResponse.message}",
+   "zh": "订单请求失败:${submitResponse.message}",
+   "my": "မှာယူမှုတောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:239"
+  },
+  "hc_product_name_data_plan_name": {
+   "en": "Product name: ${data?.plan?.name}",
+   "zh": "商品名称：${data?.plan?.name}",
+   "my": "ထုတ်ကုန်အမည်- ${data?.plan?.name}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:268"
+  },
+  "hc_order_number_data_trade_no": {
+   "en": "Order number: ${data?.trade_no}",
+   "zh": "订单号：${data?.trade_no}",
+   "my": "အော်ဒါနံပါတ်- ${data?.trade_no}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:269"
+  },
+  "hc_type_period_data_periodzh": {
+   "en": "Type/Period: ${data?.periodZh}",
+   "zh": "类型/周期：${data?.periodZh}",
+   "my": "အမျိုးအစား/ကာလ- ${data?.periodZh}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:273"
+  },
+  "hc_product_traffic_data_plan_transfer": {
+   "en": "Product traffic: ${data?.plan?.transfer_enable} GB",
+   "zh": "商品流量：${data?.plan?.transfer_enable} GB",
+   "my": "ထုတ်ကုန်အသွားအလာ- ${data?.plan?.transfer_enable} GB",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:274"
+  },
+  "hc_creation_time_formattimestamp_data": {
+   "en": "Creation time: ${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
+   "zh": "创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
+   "my": "ဖန်တီးချိန်- ${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "SubmitOrderViewDesign.kt:275"
+  },
+  "hc_please_enter_the_title_and_content": {
+   "en": "Please enter the title and content of the work order",
+   "zh": "请输入工单标题和内容",
+   "my": "အလုပ်မှာယူမှု၏ ခေါင်းစဉ်နှင့် အကြောင်းအရာကို ကျေးဇူးပြု၍ ထည့်သွင်းပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "HelpDesign.kt:160"
+  },
+  "hc_submitting": {
+   "en": "Submitting...",
+   "zh": "正在提交...",
+   "my": "တင်ပြနေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "HelpDesign.kt:204"
+  },
+  "hc_submission_successful": {
+   "en": "Submission successful",
+   "zh": "提交成功",
+   "my": "တင်ပြမှု အောင်မြင်ပါသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "HelpDesign.kt:223"
+  },
+  "hc_submission_failed_submitresponse_m": {
+   "en": "Submission failed: ${submitResponse.message}",
+   "zh": "提交失败: ${submitResponse.message}",
+   "my": "တင်ပြမှု မအောင်မြင်ပါ- ${submitResponse.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "HelpDesign.kt:236"
+  },
+  "hc_submission_failed": {
+   "en": "Submission failed",
+   "zh": "提交失败",
+   "my": "တင်ပြမှု မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "HelpDesign.kt:241"
+  },
+  "hc_this_subscription_is_valid_for_a_l": {
+   "en": "This subscription is valid for a long time",
+   "zh": "该订阅长期有效",
+   "my": "ဤစာရင်းသွင်းမှုသည် အချိန်ကြာမြင့်စွာ အကျုံးဝင်ပါသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:96"
+  },
+  "hc_expiration_time_formattimestamp_ap": {
+   "en": "Expiration time: ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
+   "zh": "到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
+   "my": "သက်တမ်းကုန်ဆုံးချိန်- ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:98"
+  },
+  "hc_used_string_format": {
+   "en": "Used ${String.format(",
+   "zh": "已用 ${String.format(",
+   "my": "${String.format(",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:104"
+  },
+  "hc_usd_gb_total_total_gb": {
+   "en": ", usd)}GB/total ${total}GB",
+   "zh": ", usd)}GB/总计 ${total}GB",
+   "my": ", usd)}GB/စုစုပေါင်း ${total}GB",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:104"
+  },
+  "hc_not_subscribed_to_any_package": {
+   "en": "Not subscribed to any package",
+   "zh": "未订阅任何套餐",
+   "my": "မည်သည့်ပက်ကေ့ဂျ်မှ စာရင်းသွင်းထားခြင်းမရှိပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:121"
+  },
+  "hc_expired": {
+   "en": "Expired",
+   "zh": "已过期",
+   "my": "သက်တမ်းကုန်သွားပြီ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:122"
+  },
+  "hc_0gb_used_0gb_total": {
+   "en": "0GB used/0GB total",
+   "zh": "已用 0GB/总计 0GB",
+   "my": "0GB အသုံးပြုပြီး စုစုပေါင်း 0GB",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProfileDesign.kt:123"
+  },
+  "hc_loading_failed_error_message": {
+   "en": "Loading failed: ${error.message}",
+   "zh": "加载失败: ${error.message}",
+   "my": "တင်ခြင်း မအောင်မြင်ပါ- ${error.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "BaseListActivity.kt:269"
+  },
+  "hc_generating": {
+   "en": "Generating...",
+   "zh": "正在生成中...",
+   "my": "ထုတ်လုပ်နေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:56"
+  },
+  "hc_generation_failed_submitresponse_m": {
+   "en": "Generation failed: ${submitResponse.message}",
+   "zh": "生成失败: ${submitResponse.message}",
+   "my": "မျိုးဆက် မအောင်မြင်ပါ- ${submitResponse.message}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:79"
+  },
+  "hc_build_failed": {
+   "en": "Build failed",
+   "zh": "生成失败",
+   "my": "တည်ဆောက်မှု မအောင်မြင်ပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:84"
+  },
+  "hc_by_far_the_best_ladder_i_have_ever": {
+   "en": "By far the best ladder I have ever used, playing HD videos from Youtube and Netflix has never been easier. \\n\\n",
+   "zh": "目前为止我用过最好的梯子，播放Youtube、Netflix高清视频从未如此轻松。\\n\\n",
+   "my": "Youtube နှင့် Netflix တို့မှ HD ဗီဒီယိုများကို ကျွန်ုပ်အသုံးပြုဖူးသမျှ အကောင်းဆုံးလှေကားသည် မည်သည့်အခါမျှ မလွယ်ကူပါ။ \\n\\n",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:101"
+  },
+  "hc_download_link_recommended_to_use_c": {
+   "en": "Download link (recommended to use Chrome browser): ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
+   "zh": "下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
+   "my": "ဒေါင်းလုဒ်လင့်ခ် (Chrome ဘရောက်ဆာကို အသုံးပြုရန် အကြံပြုထားသည်- ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:102"
+  },
+  "hc_after_installation_open_and_fill_i": {
+   "en": "After installation, open and fill in my invitation code: ${code} You can get 3 more days of membership! \\n",
+   "zh": "安装后打开填写我的邀请码：${code} 你能多得3天会员!\\n",
+   "my": "ထည့်သွင်းပြီးနောက်၊ ဖွင့်ပြီး ကျွန်ုပ်၏ ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပါ- ${code} သင်သည် နောက်ထပ် 3 ရက်အဖွဲ့ဝင်ခြင်းကို ရနိုင်သည်။ \\n",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:103"
+  },
+  "hc_recommended_copy": {
+   "en": "Recommended copy",
+   "zh": "推荐文案",
+   "my": "အကြံပြုမိတ္တူ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:106"
+  },
+  "hc_share_now": {
+   "en": "Share now",
+   "zh": "立即分享",
+   "my": "ယခုမျှဝေပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:108"
+  },
+  "hc_copy_recommendation_copy": {
+   "en": "Copy recommendation copy",
+   "zh": "复制推荐文案",
+   "my": "အကြံပြုချက် မိတ္တူကူးယူပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:109"
+  },
+  "hc_share_with_friends": {
+   "en": "Share with friends",
+   "zh": "分享给朋友",
+   "my": "သူငယ်ချင်းများနှင့်မျှဝေပါ။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:122"
+  },
+  "hc_successfully_copied_to_clipboard": {
+   "en": "Successfully copied to clipboard",
+   "zh": "复制成功到剪切板",
+   "my": "ကလစ်ဘုတ်သို့ အောင်မြင်စွာ ကူးယူထားပါသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:162"
+  },
+  "hc_retrieving": {
+   "en": "Retrieving...",
+   "zh": "正在获取中...",
+   "my": "ပြန်လည်ရယူနေသည်...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:169"
+  },
+  "hc_item_people": {
+   "en": "${item}people",
+   "zh": "${item}人",
+   "my": "${item}လူတွေ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "InvitationDesign.kt:187"
+  },
+  "hc_traffic_data_transfer_enable_0_gb": {
+   "en": "Traffic: ${data.transfer_enable ?: 0}GB",
+   "zh": "流量：${data.transfer_enable ?: 0}GB",
+   "my": "ယာဉ်အသွားအလာ- ${data.transfer_enable ?: 0}GB",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:84"
+  },
+  "hc_month_price_30_yuan_day": {
+   "en": ",month_price/30)}yuan/day",
+   "zh": ",month_price/30)}元/天",
+   "my": "၊month_price/30)}ယွမ်/ရက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:94"
+  },
+  "hc_quarter_price_90_yuan_day": {
+   "en": ",quarter_price/90)}yuan/day",
+   "zh": ",quarter_price/90)}元/天",
+   "my": "၊quarter_price/90)}ယွမ်/ရက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:101"
+  },
+  "hc_half_year_price_180_yuan_day": {
+   "en": ",half_year_price/180)}yuan/day",
+   "zh": ",half_year_price/180)}元/天",
+   "my": "၊half_year_price/180)}ယွမ်/ရက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:108"
+  },
+  "hc_year_price_360_yuan_day": {
+   "en": ",year_price/360)}yuan/day",
+   "zh": ",year_price/360)}元/天",
+   "my": "၊year_price/360)}ယွမ်/ရက်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:115"
+  },
+  "hc_traffic_data_transfer_enable_0_gb_2": {
+   "en": "Traffic: ${data.transfer_enable ?: 0}GB one-time",
+   "zh": "流量：${data.transfer_enable ?: 0}GB 一次性",
+   "my": "အသွားအလာ- ${data.transfer_enable ?: 0}GB တစ်ကြိမ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:123"
+  },
+  "hc_month_price_transform_yuan_gb": {
+   "en": ",month_price/transform)}yuan/GB",
+   "zh": ",month_price/transform)}元/GB",
+   "my": "၊month_price/transform)}ယွမ်/GB",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "PlanDataAdapter.kt:128"
+  },
+  "hc_flow": {
+   "en": "flow",
+   "zh": "流量",
+   "my": "စီးဆင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:86"
+  },
+  "hc_failover": {
+   "en": "failover",
+   "zh": "故障转移",
+   "my": "ရှုံးနိမ့်မှု",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:87"
+  },
+  "hc_package_expires": {
+   "en": "Package expires",
+   "zh": "套餐到期",
+   "my": "ပက်ကေ့ချ် သက်တမ်းကုန်သည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:88"
+  },
+  "hc_node_abnormality": {
+   "en": "Node abnormality",
+   "zh": "节点异常",
+   "my": "Node မူမမှန်ခြင်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:89"
+  },
+  "hc_renewal": {
+   "en": "Renewal",
+   "zh": "续费",
+   "my": "သက်တမ်းတိုးခြင်း။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:90"
+  },
+  "hc_top_up": {
+   "en": "top up",
+   "zh": "充值",
+   "my": "ငွေဖြည့်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:91"
+  },
+  "hc_official_website": {
+   "en": "Official website",
+   "zh": "官网",
+   "my": "တရားဝင်ဝဘ်ဆိုဒ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:92"
+  },
+  "hc_remaining": {
+   "en": "Remaining",
+   "zh": "剩余",
+   "my": "လက်ကျန်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:93"
+  },
+  "hc_usa": {
+   "en": "USA",
+   "zh": "美国",
+   "my": "ယူအက်စ်အေ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:116"
+  },
+  "hc_china": {
+   "en": "China",
+   "zh": "中国",
+   "my": "တရုတ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:118"
+  },
+  "hc_hongkong": {
+   "en": "Hongkong",
+   "zh": "香港",
+   "my": "ဟောင်ကောင်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:120"
+  },
+  "hc_japan": {
+   "en": "Japan",
+   "zh": "日本",
+   "my": "ဂျပန်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:122"
+  },
+  "hc_singapore": {
+   "en": "Singapore",
+   "zh": "新加坡",
+   "my": "စင်္ကာပူ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:124"
+  },
+  "hc_vietnam": {
+   "en": "Vietnam",
+   "zh": "越南",
+   "my": "ဗီယက်နမ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:126"
+  },
+  "hc_malaysia": {
+   "en": "Malaysia",
+   "zh": "马来西亚",
+   "my": "မလေးရှား",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:128"
+  },
+  "hc_thailand": {
+   "en": "Thailand",
+   "zh": "泰国",
+   "my": "ထိုင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:130"
+  },
+  "hc_south_korea": {
+   "en": "South Korea",
+   "zh": "韩国",
+   "my": "တောင်ကိုရီးယား",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:132"
+  },
+  "hc_brazil": {
+   "en": "Brazil",
+   "zh": "巴西",
+   "my": "ဘရာဇီး",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:134"
+  },
+  "hc_india": {
+   "en": "India",
+   "zh": "印度",
+   "my": "အိန္ဒိယ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:136"
+  },
+  "hc_chile": {
+   "en": "Chile",
+   "zh": "智利",
+   "my": "ချီလီ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:138"
+  },
+  "hc_dubai": {
+   "en": "Dubai",
+   "zh": "迪拜",
+   "my": "ဒူဘိုင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:140"
+  },
+  "hc_germany": {
+   "en": "Germany",
+   "zh": "德国",
+   "my": "ဂျာမနီ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:142"
+  },
+  "hc_france": {
+   "en": "France",
+   "zh": "法国",
+   "my": "ပြင်သစ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:144"
+  },
+  "hc_u_k": {
+   "en": "U.K.",
+   "zh": "英国",
+   "my": "U.K.",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:146"
+  },
+  "hc_italy": {
+   "en": "Italy",
+   "zh": "意大利",
+   "my": "အီတလီ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:148"
+  },
+  "hc_australia": {
+   "en": "Australia",
+   "zh": "澳大利亚",
+   "my": "သြစတြေးလျ",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:150"
+  },
+  "hc_t_rkiye": {
+   "en": "Türkiye",
+   "zh": "土耳其",
+   "my": "Türkiye",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:152"
+  },
+  "hc_taiwan": {
+   "en": "Taiwan",
+   "zh": "台湾",
+   "my": "ထိုင်ဝမ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:153"
+  },
+  "hc_intelligent_matching_of_optimal_ro": {
+   "en": "Intelligent matching of optimal routes",
+   "zh": "智能匹配最优路线",
+   "my": "အကောင်းဆုံးလမ်းကြောင်းများကို ဉာဏ်ရည်ဉာဏ်သွေးနှင့် ကိုက်ညီမှုရှိသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ServerListAdapter.kt:203"
+  },
+  "hc_creation_time_formattimestamp_data_2": {
+   "en": "Creation time: ${formatTimestamp(data.created_at ?: 0)}",
+   "zh": "创建时间： ${formatTimestamp(data.created_at ?: 0)}",
+   "my": "ဖန်တီးချိန်- ${formatTimestamp(data.created_at ?: 0)}",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketsDataAdapter.kt:82"
+  },
+  "hc_current_status_awaiting_reply_2": {
+   "en": "Current status: awaiting reply",
+   "zh": "当前状态： 待回复",
+   "my": "လက်ရှိအခြေအနေ- အကြောင်းပြန်ချက်ကို စောင့်ဆိုင်းနေသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketsDataAdapter.kt:84"
+  },
+  "hc_current_status_closed": {
+   "en": "Current status: Closed",
+   "zh": "当前状态： 已关闭",
+   "my": "လက်ရှိအခြေအနေ- ပိတ်ထားသည်။",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "TicketsDataAdapter.kt:88"
+  },
+  "hc_time_out": {
+   "en": "time out",
+   "zh": "超时",
+   "my": "ခဏပွဲရပ်ခြင်း",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "ProxyAdapter.kt:123"
+  },
+  "hc_please_wait": {
+   "en": "Please wait...",
+   "zh": "请稍等...",
+   "my": "ကျေးဇူးပြုပြီးခဏစောင့်ပါ...",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "LoadingIndicator.kt:16"
+  },
+  "hc_global_mode": {
+   "en": "global mode",
+   "zh": "全局模式",
+   "my": "ကမ္ဘာလုံးဆိုင်ရာမုဒ်",
+   "src": "hardcoded",
+   "note": "",
+   "ref": "DynamicNotificationModule.kt:73"
+  }
+ }
+}

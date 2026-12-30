@@ -10,7 +10,7 @@ import com.github.kr328.clash.design.util.root
 
 class SettingsDesign(context: Context) : Design<SettingsDesign.Request>(context) {
     enum class Request {
-        StartApp, StartNetwork, StartOverride, StartMetaFeature,
+        StartApp, StartNetwork, StartOverride, StartMetaFeature, StartLanguage,
     }
 
     private val binding = DesignSettingsBinding
@@ -25,6 +25,8 @@ class SettingsDesign(context: Context) : Design<SettingsDesign.Request>(context)
         binding.activityBarLayout.applyFrom(context)
 
         binding.scrollRoot.bindAppBarElevation(binding.activityBarLayout)
+
+        binding.languageRow.subtext = LanguageSheet.currentDisplayName(context)
     }
 
     fun request(request: Request) {

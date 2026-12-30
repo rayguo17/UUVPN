@@ -4,10 +4,10 @@
     <string name="stopped">Stopped</string>
     <string name="tap_to_start">Tap to start</string>
     <string name="running">Running</string>
-    <string name="format_traffic_forwarded">%s Forwarded</string>
+    <string name="format_traffic_forwarded"> formatted="false">%s Forwarded</string>
     <string name="no_traffic" translatable="false"> </string>
-    <string name="upload_traffic" translatable="false">上传 %s</string>
-    <string name="download_traffic" translatable="false">下载 %s</string>
+    <string name="upload_traffic" translatable="false"> formatted="false">上传 %s</string>
+    <string name="download_traffic" translatable="false"> formatted="false">下载 %s</string>
 
 
     <string name="animation_running" translatable="false">51a05581.json</string>
@@ -21,7 +21,7 @@
 
     <string name="profiles">Profiles</string>
     <string name="not_selected">Not selected</string>
-    <string name="format_profile_activated">%s Activated</string>
+    <string name="format_profile_activated"> formatted="false">%s Activated</string>
 
     <string name="logs">Logs</string>
     <string name="settings">Settings</string>
@@ -32,14 +32,14 @@
 
     <string name="recently">Recently</string>
 
-    <string name="format_minutes">%d min</string>
-    <string name="format_elements">%d elements</string>
+    <string name="format_minutes"> formatted="false">%d min</string>
+    <string name="format_elements"> formatted="false">%d elements</string>
 
-    <string name="format_minutes_ago">%d min ago</string>
-    <string name="format_hours_ago">%d hours ago</string>
-    <string name="format_days_ago">%d days ago</string>
-    <string name="format_months_ago">%d months ago</string>
-    <string name="format_years_ago">%d years ago</string>
+    <string name="format_minutes_ago"> formatted="false">%d min ago</string>
+    <string name="format_hours_ago"> formatted="false">%d hours ago</string>
+    <string name="format_days_ago"> formatted="false">%d days ago</string>
+    <string name="format_months_ago"> formatted="false">%d months ago</string>
+    <string name="format_years_ago"> formatted="false">%d years ago</string>
 
     <string name="create_profile">Create Profile</string>
     <string name="file">File</string>
@@ -47,7 +47,7 @@
     <string name="url">URL</string>
     <string name="import_from_url">Import from URL</string>
     <string name="external">External</string>
-    <string name="format_type_unsaved">%s (Unsaved)</string>
+    <string name="format_type_unsaved"> formatted="false">%s (Unsaved)</string>
 
     <string name="application_broken">Application Broken</string>
     <string name="application_crashed">Application Crashed</string>
@@ -85,8 +85,8 @@
     <string name="invalid_url">Invalid URL</string>
     <string name="loading">Loading</string>
 
-    <string name="format_fetching_configuration">Fetching configuration from \'%s\'</string>
-    <string name="format_fetching_provider">Fetching provider \'%s\'</string>
+    <string name="format_fetching_configuration"> formatted="false">Fetching configuration from \'%s\'</string>
+    <string name="format_fetching_provider"> formatted="false">Fetching provider \'%s\'</string>
     <string name="initializing">Initializing</string>
     <string name="verifying">Verifying</string>
 
@@ -277,11 +277,11 @@
     <string name="save">Save</string>
     <string name="delay_test">Delay Test</string>
 
-    <string name="format_provider_type">%1$s(%2$s)</string>
+    <string name="format_provider_type"> formatted="false">%1$s(%2$s)</string>
     <string name="rule">Rule</string>
     <string name="http">HTTP</string>
     <string name="compatible">Compatible</string>
-    <string name="format_update_provider_failure">Update %1$s: %2$s</string>
+    <string name="format_update_provider_failure"> formatted="false">Update %1$s: %2$s</string>
     <string name="update_all">Update All</string>
 
     <string name="close">Close</string>
@@ -329,10 +329,10 @@
     <string name="import_asn_file">Import ASN Database</string>
     <string name="geofile_import_failed">Import failed</string>
     <string name="geofile_unknown_db_format">Unknown Database format</string>
-    <string name="geofile_unknown_db_format_message">Only %1$s are supported</string>
-    <string name="geofile_imported">%1$s imported</string>
-    <string name="toast_profile_updated_complete">Update profile %s completed</string>
-    <string name="toast_profile_updated_failed">Update profile %1$s failed: %2$s</string>
+    <string name="geofile_unknown_db_format_message"> formatted="false">Only %1$s are supported</string>
+    <string name="geofile_imported"> formatted="false">%1$s imported</string>
+    <string name="toast_profile_updated_complete"> formatted="false">Update profile %s completed</string>
+    <string name="toast_profile_updated_failed"> formatted="false">Update profile %1$s failed: %2$s</string>
     <string name="external_control_activity">External Control</string>
     <string name="external_control_started">LinkVPN service started</string>
     <string name="external_control_stopped">LinkVPN service stopped</string>
@@ -344,7 +344,7 @@
     <string name="linkvpn_tap_to_connect">Tap to connect</string>
     <string name="linkvpn_tap_to_disconnect">Tap to disconnect</string>
     <string name="linkvpn_connecting">Connecting…</string>
-    <string name="linkvpn_connecting_time">Encrypted · %1$s</string>
+    <string name="linkvpn_connecting_time"> formatted="false">Encrypted · %1$s</string>
     <string name="linkvpn_tap_to_protect">Tap the button to start protection</string>
     <string name="linkvpn_upload">Upload</string>
     <string name="linkvpn_download">Download</string>
@@ -368,4 +368,233 @@
     <string name="linkvpn_hint_password">Password</string>
     <string name="linkvpn_forgot">Forgot password?</string>
     <string name="linkvpn_privacy_terms">Privacy Policy &amp; Terms of Service</string>
+    <string name="clash_wiki"></string>
+    <string name="hc_sure">Sure</string>
+    <string name="hc_automatic_selection">automatic selection</string>
+    <string name="hc_cancel">Cancel</string>
+    <string name="hc_hint">hint</string>
+    <string name="hc_0_8_yuan_day">0.8 yuan/day</string>
+    <string name="hc_request_failed">Request failed</string>
+    <string name="hc_disposable">Disposable</string>
+    <string name="hc_paid">paid</string>
+    <string name="hc_smart_mode">Smart mode</string>
+    <string name="hc_available_online">Available online</string>
+    <string name="hc_buy_a_subscription">Buy a subscription</string>
+    <string name="hc_my_work_order">My work order</string>
+    <string name="hc_online_customer_service">Online customer service</string>
+    <string name="hc_order_total">Order total</string>
+    <string name="hc_total">total:</string>
+    <string name="hc_half_a_year">half a year</string>
+    <string name="hc_please_enter_email_and_password">Please enter email and password</string>
+    <string name="hc_please_agree_to_the_privacy_policy">Please agree to the Privacy Policy and User Agreement</string>
+    <string name="hc_initialization_failed_please_check">Initialization failed, please check whether the configuration is correct</string>
+    <string name="hc_there_is_currently_no_browser_inst">There is currently no browser installed on your phone</string>
+    <string name="hc_your_subscription_has_expired_plea">Your subscription has expired, please renew your subscription to start the service</string>
+    <string name="hc_switching">Switching...</string>
+    <string name="hc_order_failed_requesting_data_faile">Order failed: Requesting data failed</string>
+    <string name="hc_by_month">by month</string>
+    <string name="hc_no_more_data">no more data</string>
+    <string name="hc_request_failed_error_code_response">Request failed, error code: ${response.code()}</string>
+    <string name="hc_request_timed_out_please_check_net">Request timed out, please check network connection: ${e.message}</string>
+    <string name="hc_network_error_please_check_network">Network error, please check network connection: ${e.message}</string>
+    <string name="hc_unknown_error_e_message">Unknown error: ${e.message}</string>
+    <string name="hc_to_be_paid">To be paid</string>
+    <string name="hc_canceled">Canceled</string>
+    <string name="hc_unknown">unknown</string>
+    <string name="hc_monthly_payment">monthly payment</string>
+    <string name="hc_quarterly_payment">quarterly payment</string>
+    <string name="hc_paid_half_yearly">Paid half yearly</string>
+    <string name="hc_annual_payment">Annual payment</string>
+    <string name="hc_paid_for_two_years">Paid for two years</string>
+    <string name="hc_pay_in_three_years">Pay in three years</string>
+    <string name="hc_one_time_payment">One time payment</string>
+    <string name="hc_the_node_data_is_refreshed_success">The node data is refreshed successfully. Please click Connect to VPN again.</string>
+    <string name="hc_please_enter_the_title_of_the_work">Please enter the title of the work order</string>
+    <string name="hc_please_enter_the_work_order_conten">Please enter the work order content</string>
+    <string name="hc_submit">submit</string>
+    <string name="hc_welcome_to_linkvpn">Welcome to LinkVPN</string>
+    <string name="hc_global_network_acceleration_servic">Global network acceleration service, sign up to enjoy a free trial</string>
+    <string name="hc_please_enter_email_address">Please enter email address</string>
+    <string name="hc_please_enter_password">Please enter password</string>
+    <string name="hc_please_enter_password_again">Please enter password again</string>
+    <string name="hc_forget_the_password">forget the password?</string>
+    <string name="hc_agree">agree</string>
+    <string name="hc_privacy_policy_and_user_agreement">\"Privacy Policy\" and \"User Agreement\"</string>
+    <string name="hc_register">register</string>
+    <string name="hc_already_have_an_account_log_in">Already have an account? Log in</string>
+    <string name="hc_account_information">Account information:</string>
+    <string name="hc_my_subscription">my subscription</string>
+    <string name="hc_my_order">my order</string>
+    <string name="hc_my_invitation">my invitation</string>
+    <string name="hc_current_version">Current version</string>
+    <string name="hc_invitation_management">Invitation management</string>
+    <string name="hc_faq">FAQ</string>
+    <string name="hc_ip_query">IP query</string>
+    <string name="hc_internet_speed_test">Internet speed test</string>
+    <string name="hc_log_out">Log out</string>
+    <string name="hc_recommended_and_rewarded">Recommended and rewarded</string>
+    <string name="hc_after_your_friend_installs_the_app"> formatted="false">After your friend installs the App and fills in your invitation code, the recommendation is considered successful; you will receive a 20% commission for each successful recommendation! Valid forever!</string>
+    <string name="hc_share_via_link">Share via link</string>
+    <string name="hc_successfully_recommended">Successfully recommended</string>
+    <string name="hc_accumulated_gains">Accumulated gains</string>
+    <string name="hc_commission_ratio">Commission ratio</string>
+    <string name="hc_commission_on_confirmation">Commission on confirmation</string>
+    <string name="hc_invitation_code_management">Invitation code management</string>
+    <string name="hc_generate_invitation_code">Generate invitation code</string>
+    <string name="hc_readingxasdjfkl_asjhklfjaskjdfkl_a">Readingxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;Reading</string>
+    <string name="hc_copy_link">Copy link</string>
+    <string name="hc_wechat_alipay_ssssss">WeChat Alipay ssssss</string>
+    <string name="hc_handling_fee_2"> formatted="false">Handling fee: 2%</string>
+    <string name="hc_read_read_read_read_read_read_read">Read read read read read read read read read try try</string>
+    <string name="hc_subscription_details">Subscription details</string>
+    <string name="hc_payment_cycle">payment cycle</string>
+    <string name="hc_place_an_order">Place an order</string>
+    <string name="hc_germany_frankfurt_free">Germany - Frankfurt - Free</string>
+    <string name="hc_ban_bittorrent">Ban BitTorrent</string>
+    <string name="hc_1_month">1 month</string>
+    <string name="hc_10_off"> formatted="false">10% off</string>
+    <string name="hc_1_quarter">1 quarter</string>
+    <string name="hc_20_off"> formatted="false">20% off</string>
+    <string name="hc_22_off"> formatted="false">22% off</string>
+    <string name="hc_1_year">1 year</string>
+    <string name="hc_5_1_off"> formatted="false">5.1% off</string>
+    <string name="hc_11_quick_and">#11 – Quick and</string>
+    <string name="hc_creation_time_2024_11_07_21_18">Creation time: 2024-11-07 21:18</string>
+    <string name="hc_current_status_awaiting_reply">Current status: awaiting reply</string>
+    <string name="hc_closure">closure</string>
+    <string name="hc_check">Check</string>
+    <string name="hc_order_information">Order information</string>
+    <string name="hc_state">state</string>
+    <string name="hc_payment_method">Payment method</string>
+    <string name="hc_bill_please">Bill, please</string>
+    <string name="hc_smart_mode_recommended">Smart mode (recommended)</string>
+    <string name="hc_global_mode_proxy_all_traffic">Global mode (proxy all traffic)</string>
+    <string name="hc_initializing">Initializing...</string>
+    <string name="hc_login">Login...</string>
+    <string name="hc_login_failed_message">Login failed: ${message}</string>
+    <string name="hc_login_failed_e_message">Login failed: ${e.message}</string>
+    <string name="hc_are_you_sure_you_want_to_exit">Are you sure you want to exit?</string>
+    <string name="hc_exiting">Exiting...</string>
+    <string name="hc_delete_node_it_source">Delete node: ${it.source}</string>
+    <string name="hc_delayed_execution_in_coroutines">Delayed execution in coroutines</string>
+    <string name="hc_the_current_version_is_the_latest">The current version is the latest version</string>
+    <string name="hc_api_error_request_failed">API Error: Request failed</string>
+    <string name="hc_registering">Registering...</string>
+    <string name="hc_registration_failed_message">Registration failed: ${message}</string>
+    <string name="hc_registration_failed_e_message">Registration failed: ${e.message}</string>
+    <string name="hc_select_node">Select node</string>
+    <string name="hc_are_you_sure_you_want_to_close_the">Are you sure you want to close the current work order?</string>
+    <string name="hc_closed_successfully">Closed successfully</string>
+    <string name="hc_close_failed">Close failed</string>
+    <string name="hc_create_new_work_order">Create new work order</string>
+    <string name="hc_enter_content_to_reply_to_the_tick">Enter content to reply to the ticket...</string>
+    <string name="hc_reply">reply</string>
+    <string name="hc_reply_successful">Reply successful</string>
+    <string name="hc_reply_failed_submitresponse_messag">Reply failed: ${submitResponse.message}</string>
+    <string name="hc_reply_failed">Reply failed</string>
+    <string name="hc_updating_node_data">Updating node data...</string>
+    <string name="hc_update_node_subscription_address_p">&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; Update node subscription address: ${profileActive.uuid} ${profileActive.source}</string>
+    <string name="hc_update_node_subscription_address_c">&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; Update node subscription address catch: ${e.message}</string>
+    <string name="hc_update_node_subscription_address_c_2">&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; Update node subscription address completed finally</string>
+    <string name="hc_query_the_system_mode_at_runtime_s">Query the system mode at runtime: ${state}</string>
+    <string name="hc_mode_providers_providers">Mode providers: ${providers}</string>
+    <string name="hc_current_subscription_file_activepr">Current subscription file: ${activeProfile}</string>
+    <string name="hc_requesting_node_data">Requesting node data...</string>
+    <string name="hc_failed_to_initialize_node_data_ple">Failed to initialize node data, please check the network and try again</string>
+    <string name="hc_current_subscription_files_activep">Current subscription files &gt;&gt; ${activeProfile.type.name} ${activeProfile.uuid} ${activeProfile.imported}</string>
+    <string name="hc_cache_configuration_mode_preferenc">Cache configuration mode: ${PreferenceManager.modeName}</string>
+    <string name="hc_mode_switch_clash_mode_is_now_set">Mode switch Clash mode is now set to: ${override.mode}</string>
+    <string name="hc_mode_switching">Mode switching&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</string>
+    <string name="hc_mode_switching_2">Mode switching&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;:</string>
+    <string name="hc_ordering_now">Ordering now...</string>
+    <string name="hc_order_failed_submitresponse_messag">Order failed:${submitResponse.message}</string>
+    <string name="hc_product_name_plan_name">Product name: ${plan?.name}</string>
+    <string name="hc_type_cycle_disposable">Type/Cycle: Disposable</string>
+    <string name="hc_type_period_monthly">Type/Period: Monthly</string>
+    <string name="hc_product_traffic_plan_transfer_enab">Product traffic: ${plan?.transfer_enable} GB</string>
+    <string name="hc_quarterly">quarterly</string>
+    <string name="hc_one_year">one year</string>
+    <string name="hc_checking_out">Checking out...</string>
+    <string name="hc_kind_tips">Kind tips</string>
+    <string name="hc_if_the_account_does_not_arrive_aft">If the account does not arrive after completing the payment, please restart the client to synchronize the subscription package duration.</string>
+    <string name="hc_settlement_request_failed_submitre">Settlement request failed: ${submitResponse.message}</string>
+    <string name="hc_settlement_failed_requesting_data">Settlement failed: Requesting data failed</string>
+    <string name="hc_request_order_data">Request order data...</string>
+    <string name="hc_handling_fee_item_handling_fee_per">Handling fee: ${item.handling_fee_percent ?:</string>
+    <string name="hc_order_request_failed_submitrespons">Order request failed: ${submitResponse.message}</string>
+    <string name="hc_product_name_data_plan_name">Product name: ${data?.plan?.name}</string>
+    <string name="hc_order_number_data_trade_no">Order number: ${data?.trade_no}</string>
+    <string name="hc_type_period_data_periodzh">Type/Period: ${data?.periodZh}</string>
+    <string name="hc_product_traffic_data_plan_transfer">Product traffic: ${data?.plan?.transfer_enable} GB</string>
+    <string name="hc_creation_time_formattimestamp_data">Creation time: ${ formatTimestamp((data?.created_at ?: 0) * 1000L)}</string>
+    <string name="hc_please_enter_the_title_and_content">Please enter the title and content of the work order</string>
+    <string name="hc_submitting">Submitting...</string>
+    <string name="hc_submission_successful">Submission successful</string>
+    <string name="hc_submission_failed_submitresponse_m">Submission failed: ${submitResponse.message}</string>
+    <string name="hc_submission_failed">Submission failed</string>
+    <string name="hc_this_subscription_is_valid_for_a_l">This subscription is valid for a long time</string>
+    <string name="hc_expiration_time_formattimestamp_ap">Expiration time: ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}</string>
+    <string name="hc_used_string_format">Used ${String.format(</string>
+    <string name="hc_usd_gb_total_total_gb">, usd)}GB/total ${total}GB</string>
+    <string name="hc_not_subscribed_to_any_package">Not subscribed to any package</string>
+    <string name="hc_expired">Expired</string>
+    <string name="hc_0gb_used_0gb_total">0GB used/0GB total</string>
+    <string name="hc_loading_failed_error_message">Loading failed: ${error.message}</string>
+    <string name="hc_generating">Generating...</string>
+    <string name="hc_generation_failed_submitresponse_m">Generation failed: ${submitResponse.message}</string>
+    <string name="hc_build_failed">Build failed</string>
+    <string name="hc_by_far_the_best_ladder_i_have_ever">By far the best ladder I have ever used, playing HD videos from Youtube and Netflix has never been easier. \n\n</string>
+    <string name="hc_download_link_recommended_to_use_c">Download link (recommended to use Chrome browser): ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n</string>
+    <string name="hc_after_installation_open_and_fill_i">After installation, open and fill in my invitation code: ${code} You can get 3 more days of membership! \n</string>
+    <string name="hc_recommended_copy">Recommended copy</string>
+    <string name="hc_share_now">Share now</string>
+    <string name="hc_copy_recommendation_copy">Copy recommendation copy</string>
+    <string name="hc_share_with_friends">Share with friends</string>
+    <string name="hc_successfully_copied_to_clipboard">Successfully copied to clipboard</string>
+    <string name="hc_retrieving">Retrieving...</string>
+    <string name="hc_item_people">${item}people</string>
+    <string name="hc_traffic_data_transfer_enable_0_gb">Traffic: ${data.transfer_enable ?: 0}GB</string>
+    <string name="hc_month_price_30_yuan_day">,month_price/30)}yuan/day</string>
+    <string name="hc_quarter_price_90_yuan_day">,quarter_price/90)}yuan/day</string>
+    <string name="hc_half_year_price_180_yuan_day">,half_year_price/180)}yuan/day</string>
+    <string name="hc_year_price_360_yuan_day">,year_price/360)}yuan/day</string>
+    <string name="hc_traffic_data_transfer_enable_0_gb_2">Traffic: ${data.transfer_enable ?: 0}GB one-time</string>
+    <string name="hc_month_price_transform_yuan_gb">,month_price/transform)}yuan/GB</string>
+    <string name="hc_flow">flow</string>
+    <string name="hc_failover">failover</string>
+    <string name="hc_package_expires">Package expires</string>
+    <string name="hc_node_abnormality">Node abnormality</string>
+    <string name="hc_renewal">Renewal</string>
+    <string name="hc_top_up">top up</string>
+    <string name="hc_official_website">Official website</string>
+    <string name="hc_remaining">Remaining</string>
+    <string name="hc_usa">USA</string>
+    <string name="hc_china">China</string>
+    <string name="hc_hongkong">Hongkong</string>
+    <string name="hc_japan">Japan</string>
+    <string name="hc_singapore">Singapore</string>
+    <string name="hc_vietnam">Vietnam</string>
+    <string name="hc_malaysia">Malaysia</string>
+    <string name="hc_thailand">Thailand</string>
+    <string name="hc_south_korea">South Korea</string>
+    <string name="hc_brazil">Brazil</string>
+    <string name="hc_india">India</string>
+    <string name="hc_chile">Chile</string>
+    <string name="hc_dubai">Dubai</string>
+    <string name="hc_germany">Germany</string>
+    <string name="hc_france">France</string>
+    <string name="hc_u_k">U.K.</string>
+    <string name="hc_italy">Italy</string>
+    <string name="hc_australia">Australia</string>
+    <string name="hc_t_rkiye">Türkiye</string>
+    <string name="hc_taiwan">Taiwan</string>
+    <string name="hc_intelligent_matching_of_optimal_ro">Intelligent matching of optimal routes</string>
+    <string name="hc_creation_time_formattimestamp_data_2">Creation time: ${formatTimestamp(data.created_at ?: 0)}</string>
+    <string name="hc_current_status_awaiting_reply_2">Current status: awaiting reply</string>
+    <string name="hc_current_status_closed">Current status: Closed</string>
+    <string name="hc_time_out">time out</string>
+    <string name="hc_please_wait">Please wait...</string>
+    <string name="hc_global_mode">global mode</string>
+    <string name="linkvpn_language">Language</string>
+    <string name="linkvpn_language_system">Follow system</string>
 </resources>

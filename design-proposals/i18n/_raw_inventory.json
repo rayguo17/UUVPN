@@ -1,0 +1,1553 @@
+{
+ "en": {
+  "stopped": "Stopped",
+  "tap_to_start": "Tap to start",
+  "running": "Running",
+  "format_traffic_forwarded": "%s Forwarded",
+  "proxy": "Proxy",
+  "direct_mode": "Direct Mode",
+  "rule_mode": "Rule Mode",
+  "global_mode": "Global Mode",
+  "proxy_empty_tips": "No groups can be displayed",
+  "profiles": "Profiles",
+  "not_selected": "Not selected",
+  "format_profile_activated": "%s Activated",
+  "logs": "Logs",
+  "settings": "Settings",
+  "help": "Help",
+  "about": "About",
+  "copied": "Copied",
+  "recently": "Recently",
+  "format_minutes": "%d min",
+  "format_elements": "%d elements",
+  "format_minutes_ago": "%d min ago",
+  "format_hours_ago": "%d hours ago",
+  "format_days_ago": "%d days ago",
+  "format_months_ago": "%d months ago",
+  "format_years_ago": "%d years ago",
+  "create_profile": "Create Profile",
+  "file": "File",
+  "import_from_file": "Import from File",
+  "url": "URL",
+  "import_from_url": "Import from URL",
+  "external": "External",
+  "format_type_unsaved": "%s (Unsaved)",
+  "application_broken": "Application Broken",
+  "application_crashed": "Application Crashed",
+  "application_broken_tips": "App lacks the necessary runtime components, which is usually caused by downloading an incomplete apk.",
+  "reinstall": "Reinstall",
+  "github_releases": "Github Releases",
+  "profile": "Profile",
+  "name": "Name",
+  "profile_name": "Profile Name",
+  "profile_url": "Profile URL",
+  "auto_update": "Auto Update",
+  "auto_update_minutes": "Auto Update (Minutes)",
+  "accept_http_content": "Accept only http(s)",
+  "at_least_15_minutes": "At least 15 minutes or empty",
+  "should_not_be_blank": "Should not be blank",
+  "detail": "Detail",
+  "update": "Update",
+  "edit": "Edit",
+  "delete": "Delete",
+  "export": "Export",
+  "import_": "Import",
+  "properties": "Properties",
+  "duplicate": "Duplicate",
+  "active_unsaved_tips": "Profile needs to be saved before activation",
+  "exit_without_save": "Exit without Save",
+  "exit_without_save_warning": "All changed will *LOST*",
+  "disabled": "Disabled",
+  "unavailable": "Unavailable",
+  "empty_name": "Empty Name",
+  "invalid_url": "Invalid URL",
+  "loading": "Loading",
+  "format_fetching_configuration": "Fetching configuration from '%s'",
+  "format_fetching_provider": "Fetching provider '%s'",
+  "initializing": "Initializing",
+  "verifying": "Verifying",
+  "new_profile": "New Profile",
+  "delay": "Delay",
+  "sort": "Sort",
+  "default_": "Default",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "reset": "Reset",
+  "clash_logcat": "LinkVPN Logcat",
+  "history": "History",
+  "logcat": "Logcat",
+  "delete_all_logs": "Delete All Logs",
+  "delete_all_logs_warn": "All historical logs will *LOST*",
+  "file_exported": "File Exported",
+  "behavior": "Behavior",
+  "network": "Network",
+  "interface_": "Interface",
+  "override": "Override",
+  "auto_restart": "Auto Restart",
+  "allow_clash_auto_restart": "Allow App auto restart",
+  "route_system_traffic": "Route System Traffic",
+  "routing_via_vpn_service": "Auto routing all system traffic via VpnService",
+  "vpn_service_options": "VpnService Options",
+  "bypass_private_network": "Bypass Private Network",
+  "bypass_private_network_summary": "Bypass private network addresses",
+  "dns_hijacking": "DNS Hijacking",
+  "dns_hijacking_summary": "Handle all dns packet",
+  "block_loopback": "Block Loopback",
+  "block_loopback_summary": "Block loopback connections",
+  "allow_bypass": "Allow Bypass",
+  "allow_bypass_summary": "Allows all apps to bypass this VPN connection",
+  "allow_ipv6": "Allow Ipv6",
+  "allow_ipv6_summary": "Allows ipv6 traffic via VpnService",
+  "system_proxy": "System Proxy",
+  "system_proxy_summary": "Attach http proxy to VpnService",
+  "access_control_mode": "Access Control Mode",
+  "access_control_packages": "Access Control Packages",
+  "access_control_packages_summary": "Configure access permission for apps",
+  "options_unavailable": "Options Unavailable until LinkVPN Stopped",
+  "general": "General",
+  "dns": "DNS",
+  "prefer_h3": "Prefer h3",
+  "http_port": "HTTP Port",
+  "socks_port": "Socks Port",
+  "redirect_port": "Redirect Port",
+  "mixed_port": "Mixed Port",
+  "tproxy_port": "TProxy Port",
+  "authentication": "Authentication",
+  "allow_lan": "Allow LAN",
+  "bind_address": "Bind Address",
+  "mode": "Mode",
+  "log_level": "Log Level",
+  "ipv6": "IPv6",
+  "external_controller": "External Controller",
+  "external_controller_tls": "External Controller TLS",
+  "allow_origins": "External Controller Allow Origins",
+  "allow_private_network": "External Controller Allow Private Network",
+  "secret": "Secret",
+  "hosts": "Hosts",
+  "_new": "New",
+  "value": "Value",
+  "strategy": "Strategy",
+  "listen": "Listen",
+  "append_system_dns": "Append System DNS",
+  "use_hosts": "Use Hosts",
+  "enhanced_mode": "Enhanced Mode",
+  "name_server": "Name Server",
+  "fallback": "Fallback Name Server",
+  "default_name_server": "Default Name Server",
+  "fakeip_filter": "Fake-IP Filter",
+  "fakeip_filter_mode": "Fake-IP Filter Mode",
+  "geoip_fallback": "GeoIP Fallback",
+  "geoip_fallback_code": "GeoIP Fallback Code",
+  "ipcidr_fallback": "IPCIDR Fallback",
+  "domain_fallback": "Domain Fallback",
+  "name_server_policy": "Name Server Policy",
+  "dont_modify": "Do not modify",
+  "empty": "Empty",
+  "enabled": "Enabled",
+  "info": "Info",
+  "warning": "Warning",
+  "error": "Error",
+  "debug": "Debug",
+  "silent": "Silent",
+  "force_enable": "Force Enable",
+  "mapping": "Real-IP to domain mapping",
+  "fakeip": "Fake-IP to domain mapping",
+  "blacklist": "Black List",
+  "whitelist": "White List",
+  "off": "OFF",
+  "strict": "Strict",
+  "always": "Always",
+  "system_apps": "System Apps",
+  "filter": "Filter",
+  "package_name": "Package Name",
+  "update_time": "Update Time",
+  "install_time": "Install Time",
+  "reverse": "Reverse",
+  "search": "Search",
+  "select_all": "Select All",
+  "select_invert": "Select Invert",
+  "select_none": "Select None",
+  "import_from_clipboard": "Import from Clipboard",
+  "export_to_clipboard": "Export to Clipboard",
+  "clash_meta_for_android": "LinkVPN",
+  "document": "Document",
+  "feedback": "Feedback",
+  "sources": "Sources",
+  "donate": "Donate",
+  "github_issues": "Github Issues",
+  "clash_meta_core": "Clash Meta Core",
+  "tips_properties": "LinkVPN Config(including Proxy/Rules)]]>",
+  "app": "App",
+  "service": "Service",
+  "dark_mode": "Dark Mode",
+  "show_traffic": "Show Traffic",
+  "show_traffic_summary": "Auto refresh traffic in notification",
+  "follow_system_android_10": "Follow System (Android 10+)",
+  "always_dark": "Always Dark",
+  "always_light": "Always Light",
+  "tun_stack_mode": "Stack Mode",
+  "tun_stack_system": "System Stack",
+  "tun_stack_gvisor": "Gvisor Stack",
+  "tun_stack_mixed": "Mixed Stack",
+  "allow_all_apps": "Allow all apps",
+  "allow_selected_apps": "Allow selected apps",
+  "deny_selected_apps": "Deny selected apps",
+  "no_profile_selected": "No profile selected",
+  "layout": "Layout",
+  "single": "Single",
+  "doubles": "Double",
+  "multiple": "Multiple",
+  "not_selectable": "Not Selectable",
+  "providers": "Providers",
+  "files": "Files",
+  "browse_files": "Browse Files",
+  "browse_configuration_providers": "",
+  "rename": "Rename",
+  "file_name": "File Name",
+  "invalid_file_name": "Invalid file name",
+  "reset_override_settings": "Reset Override Settings",
+  "reset_override_settings_message": "All override settings will be discarded",
+  "key": "Key",
+  "use_built_in": "Use Built-in",
+  "more": "More",
+  "save": "Save",
+  "delay_test": "Delay Test",
+  "format_provider_type": "%1$s(%2$s)",
+  "rule": "Rule",
+  "http": "HTTP",
+  "compatible": "Compatible",
+  "format_update_provider_failure": "Update %1$s: %2$s",
+  "update_all": "Update All",
+  "close": "Close",
+  "keyword": "Keyword",
+  "invalid_log_file": "Invalid log file",
+  "unable_to_start_vpn": "Unable to start VPN component",
+  "version_updated": "App Updated",
+  "version_updated_tips": "The settings have been reseted and the old profiles needs to be saved again.",
+  "mode_switch_tips": "Valid only for current session",
+  "clash_meta_wiki": "Clash Meta Wiki",
+  "meta_features": "Meta Features",
+  "unified_delay": "Unified Delay",
+  "geodata_mode": "Geodata Mode",
+  "tcp_concurrent": "TCP Concurrent",
+  "find_process_mode": "Find Process Mode",
+  "sniffer_setting": "Sniffer Setting",
+  "sniffer": "Sniffer",
+  "sniffing": "Sniffer Mode",
+  "force_domain": "Force Domain",
+  "skip_domain": "Skip Domain",
+  "port_whitelist": "Port Whitelist",
+  "disable_sniffer": "Disable Sniffer",
+  "sniffer_config": "Load Sniffer From Config",
+  "sniffer_override": "Override Sniffer Config",
+  "geox_url_setting": "GeoX Url Setting",
+  "geox_geoip": "GeoIp Url",
+  "geox_mmdb": "MMDB Url",
+  "geox_geosite": "Geosite Url",
+  "geox_files": "Geo Files",
+  "import_geoip_file": "Import GeoIP Database",
+  "press_to_import": "Press to import...",
+  "import_geosite_file": "Import GeoSite Database",
+  "import_country_file": "Import Country Database",
+  "import_asn_file": "Import ASN Database",
+  "geofile_import_failed": "Import failed",
+  "geofile_unknown_db_format": "Unknown Database format",
+  "geofile_unknown_db_format_message": "Only %1$s are supported",
+  "geofile_imported": "%1$s imported",
+  "toast_profile_updated_complete": "Update profile %s completed",
+  "toast_profile_updated_failed": "Update profile %1$s failed: %2$s",
+  "external_control_activity": "External Control",
+  "external_control_started": "LinkVPN service started",
+  "external_control_stopped": "LinkVPN service stopped",
+  "force_dns_mapping": "Force DNS Mapping",
+  "parse_pure_ip": "Parse Pure IP",
+  "override_destination": "Override Destination",
+  "linkvpn_tap_to_connect": "Tap to connect",
+  "linkvpn_tap_to_disconnect": "Tap to disconnect",
+  "linkvpn_connecting": "Connecting…",
+  "linkvpn_connecting_time": "Encrypted · %1$s",
+  "linkvpn_tap_to_protect": "Tap the button to start protection",
+  "linkvpn_upload": "Upload",
+  "linkvpn_download": "Download",
+  "linkvpn_current_node": "Current node",
+  "linkvpn_subscription": "Subscription",
+  "linkvpn_no_subscription": "No subscription yet",
+  "linkvpn_go_subscribe": "Subscribe",
+  "linkvpn_route_mode": "Routing mode",
+  "linkvpn_ad": "Ad",
+  "linkvpn_welcome": "Welcome to LinkVPN",
+  "linkvpn_login_sub": "Global acceleration. Free trial on sign-up.",
+  "linkvpn_agree_prefix": "I have read and agree to",
+  "linkvpn_privacy": "Privacy Policy",
+  "linkvpn_terms": "Terms of Service",
+  "linkvpn_login": "Sign in",
+  "linkvpn_no_account": "New here?",
+  "linkvpn_register_now": "Create account",
+  "linkvpn_footer": "© 2026 · LinkVPN",
+  "linkvpn_switching": "Switching…",
+  "linkvpn_hint_email": "Email address",
+  "linkvpn_hint_password": "Password",
+  "linkvpn_forgot": "Forgot password?",
+  "linkvpn_privacy_terms": "Privacy Policy &amp; Terms of Service"
+ },
+ "zh": {
+  "access_control_packages_summary": "为应用配置访问权限",
+  "about": "关于",
+  "access_control_mode": "访问控制模式",
+  "access_control_packages": "访问控制应用包列表",
+  "append_system_dns": "追加系统 DNS",
+  "application_broken": "应用损坏",
+  "auto_update": "自动更新",
+  "behavior": "行为",
+  "bypass_private_network": "绕过私有网络",
+  "bypass_private_network_summary": "绕过私有网络地址",
+  "cancel": "取消",
+  "clash_logcat": "LinkVPN 日志捕捉工具",
+  "create_profile": "创建配置",
+  "dark_mode": "暗黑模式",
+  "default_": "默认",
+  "delay": "延迟",
+  "delete": "删除",
+  "delete_all_logs": "删除所有日志",
+  "delete_all_logs_warn": "所有历史日志将丢失",
+  "detail": "详情",
+  "direct_mode": "直连模式",
+  "disabled": "已禁用",
+  "dns_hijacking": "DNS 劫持",
+  "dns_hijacking_summary": "处理所有 DNS 数据包",
+  "duplicate": "复制",
+  "edit": "编辑",
+  "empty_name": "空名称",
+  "exit_without_save": "退出而不保存",
+  "exit_without_save_warning": "所有变更将会丢失",
+  "export": "导出",
+  "external": "外部",
+  "file": "文件",
+  "file_exported": "文件已导出",
+  "format_minutes": "%d 分钟",
+  "format_profile_activated": "%s 已激活",
+  "format_traffic_forwarded": "%s 已转发",
+  "global_mode": "全局模式",
+  "history": "历史",
+  "import_from_file": "从文件导入",
+  "import_from_url": "从 URL 导入",
+  "interface_": "界面",
+  "invalid_url": "无效的 URL",
+  "logcat": "Logcat",
+  "logs": "日志",
+  "mode": "模式",
+  "name": "名称",
+  "network": "网络",
+  "new_profile": "VPN",
+  "not_selected": "未选择",
+  "ok": "确认",
+  "profile": "配置",
+  "profile_name": "配置名称",
+  "profiles": "配置",
+  "properties": "参数",
+  "proxy": "代理",
+  "recently": "近期",
+  "route_system_traffic": "自动路由系统流量",
+  "routing_via_vpn_service": "通过 VpnService 自动路由所有系统流量",
+  "rule_mode": "智能模式",
+  "running": "已连接",
+  "settings": "设置",
+  "show_traffic": "显示流量",
+  "show_traffic_summary": "在通知中自动刷新流量",
+  "allow_clash_auto_restart": "允许 App 自动重启",
+  "auto_restart": "自动重启",
+  "stopped": "已断开连接",
+  "help": "帮助",
+  "tap_to_start": "点此启动",
+  "update": "更新",
+  "url": "URL",
+  "vpn_service_options": "VpnService 选项",
+  "options_unavailable": "选项在 LinkVPN 运行时不可用",
+  "search": "查找",
+  "system_apps": "系统应用",
+  "update_time": "更新时间",
+  "package_name": "应用包名称",
+  "install_time": "安装时间",
+  "clash_meta_for_android": "LinkVPN",
+  "feedback": "反馈",
+  "github_issues": "Github Issues",
+  "tips_properties": "LinkVPN 配置文件(包含代理/规则)]]>",
+  "loading": "载入中",
+  "donate": "捐赠",
+  "allow_all_apps": "允许所有应用",
+  "allow_selected_apps": "仅允许已选择的应用",
+  "deny_selected_apps": "不允许已选择的应用",
+  "no_profile_selected": "没有选择配置文件",
+  "copied": "已复制",
+  "filter": "过滤",
+  "select_all": "全选",
+  "select_invert": "反选",
+  "select_none": "清除",
+  "app": "应用",
+  "follow_system_android_10": "跟随系统 (Android 10+)",
+  "always_dark": "总是暗黑模式",
+  "always_light": "总是明亮模式",
+  "service": "服务",
+  "accept_http_content": "仅接受 http(s) 和 content 类型",
+  "at_least_15_minutes": "至少 15 分钟",
+  "override": "覆写",
+  "general": "常规",
+  "dns": "DNS",
+  "http_port": "HTTP 端口",
+  "socks_port": "Socks 端口",
+  "mixed_port": "复合端口",
+  "allow_lan": "允许来自局域网的连接",
+  "bind_address": "监听地址",
+  "log_level": "日志级别",
+  "ipv6": "IPv6",
+  "hosts": "Hosts",
+  "enabled": "已启用",
+  "info": "消息",
+  "warning": "警告",
+  "error": "错误",
+  "debug": "调试",
+  "silent": "停用",
+  "format_elements": "%d 个条目",
+  "strategy": "策略",
+  "enhanced_mode": "增强模式",
+  "name_server": "Name Server",
+  "fallback": "Fallback Name Server",
+  "default_name_server": "Default Name Server",
+  "fakeip_filter": "FakeIP 过滤器",
+  "fakeip_filter_mode": "FakeIP 过滤器模式",
+  "geoip_fallback": "GeoIP Fallback",
+  "ipcidr_fallback": "IPCIDR Fallback",
+  "use_built_in": "使用内置",
+  "mapping": "Real-IP 至 域名映射",
+  "fakeip": "Fake-IP 至 域名映射",
+  "blacklist": "黑名单",
+  "whitelist": "白名单",
+  "off": "OFF",
+  "strict": "Strict",
+  "always": "Always",
+  "sort": "排序",
+  "layout": "布局",
+  "single": "单列",
+  "doubles": "双列",
+  "multiple": "多列",
+  "not_selectable": "不可选择",
+  "providers": "外部资源",
+  "unavailable": "不可用",
+  "_new": "新建",
+  "value": "值",
+  "listen": "监听",
+  "files": "文件",
+  "browse_files": "浏览文件",
+  "browse_configuration_providers": "浏览配置文件和外部资源",
+  "rename": "重命名",
+  "file_name": "文件名",
+  "format_type_unsaved": "%s (未保存)",
+  "format_minutes_ago": "%d 分钟前",
+  "format_hours_ago": "%d 小时前",
+  "format_days_ago": "%d 天前",
+  "format_months_ago": "%d 月前",
+  "format_years_ago": "%d 年前",
+  "system_proxy": "系统代理",
+  "system_proxy_summary": "为 VpnService 附加 HTTP 代理",
+  "dont_modify": "不修改",
+  "redirect_port": "Redirect 端口",
+  "tproxy_port": "TProxy 端口",
+  "reset": "重置",
+  "use_hosts": "使用 Hosts",
+  "authentication": "认证",
+  "domain_fallback": "域名 Fallback",
+  "empty": "置空",
+  "import_from_clipboard": "从剪切板导入",
+  "export_to_clipboard": "导出至剪切板",
+  "auto_update_minutes": "自动更新 (分钟)",
+  "profile_url": "配置 URL",
+  "should_not_be_blank": "不能为空",
+  "format_fetching_configuration": "正在从 %s 下载配置文件",
+  "format_fetching_provider": "正在下载外部资源 %s",
+  "initializing": "正在初始化",
+  "verifying": "正在校验",
+  "force_enable": "强制启用",
+  "document": "文档",
+  "clash_wiki": "Clash Wiki",
+  "invalid_file_name": "非法的文件名称",
+  "reset_override_settings": "重置覆写设置",
+  "reset_override_settings_message": "所有的覆写设置将会被擦除",
+  "key": "键",
+  "more": "更多",
+  "save": "保存",
+  "delay_test": "延迟测试",
+  "format_provider_type": "%1$s(%2$s)",
+  "rule": "规则",
+  "http": "HTTP",
+  "compatible": "兼容",
+  "format_update_provider_failure": "更新 %1$s: %2$s",
+  "update_all": "更新全部",
+  "proxy_empty_tips": "没有数据",
+  "reverse": "反转",
+  "close": "关闭",
+  "keyword": "关键词",
+  "invalid_log_file": "无效的日志文件",
+  "application_crashed": "应用崩溃",
+  "application_broken_tips": "应用缺少必要的运行组件，这通常由于下载不完整的 apk 导致。",
+  "reinstall": "重新安装",
+  "github_releases": "Github Releases",
+  "unable_to_start_vpn": "无法启动 VPN 组件",
+  "version_updated": "应用已更新",
+  "version_updated_tips": "设置已被清除，旧的配置文件需要再次保存。",
+  "active_unsaved_tips": "配置文件需要在激活之前保存",
+  "mode_switch_tips": "仅在本次会话中有效",
+  "import_": "导入",
+  "sources": "源代码",
+  "clash_meta_core": "Clash Meta 核心",
+  "name_server_policy": "Name Server 策略",
+  "block_loopback": "阻止本地回环",
+  "block_loopback_summary": "阻止本地回环连接",
+  "geoip_fallback_code": "GeoIP Fallback 区域代码",
+  "allow_bypass": "允许应用绕过",
+  "allow_bypass_summary": "允许其他应用绕过 VPN",
+  "allow_ipv6": "允许Ipv6",
+  "allow_ipv6_summary": "通过 VpnService 代理Ipv6流量",
+  "clash_meta_wiki": "Clash Meta Wiki",
+  "meta_features": "Meta Features",
+  "unified_delay": "Unified Delay",
+  "geodata_mode": "Geodata Mode",
+  "tcp_concurrent": "TCP Concurrent",
+  "find_process_mode": "Find Process Mode",
+  "sniffer_setting": "Sniffer Setting",
+  "sniffer": "Sniffer",
+  "sniffing": "Sniffer Mode",
+  "force_domain": "Force Domain",
+  "skip_domain": "Skip Domain",
+  "disable_sniffer": "Disable Sniffer",
+  "sniffer_config": "Load Sniffer From Config",
+  "sniffer_override": "Override Sniffer Config",
+  "geox_url_setting": "GeoX Url Setting",
+  "geox_geoip": "GeoIp Url",
+  "geox_mmdb": "MMDB Url",
+  "geox_geosite": "Geosite Url",
+  "prefer_h3": "Prefer h3",
+  "port_whitelist": "Port Whitelist",
+  "geox_files": "Geo Files",
+  "import_geoip_file": "导入 GeoIP 数据库",
+  "press_to_import": "Press to import...",
+  "import_geosite_file": "导入 GeoSite 数据库",
+  "import_country_file": "导入 Country 数据库",
+  "geofile_import_failed": "导入失败",
+  "geofile_unknown_db_format": "数据库类型错误",
+  "geofile_unknown_db_format_message": "只支持 %1$s 格式的Geo数据库",
+  "geofile_imported": "%1$s 已导入",
+  "toast_profile_updated_complete": "更新配置 %s 成功",
+  "toast_profile_updated_failed": "更新配置 %1$s 失败: %2$s",
+  "external_control_activity": "External Control",
+  "external_control_started": "VPN服务已启动",
+  "external_control_stopped": "VPN服务已停止",
+  "force_dns_mapping": "Force DNS Mapping",
+  "parse_pure_ip": "Parse Pure IP",
+  "override_destination": "Override Destination",
+  "linkvpn_tap_to_connect": "点击连接",
+  "linkvpn_tap_to_disconnect": "点击断开",
+  "linkvpn_connecting": "正在连接…",
+  "linkvpn_connecting_time": "已加密 · 连接 %1$s",
+  "linkvpn_tap_to_protect": "点击上方按钮，一键开启保护",
+  "linkvpn_upload": "上传",
+  "linkvpn_download": "下载",
+  "linkvpn_current_node": "当前节点",
+  "linkvpn_subscription": "订阅状态",
+  "linkvpn_no_subscription": "还没有订阅",
+  "linkvpn_go_subscribe": "去订阅",
+  "linkvpn_route_mode": "路由模式",
+  "linkvpn_ad": "广告",
+  "linkvpn_welcome": "欢迎使用 LinkVPN",
+  "linkvpn_login_sub": "全球网络加速，注册即享免费试用",
+  "linkvpn_agree_prefix": "我已阅读并同意",
+  "linkvpn_privacy": "《隐私政策》",
+  "linkvpn_terms": "《用户协议》",
+  "linkvpn_login": "登 录",
+  "linkvpn_no_account": "还没有账户？",
+  "linkvpn_register_now": "立即注册",
+  "linkvpn_footer": "© 2026 · LinkVPN",
+  "linkvpn_switching": "正在切换中…",
+  "linkvpn_hint_email": "请输入邮箱地址",
+  "linkvpn_hint_password": "请输入密码",
+  "linkvpn_forgot": "忘记密码？",
+  "linkvpn_privacy_terms": "《隐私政策》及《用户协议》"
+ },
+ "hardcoded": {
+  "请输入工单标题": [
+   "design_help.xml"
+  ],
+  "请输入工单内容": [
+   "design_help.xml"
+  ],
+  "提  交": [
+   "design_help.xml"
+  ],
+  "欢迎使用 LinkVPN": [
+   "activity_register.xml"
+  ],
+  "全球网络加速服务，注册即享免费试用": [
+   "activity_register.xml"
+  ],
+  "请输入邮箱地址": [
+   "activity_register.xml"
+  ],
+  "请输入密码": [
+   "activity_register.xml"
+  ],
+  "再次请输入密码": [
+   "activity_register.xml"
+  ],
+  "忘记密码？": [
+   "activity_register.xml"
+  ],
+  "同意": [
+   "activity_register.xml"
+  ],
+  "《隐私政策》及《用户协议》": [
+   "activity_register.xml"
+  ],
+  "注 册": [
+   "activity_register.xml"
+  ],
+  "已经有账户？登录": [
+   "activity_register.xml"
+  ],
+  "账号信息:": [
+   "activity_profile.xml"
+  ],
+  "我的订阅": [
+   "activity_profile.xml"
+  ],
+  "购买订阅": [
+   "activity_profile.xml",
+   "activity_profile.xml"
+  ],
+  "我的订单": [
+   "activity_profile.xml"
+  ],
+  "我的邀请": [
+   "activity_profile.xml"
+  ],
+  "我的工单": [
+   "activity_profile.xml",
+   "activity_profile.xml"
+  ],
+  "在线客服": [
+   "activity_profile.xml",
+   "activity_profile.xml"
+  ],
+  "当前版本": [
+   "activity_profile.xml"
+  ],
+  "邀请管理": [
+   "activity_profile.xml"
+  ],
+  "常见问题": [
+   "activity_profile.xml"
+  ],
+  "IP 查询": [
+   "activity_profile.xml"
+  ],
+  "网速测试": [
+   "activity_profile.xml"
+  ],
+  "退出登录": [
+   "activity_profile.xml"
+  ],
+  "推荐有奖": [
+   "activity_invitation.xml"
+  ],
+  "好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！": [
+   "activity_invitation.xml"
+  ],
+  "通过链接分享": [
+   "activity_invitation.xml"
+  ],
+  "成功推荐": [
+   "activity_invitation.xml"
+  ],
+  "累计获得": [
+   "activity_invitation.xml"
+  ],
+  "佣金比例": [
+   "activity_invitation.xml"
+  ],
+  "确认中的佣金": [
+   "activity_invitation.xml"
+  ],
+  "邀请码管理": [
+   "activity_invitation.xml"
+  ],
+  "生成邀请码": [
+   "activity_invitation.xml"
+  ],
+  "读书xasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;读书读的": [
+   "activity_item_message_left.xml"
+  ],
+  "复制链接": [
+   "activity_invite_item.xml"
+  ],
+  "微信支付宝ssssss": [
+   "activity_payment_item.xml"
+  ],
+  "手续费:2%": [
+   "activity_payment_item.xml"
+  ],
+  "读书读读书读读书读读书读读试试试试": [
+   "activity_item_message_right.xml"
+  ],
+  "订阅详情": [
+   "activity_configorder.xml"
+  ],
+  "付款周期": [
+   "activity_configorder.xml"
+  ],
+  "订单总额": [
+   "activity_configorder.xml",
+   "activity_submitorder.xml"
+  ],
+  "总计：": [
+   "activity_configorder.xml",
+   "activity_submitorder.xml"
+  ],
+  "下单": [
+   "activity_configorder.xml"
+  ],
+  "德国 - 法兰克福 - 免费": [
+   "server_item_layout.xml"
+  ],
+  "禁止 BitTorrent": [
+   "server_item_layout.xml"
+  ],
+  "1个月": [
+   "activity_item_subscription.xml"
+  ],
+  "0.8元/天": [
+   "activity_item_subscription.xml",
+   "activity_item_subscription.xml",
+   "activity_item_subscription.xml",
+   "activity_item_subscription.xml"
+  ],
+  "9折": [
+   "activity_item_subscription.xml"
+  ],
+  "1个季度": [
+   "activity_item_subscription.xml"
+  ],
+  "8折": [
+   "activity_item_subscription.xml"
+  ],
+  "半年": [
+   "activity_item_subscription.xml",
+   "ConfigOrderDesign.kt:154"
+  ],
+  "7.8折": [
+   "activity_item_subscription.xml"
+  ],
+  "1年": [
+   "activity_item_subscription.xml"
+  ],
+  "5.9折": [
+   "activity_item_subscription.xml"
+  ],
+  "#11 - 速速与": [
+   "activity_gondan_item.xml"
+  ],
+  "创建时间：2024-11-07 21:18": [
+   "activity_gondan_item.xml"
+  ],
+  "当前状态：待回复": [
+   "activity_gondan_item.xml"
+  ],
+  "关闭": [
+   "activity_gondan_item.xml"
+  ],
+  "查看": [
+   "activity_gondan_item.xml"
+  ],
+  "取消": [
+   "custom_dialog.xml",
+   "ProfileActivity.kt:81",
+   "GongdanActivity.kt:44",
+   "MainActivity.kt:138",
+   "MainActivity.kt:435",
+   "SubmitOrderViewDesign.kt:90",
+   "CustomDialog.kt:13"
+  ],
+  "确定": [
+   "custom_dialog.xml",
+   "ProfileActivity.kt:80",
+   "GongdanActivity.kt:43",
+   "MainActivity.kt:137",
+   "MainActivity.kt:378",
+   "MainActivity.kt:434",
+   "SubmitOrderViewDesign.kt:89",
+   "CustomDialog.kt:12"
+  ],
+  "订单信息": [
+   "activity_submitorder.xml"
+  ],
+  "状态": [
+   "activity_submitorder.xml"
+  ],
+  "付款方式": [
+   "activity_submitorder.xml"
+  ],
+  "结账": [
+   "activity_submitorder.xml"
+  ],
+  "智能模式(推荐)": [
+   "bottom_sheet_layout.xml"
+  ],
+  "全局模式 (代理所有流量)": [
+   "bottom_sheet_layout.xml"
+  ],
+  "请输入邮箱和密码": [
+   "LoginActivity.kt:95",
+   "RegisterActivity.kt:66"
+  ],
+  "请同意隐私政策和用户协议": [
+   "LoginActivity.kt:97",
+   "RegisterActivity.kt:68"
+  ],
+  "正在初始化...": [
+   "LoginActivity.kt:134"
+  ],
+  "初始化失败，请检查配置是否正确": [
+   "LoginActivity.kt:154",
+   "MainActivity.kt:377"
+  ],
+  "正在登录...": [
+   "LoginActivity.kt:204"
+  ],
+  "登录失败：${message}": [
+   "LoginActivity.kt:250"
+  ],
+  "登录失败：${e.message}": [
+   "LoginActivity.kt:257"
+  ],
+  "当前手机未安装浏览器": [
+   "ProfileActivity.kt:72",
+   "SubmitOrderViewDesign.kt:110"
+  ],
+  "提示": [
+   "ProfileActivity.kt:78",
+   "GongdanActivity.kt:41",
+   "MainActivity.kt:135",
+   "MainActivity.kt:376",
+   "MainActivity.kt:432"
+  ],
+  "确定要退出吗？": [
+   "ProfileActivity.kt:79"
+  ],
+  "正在退出...": [
+   "ProfileActivity.kt:83"
+  ],
+  "删除节点：${it.source}": [
+   "ProfileActivity.kt:94"
+  ],
+  "协程中的延迟执行": [
+   "ProfileActivity.kt:106"
+  ],
+  "当前版本是最新版本": [
+   "ProfileActivity.kt:122"
+  ],
+  "API Error: 请求失败": [
+   "RegisterActivity.kt:106"
+  ],
+  "正在注册...": [
+   "RegisterActivity.kt:156"
+  ],
+  "注册失败：${message}": [
+   "RegisterActivity.kt:199"
+  ],
+  "注册失败：${e.message}": [
+   "RegisterActivity.kt:206"
+  ],
+  "选择节点": [
+   "ProxyActivity.kt:31"
+  ],
+  "确定关闭当前工单吗？": [
+   "GongdanActivity.kt:42"
+  ],
+  "关闭成功": [
+   "GongdanActivity.kt:65"
+  ],
+  "关闭失败": [
+   "GongdanActivity.kt:74"
+  ],
+  "新建工单": [
+   "GongdanActivity.kt:92"
+  ],
+  "请求失败": [
+   "GongdanActivity.kt:152",
+   "TicketDetailActivity.kt:253",
+   "MyOrdersActivity.kt:32",
+   "PlansActivity.kt:43"
+  ],
+  "输入内容回复工单...": [
+   "TicketDetailActivity.kt:112"
+  ],
+  "回复": [
+   "TicketDetailActivity.kt:140"
+  ],
+  "回复成功": [
+   "TicketDetailActivity.kt:178"
+  ],
+  "回复失败: ${submitResponse.message}": [
+   "TicketDetailActivity.kt:194"
+  ],
+  "回复失败": [
+   "TicketDetailActivity.kt:199"
+  ],
+  "您的订阅已到期，请续费订阅开启服务": [
+   "MainActivity.kt:136",
+   "MainActivity.kt:433"
+  ],
+  "正在更新节点数据...": [
+   "MainActivity.kt:162"
+  ],
+  "正在切换中...": [
+   "MainActivity.kt:248",
+   "MainActivity.kt:267"
+  ],
+  ">>>>>>>>> 更新节点订阅地址：${profileActive.uuid}  ${profileActive.source}": [
+   "MainActivity.kt:452"
+  ],
+  ">>>>>>>>> 更新节点订阅地址 catch：${e.message}": [
+   "MainActivity.kt:455"
+  ],
+  ">>>>>>>>> 更新节点订阅地址 完成 finally": [
+   "MainActivity.kt:458"
+  ],
+  "运行时查询系统mode模式： ${state}": [
+   "MainActivity.kt:477"
+  ],
+  "模式providers： ${providers}": [
+   "MainActivity.kt:484"
+  ],
+  "当前订阅文件：${activeProfile}": [
+   "MainActivity.kt:533"
+  ],
+  "正在请求节点数据...": [
+   "MainActivity.kt:536"
+  ],
+  "初始化节点数据失败，请检查网络重试": [
+   "MainActivity.kt:581"
+  ],
+  "当前订阅文件>> ${activeProfile.type.name}  ${activeProfile.uuid} ${activeProfile.imported}": [
+   "MainActivity.kt:656"
+  ],
+  "缓存配置模式：${PreferenceManager.modeName}": [
+   "MainActivity.kt:718"
+  ],
+  "模式切换 Clash mode is now set to: ${override.mode}": [
+   "MainActivity.kt:738"
+  ],
+  "模式切换>>>>>>>>>>>>>": [
+   "MainActivity.kt:744"
+  ],
+  "模式切换>>>>>>>>>>>>>:": [
+   "MainActivity.kt:751"
+  ],
+  "自动选择": [
+   "MainActivity.kt:755",
+   "MainActivity.kt:763",
+   "PreferenceManager.kt:39",
+   "PreferenceManager.kt:39",
+   "PreferenceManager.kt:196",
+   "ServerListAdapter.kt:202",
+   "PreferenceManagerServer.kt:25",
+   "PreferenceManagerServer.kt:25"
+  ],
+  "正在下单中...": [
+   "ConfigOrderDesign.kt:53"
+  ],
+  "下单失败:${submitResponse.message}": [
+   "ConfigOrderDesign.kt:80"
+  ],
+  "下单失败:请求数据失败": [
+   "ConfigOrderDesign.kt:85",
+   "SubmitOrderViewDesign.kt:244"
+  ],
+  "商品名称：${plan?.name}": [
+   "ConfigOrderDesign.kt:98"
+  ],
+  "类型/周期：一次性": [
+   "ConfigOrderDesign.kt:100"
+  ],
+  "一次性": [
+   "ConfigOrderDesign.kt:101",
+   "ConfigOrderDesign.kt:122",
+   "ConfigOrderDesign.kt:128",
+   "PlanDataAdapter.kt:122"
+  ],
+  "类型/周期：按月": [
+   "ConfigOrderDesign.kt:103"
+  ],
+  "按月": [
+   "ConfigOrderDesign.kt:104",
+   "ConfigOrderDesign.kt:141"
+  ],
+  "商品流量：${plan?.transfer_enable} GB": [
+   "ConfigOrderDesign.kt:109"
+  ],
+  "按季": [
+   "ConfigOrderDesign.kt:148"
+  ],
+  "一年": [
+   "ConfigOrderDesign.kt:161"
+  ],
+  "正在结账中...": [
+   "SubmitOrderViewDesign.kt:65"
+  ],
+  "温馨提示": [
+   "SubmitOrderViewDesign.kt:87"
+  ],
+  "完成支付后若未到账，请重启一下客户端即可同步订阅套餐时长。": [
+   "SubmitOrderViewDesign.kt:88"
+  ],
+  "结算请求失败:${submitResponse.message}": [
+   "SubmitOrderViewDesign.kt:125"
+  ],
+  "结算失败:请求数据失败": [
+   "SubmitOrderViewDesign.kt:130"
+  ],
+  "请求订单数据...": [
+   "SubmitOrderViewDesign.kt:147"
+  ],
+  "手续费：${item.handling_fee_percent ?:": [
+   "SubmitOrderViewDesign.kt:182"
+  ],
+  "订单请求失败:${submitResponse.message}": [
+   "SubmitOrderViewDesign.kt:239"
+  ],
+  "商品名称：${data?.plan?.name}": [
+   "SubmitOrderViewDesign.kt:268"
+  ],
+  "订单号：${data?.trade_no}": [
+   "SubmitOrderViewDesign.kt:269"
+  ],
+  "类型/周期：${data?.periodZh}": [
+   "SubmitOrderViewDesign.kt:273"
+  ],
+  "商品流量：${data?.plan?.transfer_enable} GB": [
+   "SubmitOrderViewDesign.kt:274"
+  ],
+  "创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)}": [
+   "SubmitOrderViewDesign.kt:275"
+  ],
+  "请输入工单标题和内容": [
+   "HelpDesign.kt:160"
+  ],
+  "正在提交...": [
+   "HelpDesign.kt:204"
+  ],
+  "提交成功": [
+   "HelpDesign.kt:223"
+  ],
+  "提交失败: ${submitResponse.message}": [
+   "HelpDesign.kt:236"
+  ],
+  "提交失败": [
+   "HelpDesign.kt:241"
+  ],
+  "该订阅长期有效": [
+   "ProfileDesign.kt:96"
+  ],
+  "到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}": [
+   "ProfileDesign.kt:98"
+  ],
+  "已用 ${String.format(": [
+   "ProfileDesign.kt:104"
+  ],
+  ", usd)}GB/总计 ${total}GB": [
+   "ProfileDesign.kt:104"
+  ],
+  "未订阅任何套餐": [
+   "ProfileDesign.kt:121"
+  ],
+  "已过期": [
+   "ProfileDesign.kt:122"
+  ],
+  "已用 0GB/总计 0GB": [
+   "ProfileDesign.kt:123"
+  ],
+  "没有更多数据": [
+   "BaseListActivity.kt:214",
+   "BaseListActivity.kt:253"
+  ],
+  "加载失败: ${error.message}": [
+   "BaseListActivity.kt:269"
+  ],
+  "正在生成中...": [
+   "InvitationDesign.kt:56"
+  ],
+  "生成失败: ${submitResponse.message}": [
+   "InvitationDesign.kt:79"
+  ],
+  "生成失败": [
+   "InvitationDesign.kt:84"
+  ],
+  "目前为止我用过最好的梯子，播放Youtube、Netflix高清视频从未如此轻松。\\n\\n": [
+   "InvitationDesign.kt:101"
+  ],
+  "下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n": [
+   "InvitationDesign.kt:102"
+  ],
+  "安装后打开填写我的邀请码：${code} 你能多得3天会员!\\n": [
+   "InvitationDesign.kt:103"
+  ],
+  "推荐文案": [
+   "InvitationDesign.kt:106"
+  ],
+  "立即分享": [
+   "InvitationDesign.kt:108"
+  ],
+  "复制推荐文案": [
+   "InvitationDesign.kt:109"
+  ],
+  "分享给朋友": [
+   "InvitationDesign.kt:122"
+  ],
+  "复制成功到剪切板": [
+   "InvitationDesign.kt:162"
+  ],
+  "正在获取中...": [
+   "InvitationDesign.kt:169"
+  ],
+  "${item}人": [
+   "InvitationDesign.kt:187"
+  ],
+  "智能模式": [
+   "PreferenceManager.kt:45",
+   "PreferenceManager.kt:45",
+   "DynamicNotificationModule.kt:73"
+  ],
+  "流量：${data.transfer_enable ?: 0}GB": [
+   "PlanDataAdapter.kt:84"
+  ],
+  ",month_price/30)}元/天": [
+   "PlanDataAdapter.kt:94"
+  ],
+  ",quarter_price/90)}元/天": [
+   "PlanDataAdapter.kt:101"
+  ],
+  ",half_year_price/180)}元/天": [
+   "PlanDataAdapter.kt:108"
+  ],
+  ",year_price/360)}元/天": [
+   "PlanDataAdapter.kt:115"
+  ],
+  "流量：${data.transfer_enable ?: 0}GB 一次性": [
+   "PlanDataAdapter.kt:123"
+  ],
+  ",month_price/transform)}元/GB": [
+   "PlanDataAdapter.kt:128"
+  ],
+  "流量": [
+   "ServerListAdapter.kt:86"
+  ],
+  "故障转移": [
+   "ServerListAdapter.kt:87"
+  ],
+  "套餐到期": [
+   "ServerListAdapter.kt:88"
+  ],
+  "节点异常": [
+   "ServerListAdapter.kt:89"
+  ],
+  "续费": [
+   "ServerListAdapter.kt:90"
+  ],
+  "充值": [
+   "ServerListAdapter.kt:91"
+  ],
+  "官网": [
+   "ServerListAdapter.kt:92"
+  ],
+  "剩余": [
+   "ServerListAdapter.kt:93"
+  ],
+  "美国": [
+   "ServerListAdapter.kt:116"
+  ],
+  "中国": [
+   "ServerListAdapter.kt:118"
+  ],
+  "香港": [
+   "ServerListAdapter.kt:120"
+  ],
+  "日本": [
+   "ServerListAdapter.kt:122"
+  ],
+  "新加坡": [
+   "ServerListAdapter.kt:124"
+  ],
+  "越南": [
+   "ServerListAdapter.kt:126"
+  ],
+  "马来西亚": [
+   "ServerListAdapter.kt:128"
+  ],
+  "泰国": [
+   "ServerListAdapter.kt:130"
+  ],
+  "韩国": [
+   "ServerListAdapter.kt:132"
+  ],
+  "巴西": [
+   "ServerListAdapter.kt:134"
+  ],
+  "印度": [
+   "ServerListAdapter.kt:136"
+  ],
+  "智利": [
+   "ServerListAdapter.kt:138"
+  ],
+  "迪拜": [
+   "ServerListAdapter.kt:140"
+  ],
+  "德国": [
+   "ServerListAdapter.kt:142"
+  ],
+  "法国": [
+   "ServerListAdapter.kt:144"
+  ],
+  "英国": [
+   "ServerListAdapter.kt:146"
+  ],
+  "意大利": [
+   "ServerListAdapter.kt:148"
+  ],
+  "澳大利亚": [
+   "ServerListAdapter.kt:150"
+  ],
+  "土耳其": [
+   "ServerListAdapter.kt:152"
+  ],
+  "台湾": [
+   "ServerListAdapter.kt:153"
+  ],
+  "智能匹配最优路线": [
+   "ServerListAdapter.kt:203"
+  ],
+  "创建时间： ${formatTimestamp(data.created_at ?: 0)}": [
+   "TicketsDataAdapter.kt:82"
+  ],
+  "当前状态： 待回复": [
+   "TicketsDataAdapter.kt:84"
+  ],
+  "当前状态： 已关闭": [
+   "TicketsDataAdapter.kt:88"
+  ],
+  "超时": [
+   "ProxyAdapter.kt:123"
+  ],
+  "在线可用": [
+   "ProxyAdapter.kt:131",
+   "ProxyAdapter.kt:137",
+   "ProxyAdapter.kt:143"
+  ],
+  "请求失败，错误码: ${response.code()}": [
+   "ApiService.kt:142",
+   "ApiService.kt:169"
+  ],
+  "请求超时，请检查网络连接: ${e.message}": [
+   "ApiService.kt:146",
+   "ApiService.kt:173"
+  ],
+  "网络错误，请检查网络连接: ${e.message}": [
+   "ApiService.kt:149",
+   "ApiService.kt:176"
+  ],
+  "未知错误: ${e.message}": [
+   "ApiService.kt:152",
+   "ApiService.kt:179"
+  ],
+  "待支付": [
+   "ApiService.kt:272",
+   "ApiService.kt:457"
+  ],
+  "已支付": [
+   "ApiService.kt:273",
+   "ApiService.kt:275",
+   "ApiService.kt:458",
+   "ApiService.kt:460"
+  ],
+  "已取消": [
+   "ApiService.kt:274",
+   "ApiService.kt:459"
+  ],
+  "未知": [
+   "ApiService.kt:276",
+   "ApiService.kt:461"
+  ],
+  "月付": [
+   "ApiService.kt:281",
+   "ApiService.kt:467"
+  ],
+  "季付": [
+   "ApiService.kt:282",
+   "ApiService.kt:468"
+  ],
+  "半年付": [
+   "ApiService.kt:283",
+   "ApiService.kt:469"
+  ],
+  "年付": [
+   "ApiService.kt:284",
+   "ApiService.kt:470"
+  ],
+  "两年付": [
+   "ApiService.kt:285",
+   "ApiService.kt:471"
+  ],
+  "三年付": [
+   "ApiService.kt:286",
+   "ApiService.kt:472"
+  ],
+  "一次性付": [
+   "ApiService.kt:287",
+   "ApiService.kt:473"
+  ],
+  "请稍等...": [
+   "LoadingIndicator.kt:16"
+  ],
+  "刷新节点数据成功，请重新点击连接VPN": [
+   "ConfigurationModule.kt:50",
+   "ConfigurationModule.kt:58"
+  ],
+  "全局模式": [
+   "DynamicNotificationModule.kt:73"
+  ]
+ },
+ "_hard_en": {
+  "请输入工单标题": "Please enter the title of the work order",
+  "请输入工单内容": "Please enter the work order content",
+  "提  交": "submit",
+  "欢迎使用 LinkVPN": "Welcome to LinkVPN",
+  "全球网络加速服务，注册即享免费试用": "Global network acceleration service, sign up to enjoy a free trial",
+  "请输入邮箱地址": "Please enter email address",
+  "请输入密码": "Please enter password",
+  "再次请输入密码": "Please enter password again",
+  "忘记密码？": "forget the password?",
+  "同意": "agree",
+  "《隐私政策》及《用户协议》": "\"Privacy Policy\" and \"User Agreement\"",
+  "注 册": "register",
+  "已经有账户？登录": "Already have an account? Log in",
+  "账号信息:": "Account information:",
+  "我的订阅": "my subscription",
+  "购买订阅": "Buy a subscription",
+  "我的订单": "my order",
+  "我的邀请": "my invitation",
+  "我的工单": "My work order",
+  "在线客服": "Online customer service",
+  "当前版本": "Current version",
+  "邀请管理": "Invitation management",
+  "常见问题": "FAQ",
+  "IP 查询": "IP query",
+  "网速测试": "Internet speed test",
+  "退出登录": "Log out",
+  "推荐有奖": "Recommended and rewarded",
+  "好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！": "After your friend installs the App and fills in your invitation code, the recommendation is considered successful; you will receive a 20% commission for each successful recommendation! Valid forever!",
+  "通过链接分享": "Share via link",
+  "成功推荐": "Successfully recommended",
+  "累计获得": "Accumulated gains",
+  "佣金比例": "Commission ratio",
+  "确认中的佣金": "Commission on confirmation",
+  "邀请码管理": "Invitation code management",
+  "生成邀请码": "Generate invitation code",
+  "读书xasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;读书读的": "Readingxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;Reading",
+  "复制链接": "Copy link",
+  "微信支付宝ssssss": "WeChat Alipay ssssss",
+  "手续费:2%": "Handling fee: 2%",
+  "读书读读书读读书读读书读读试试试试": "Read read read read read read read read read try try",
+  "订阅详情": "Subscription details",
+  "付款周期": "payment cycle",
+  "订单总额": "Order total",
+  "总计：": "total:",
+  "下单": "Place an order",
+  "德国 - 法兰克福 - 免费": "Germany - Frankfurt - Free",
+  "禁止 BitTorrent": "Ban BitTorrent",
+  "1个月": "1 month",
+  "0.8元/天": "0.8 yuan/day",
+  "9折": "10% off",
+  "1个季度": "1 quarter",
+  "8折": "20% off",
+  "半年": "half a year",
+  "7.8折": "22% off",
+  "1年": "1 year",
+  "5.9折": "5.1% off",
+  "#11 - 速速与": "#11 – Quick and",
+  "创建时间：2024-11-07 21:18": "Creation time: 2024-11-07 21:18",
+  "当前状态：待回复": "Current status: awaiting reply",
+  "关闭": "closure",
+  "查看": "Check",
+  "取消": "Cancel",
+  "确定": "Sure",
+  "订单信息": "Order information",
+  "状态": "state",
+  "付款方式": "Payment method",
+  "结账": "Bill, please",
+  "智能模式(推荐)": "Smart mode (recommended)",
+  "全局模式 (代理所有流量)": "Global mode (proxy all traffic)",
+  "请输入邮箱和密码": "Please enter email and password",
+  "请同意隐私政策和用户协议": "Please agree to the Privacy Policy and User Agreement",
+  "正在初始化...": "Initializing...",
+  "初始化失败，请检查配置是否正确": "Initialization failed, please check whether the configuration is correct",
+  "正在登录...": "Login...",
+  "登录失败：${message}": "Login failed: ${message}",
+  "登录失败：${e.message}": "Login failed: ${e.message}",
+  "当前手机未安装浏览器": "There is currently no browser installed on your phone",
+  "提示": "hint",
+  "确定要退出吗？": "Are you sure you want to exit?",
+  "正在退出...": "Exiting...",
+  "删除节点：${it.source}": "Delete node: ${it.source}",
+  "协程中的延迟执行": "Delayed execution in coroutines",
+  "当前版本是最新版本": "The current version is the latest version",
+  "API Error: 请求失败": "API Error: Request failed",
+  "正在注册...": "Registering...",
+  "注册失败：${message}": "Registration failed: ${message}",
+  "注册失败：${e.message}": "Registration failed: ${e.message}",
+  "选择节点": "Select node",
+  "确定关闭当前工单吗？": "Are you sure you want to close the current work order?",
+  "关闭成功": "Closed successfully",
+  "关闭失败": "Close failed",
+  "新建工单": "Create new work order",
+  "请求失败": "Request failed",
+  "输入内容回复工单...": "Enter content to reply to the ticket...",
+  "回复": "reply",
+  "回复成功": "Reply successful",
+  "回复失败: ${submitResponse.message}": "Reply failed: ${submitResponse.message}",
+  "回复失败": "Reply failed",
+  "您的订阅已到期，请续费订阅开启服务": "Your subscription has expired, please renew your subscription to start the service",
+  "正在更新节点数据...": "Updating node data...",
+  "正在切换中...": "Switching...",
+  ">>>>>>>>> 更新节点订阅地址：${profileActive.uuid}  ${profileActive.source}": ">>>>>>>>> Update node subscription address: ${profileActive.uuid} ${profileActive.source}",
+  ">>>>>>>>> 更新节点订阅地址 catch：${e.message}": ">>>>>>>>> Update node subscription address catch: ${e.message}",
+  ">>>>>>>>> 更新节点订阅地址 完成 finally": ">>>>>>>>> Update node subscription address completed finally",
+  "运行时查询系统mode模式： ${state}": "Query the system mode at runtime: ${state}",
+  "模式providers： ${providers}": "Mode providers: ${providers}",
+  "当前订阅文件：${activeProfile}": "Current subscription file: ${activeProfile}",
+  "正在请求节点数据...": "Requesting node data...",
+  "初始化节点数据失败，请检查网络重试": "Failed to initialize node data, please check the network and try again",
+  "当前订阅文件>> ${activeProfile.type.name}  ${activeProfile.uuid} ${activeProfile.imported}": "Current subscription files >> ${activeProfile.type.name} ${activeProfile.uuid} ${activeProfile.imported}",
+  "缓存配置模式：${PreferenceManager.modeName}": "Cache configuration mode: ${PreferenceManager.modeName}",
+  "模式切换 Clash mode is now set to: ${override.mode}": "Mode switch Clash mode is now set to: ${override.mode}",
+  "模式切换>>>>>>>>>>>>>": "Mode switching>>>>>>>>>>>>>>",
+  "模式切换>>>>>>>>>>>>>:": "Mode switching>>>>>>>>>>>>>>:",
+  "自动选择": "automatic selection",
+  "正在下单中...": "Ordering now...",
+  "下单失败:${submitResponse.message}": "Order failed:${submitResponse.message}",
+  "下单失败:请求数据失败": "Order failed: Requesting data failed",
+  "商品名称：${plan?.name}": "Product name: ${plan?.name}",
+  "类型/周期：一次性": "Type/Cycle: Disposable",
+  "一次性": "Disposable",
+  "类型/周期：按月": "Type/Period: Monthly",
+  "按月": "by month",
+  "商品流量：${plan?.transfer_enable} GB": "Product traffic: ${plan?.transfer_enable} GB",
+  "按季": "quarterly",
+  "一年": "one year",
+  "正在结账中...": "Checking out...",
+  "温馨提示": "Kind tips",
+  "完成支付后若未到账，请重启一下客户端即可同步订阅套餐时长。": "If the account does not arrive after completing the payment, please restart the client to synchronize the subscription package duration.",
+  "结算请求失败:${submitResponse.message}": "Settlement request failed: ${submitResponse.message}",
+  "结算失败:请求数据失败": "Settlement failed: Requesting data failed",
+  "请求订单数据...": "Request order data...",
+  "手续费：${item.handling_fee_percent ?:": "Handling fee: ${item.handling_fee_percent ?:",
+  "订单请求失败:${submitResponse.message}": "Order request failed: ${submitResponse.message}",
+  "商品名称：${data?.plan?.name}": "Product name: ${data?.plan?.name}",
+  "订单号：${data?.trade_no}": "Order number: ${data?.trade_no}",
+  "类型/周期：${data?.periodZh}": "Type/Period: ${data?.periodZh}",
+  "商品流量：${data?.plan?.transfer_enable} GB": "Product traffic: ${data?.plan?.transfer_enable} GB",
+  "创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)}": "Creation time: ${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
+  "请输入工单标题和内容": "Please enter the title and content of the work order",
+  "正在提交...": "Submitting...",
+  "提交成功": "Submission successful",
+  "提交失败: ${submitResponse.message}": "Submission failed: ${submitResponse.message}",
+  "提交失败": "Submission failed",
+  "该订阅长期有效": "This subscription is valid for a long time",
+  "到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}": "Expiration time: ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
+  "已用 ${String.format(": "Used ${String.format(",
+  ", usd)}GB/总计 ${total}GB": ", usd)}GB/total ${total}GB",
+  "未订阅任何套餐": "Not subscribed to any package",
+  "已过期": "Expired",
+  "已用 0GB/总计 0GB": "0GB used/0GB total",
+  "没有更多数据": "no more data",
+  "加载失败: ${error.message}": "Loading failed: ${error.message}",
+  "正在生成中...": "Generating...",
+  "生成失败: ${submitResponse.message}": "Generation failed: ${submitResponse.message}",
+  "生成失败": "Build failed",
+  "目前为止我用过最好的梯子，播放Youtube、Netflix高清视频从未如此轻松。\\n\\n": "By far the best ladder I have ever used, playing HD videos from Youtube and Netflix has never been easier. \\n\\n",
+  "下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n": "Download link (recommended to use Chrome browser): ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
+  "安装后打开填写我的邀请码：${code} 你能多得3天会员!\\n": "After installation, open and fill in my invitation code: ${code} You can get 3 more days of membership! \\n",
+  "推荐文案": "Recommended copy",
+  "立即分享": "Share now",
+  "复制推荐文案": "Copy recommendation copy",
+  "分享给朋友": "Share with friends",
+  "复制成功到剪切板": "Successfully copied to clipboard",
+  "正在获取中...": "Retrieving...",
+  "${item}人": "${item}people",
+  "智能模式": "Smart mode",
+  "流量：${data.transfer_enable ?: 0}GB": "Traffic: ${data.transfer_enable ?: 0}GB",
+  ",month_price/30)}元/天": ",month_price/30)}yuan/day",
+  ",quarter_price/90)}元/天": ",quarter_price/90)}yuan/day",
+  ",half_year_price/180)}元/天": ",half_year_price/180)}yuan/day",
+  ",year_price/360)}元/天": ",year_price/360)}yuan/day",
+  "流量：${data.transfer_enable ?: 0}GB 一次性": "Traffic: ${data.transfer_enable ?: 0}GB one-time",
+  ",month_price/transform)}元/GB": ",month_price/transform)}yuan/GB",
+  "流量": "flow",
+  "故障转移": "failover",
+  "套餐到期": "Package expires",
+  "节点异常": "Node abnormality",
+  "续费": "Renewal",
+  "充值": "top up",
+  "官网": "Official website",
+  "剩余": "Remaining",
+  "美国": "USA",
+  "中国": "China",
+  "香港": "Hongkong",
+  "日本": "Japan",
+  "新加坡": "Singapore",
+  "越南": "Vietnam",
+  "马来西亚": "Malaysia",
+  "泰国": "Thailand",
+  "韩国": "South Korea",
+  "巴西": "Brazil",
+  "印度": "India",
+  "智利": "Chile",
+  "迪拜": "Dubai",
+  "德国": "Germany",
+  "法国": "France",
+  "英国": "U.K.",
+  "意大利": "Italy",
+  "澳大利亚": "Australia",
+  "土耳其": "Türkiye",
+  "台湾": "Taiwan",
+  "智能匹配最优路线": "Intelligent matching of optimal routes",
+  "创建时间： ${formatTimestamp(data.created_at ?: 0)}": "Creation time: ${formatTimestamp(data.created_at ?: 0)}",
+  "当前状态： 待回复": "Current status: awaiting reply",
+  "当前状态： 已关闭": "Current status: Closed",
+  "超时": "time out",
+  "在线可用": "Available online",
+  "请求失败，错误码: ${response.code()}": "Request failed, error code: ${response.code()}",
+  "请求超时，请检查网络连接: ${e.message}": "Request timed out, please check network connection: ${e.message}",
+  "网络错误，请检查网络连接: ${e.message}": "Network error, please check network connection: ${e.message}",
+  "未知错误: ${e.message}": "Unknown error: ${e.message}",
+  "待支付": "To be paid",
+  "已支付": "paid",
+  "已取消": "Canceled",
+  "未知": "unknown",
+  "月付": "monthly payment",
+  "季付": "quarterly payment",
+  "半年付": "Paid half yearly",
+  "年付": "Annual payment",
+  "两年付": "Paid for two years",
+  "三年付": "Pay in three years",
+  "一次性付": "One time payment",
+  "请稍等...": "Please wait...",
+  "刷新节点数据成功，请重新点击连接VPN": "The node data is refreshed successfully. Please click Connect to VPN again.",
+  "全局模式": "global mode"
+ }
+}
