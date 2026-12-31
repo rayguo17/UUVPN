@@ -133,7 +133,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="20dp"
                         android:layout_marginLeft="10dp"
-                        android:text="1个月"
+                        android:text="@string/hc_1_month"
                         android:textSize="13dp"
                         android:textColor="@color/black" />
 
@@ -166,7 +166,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="29dp"
                         android:layout_marginLeft="10dp"
-                        android:text="0.8元/天"
+                        android:text="@string/hc_0_8_yuan_day"
                         android:textSize="11dp"
                         android:textColor="@color/gray"
                         android:layout_alignTop="@+id/onemonthprice"/>
@@ -176,7 +176,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="18dp"
                         android:layout_marginLeft="10dp"
-                        android:text="9折"
+                        android:text="@string/hc_10_off"
                         android:textSize="11dp"
                         android:textColor="@color/black"
                         android:layout_alignTop="@+id/onemonthpriceday"/>
@@ -201,7 +201,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="20dp"
                         android:layout_marginLeft="10dp"
-                        android:text="1个季度"
+                        android:text="@string/hc_1_quarter"
                         android:textSize="13dp"
                         android:textColor="@color/black" />
 
@@ -234,7 +234,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="29dp"
                         android:layout_marginLeft="10dp"
-                        android:text="0.8元/天"
+                        android:text="@string/hc_0_8_yuan_day"
                         android:textSize="11dp"
                         android:textColor="@color/gray"
                         android:layout_alignTop="@+id/onequietyprice"/>
@@ -244,7 +244,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="18dp"
                         android:layout_marginLeft="10dp"
-                        android:text="8折"
+                        android:text="@string/hc_20_off"
                         android:textSize="11dp"
                         android:textColor="@color/black"
                         android:layout_alignTop="@+id/onequietypriceday"/>
@@ -269,7 +269,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="20dp"
                         android:layout_marginLeft="10dp"
-                        android:text="半年"
+                        android:text="@string/hc_half_a_year"
                         android:textSize="13dp"
                         android:textColor="@color/black" />
 
@@ -302,7 +302,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="29dp"
                         android:layout_marginLeft="10dp"
-                        android:text="0.8元/天"
+                        android:text="@string/hc_0_8_yuan_day"
                         android:textSize="11dp"
                         android:textColor="@color/gray"
                         android:layout_alignTop="@+id/helfyearprice"/>
@@ -312,7 +312,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="18dp"
                         android:layout_marginLeft="10dp"
-                        android:text="7.8折"
+                        android:text="@string/hc_22_off"
                         android:textSize="11dp"
                         android:textColor="@color/black"
                         android:layout_alignTop="@+id/helfyearpriceday"/>
@@ -337,7 +337,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="20dp"
                         android:layout_marginLeft="10dp"
-                        android:text="1年"
+                        android:text="@string/hc_1_year"
                         android:textSize="13dp"
                         android:textColor="@color/black" />
 
@@ -370,7 +370,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="29dp"
                         android:layout_marginLeft="10dp"
-                        android:text="0.8元/天"
+                        android:text="@string/hc_0_8_yuan_day"
                         android:textSize="11dp"
                         android:textColor="@color/gray"
                         android:layout_alignTop="@+id/oneyearprice"/>
@@ -380,7 +380,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="18dp"
                         android:layout_marginLeft="10dp"
-                        android:text="5.9折"
+                        android:text="@string/hc_5_1_off"
                         android:textSize="11dp"
                         android:textColor="@color/black"
                         android:layout_alignTop="@+id/oneyearpriceday"/>

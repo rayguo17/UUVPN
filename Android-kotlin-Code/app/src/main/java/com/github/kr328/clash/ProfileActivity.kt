@@ -69,18 +69,18 @@ class ProfileActivity  : BaseActivity<ProfileDesign>()  {
                                     startActivity(intent)
                                 }
                             } catch (e: Exception) {
-                                design.showToast("当前手机未安装浏览器",ToastDuration.Long)
+                                design.showToast(getString(R.string.hc_there_is_currently_no_browser_inst),ToastDuration.Long)
 
                             } */
 
                         ProfileDesign.Request.OpenLogout -> {
                             showCustomDialog(
-                                title = "提示",
-                                message = "确定要退出吗？",
-                                positiveButtonText = "确定",
-                                negativeButtonText = "取消",
+                                title = getString(R.string.hc_hint),
+                                message = getString(R.string.hc_are_you_sure_you_want_to_exit),
+                                positiveButtonText = getString(R.string.hc_sure),
+                                negativeButtonText = getString(R.string.hc_cancel),
                                 onPositiveClick = {
-                                    LoadingDialog.show(this@ProfileActivity, "正在退出...")
+                                    LoadingDialog.show(this@ProfileActivity, getString(R.string.hc_exiting))
                                     // 执行确认操作
                                     stopClashService()
                                     // 清理缓存，清除节点信息，切换界面
@@ -103,7 +103,7 @@ class ProfileActivity  : BaseActivity<ProfileDesign>()  {
 // 在协程作用域中执行
                                     GlobalScope.launch(Dispatchers.Main) {
                                         delay(2000)  // 协程延迟2000毫秒（2秒）
-                                        println("协程中的延迟执行")
+                                        println(getString(R.string.hc_delayed_execution_in_coroutines))
                                         LoadingDialog.hide()
                                         startActivity(LoginActivity::class.intent)
                                         finish()
@@ -119,7 +119,7 @@ class ProfileActivity  : BaseActivity<ProfileDesign>()  {
                         }
                         ProfileDesign.Request.OpenGSettings -> {
                             //查看是否有更新
-                            design.showToast("当前版本是最新版本",ToastDuration.Long)
+                            design.showToast(getString(R.string.hc_the_current_version_is_the_latest),ToastDuration.Long)
                         }//  startActivity(NetworkSettingsActivity::class.intent)
                         ProfileDesign.Request.OpenMyGongdan ->startActivity(GongdanActivity::class.intent)
                         ProfileDesign.Request.OpenCustomViewIPtest -> startActivity(H5WebActivity::class.intent.putExtra("url","https://ipcelou.com"))

@@ -125,9 +125,9 @@ class LoginActivity : AppCompatActivity() {
 
 
             if (email.isEmpty() || password.isEmpty()) {
-                Toast.makeText(this, "请输入邮箱和密码", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.hc_please_enter_email_and_password), Toast.LENGTH_SHORT).show()
             } else if (!isAgreementChecked) {
-                Toast.makeText(this, "请同意隐私政策和用户协议", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.hc_please_agree_to_the_privacy_policy), Toast.LENGTH_SHORT).show()
             } else {
 
                 // Hide the keyboard
@@ -164,7 +164,7 @@ class LoginActivity : AppCompatActivity() {
     private fun getconfig(){
 
         runOnUiThread {
-            LoadingDialog.show(this, "正在初始化...")
+            LoadingDialog.show(this, getString(R.string.hc_initializing))
         }
         CoroutineScope(Dispatchers.IO).launch {
 
@@ -184,7 +184,7 @@ class LoginActivity : AppCompatActivity() {
                     } else {
                         withContext(Dispatchers.Main) {
                             LoadingDialog.hide()
-                            Toast.makeText(this@LoginActivity, "初始化失败，请检查配置是否正确", Toast.LENGTH_LONG).show()
+                            Toast.makeText(this@LoginActivity, getString(R.string.hc_initialization_failed_please_check), Toast.LENGTH_LONG).show()
                         }
                     }
                 }
@@ -234,7 +234,7 @@ class LoginActivity : AppCompatActivity() {
         // Perform login logic here, possibly calling an API
 
         // Show the loading indicator with a custom message
-        LoadingDialog.show(this, "正在登录...")
+        LoadingDialog.show(this, getString(R.string.hc_login))
 
         val apiServiceApp = ApiClient.retrofit.create(ApiService::class.java)
 

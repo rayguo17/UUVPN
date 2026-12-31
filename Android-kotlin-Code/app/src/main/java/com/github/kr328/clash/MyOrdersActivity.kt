@@ -29,7 +29,7 @@ class MyOrdersActivity : BaseListActivity<OrderData>() {
             if (it!= null && it.isSuccessful) {
                 callback(it.body()?.data,null)
             }else{
-                callback(null, Throwable("请求失败"))
+                callback(null, Throwable(getString(R.string.hc_request_failed)))
             }
         }
     }

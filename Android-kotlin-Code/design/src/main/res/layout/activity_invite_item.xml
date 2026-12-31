@@ -44,7 +44,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:id="@+id/copyInvitecodeButton"
-                    android:text="复制链接"
+                    android:text="@string/hc_copy_link"
                     android:textColor="@color/blue_gradient"
                     android:background="?attr/selectableItemBackground"
                     android:textSize="13sp"

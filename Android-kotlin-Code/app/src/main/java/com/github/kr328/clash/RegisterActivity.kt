@@ -63,9 +63,9 @@ class RegisterActivity : AppCompatActivity() {
             val isAgreementChecked = binding.loginAgreementCheckBox.isChecked
 
             if (email.isEmpty() || password.isEmpty() || password2.isEmpty()) {
-                Toast.makeText(this, "请输入邮箱和密码", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.hc_please_enter_email_and_password), Toast.LENGTH_SHORT).show()
             } else if (!isAgreementChecked) {
-                Toast.makeText(this, "请同意隐私政策和用户协议", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.hc_please_agree_to_the_privacy_policy), Toast.LENGTH_SHORT).show()
             } else {
 
                 // Hide the keyboard
@@ -103,7 +103,7 @@ class RegisterActivity : AppCompatActivity() {
                     }
                     println("API Response:  ${it.body()}")
                 } else {
-                    println("API Error: 请求失败")
+                    println(getString(R.string.hc_api_error_request_failed))
                 }
 
             }
@@ -153,7 +153,7 @@ class RegisterActivity : AppCompatActivity() {
         // Perform login logic here, possibly calling an API
 
         // Show the loading indicator with a custom message
-        LoadingDialog.show(this, "正在注册...")
+        LoadingDialog.show(this, getString(R.string.hc_registering))
 
         val apiServiceApp = ApiClient.retrofit.create(ApiService::class.java)
 

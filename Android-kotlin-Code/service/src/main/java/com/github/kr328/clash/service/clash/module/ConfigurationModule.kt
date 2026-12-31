@@ -47,7 +47,7 @@ class ConfigurationModule(service: Service) : Module<ConfigurationModule.LoadExc
 
             try {
                 val current = store.activeProfile
-                    ?: throw NullPointerException("刷新节点数据成功，请重新点击连接VPN")
+                    ?: throw NullPointerException(service.getString(com.github.kr328.clash.common.R.string.hc_the_node_data_is_refreshed_success))
 
                 if (current == loaded && changed != null && changed != loaded)
                     continue
@@ -55,7 +55,7 @@ class ConfigurationModule(service: Service) : Module<ConfigurationModule.LoadExc
                 loaded = current
 
                 val active = ImportedDao().queryByUUID(current)
-                    ?: throw NullPointerException("刷新节点数据成功，请重新点击连接VPN")
+                    ?: throw NullPointerException(service.getString(com.github.kr328.clash.common.R.string.hc_the_node_data_is_refreshed_success))
 
                 Clash.load(service.importedDir.resolve(active.uuid.toString())).await()
 

@@ -62,7 +62,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
     fun request(request: Request) {
         if (request == Request.SubmitPay) {
             //提交订单
-            LoadingDialog.show(context, "正在结账中...")
+            LoadingDialog.show(context, context.getString(R.string.hc_checking_out))
             CoroutineScope(Dispatchers.IO).launch {
                 val apiService = ApiClient.retrofit.create(ApiService::class.java)
                 safeApiRequestCall { apiService.checkoutOrder(PreferenceManager.loginauthData, CheckoutrderRequest(tradeNo,currentChoose?.id ?: 0 ))}.let {
@@ -84,10 +84,10 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
 
                                           //弹出支付框
                                           context.showCustomDialog(
-                                              title = "温馨提示",
-                                              message = "完成支付后若未到账，请重启一下客户端即可同步订阅套餐时长。",
-                                              positiveButtonText = "确定",
-                                              negativeButtonText = "取消",
+                                              title = context.getString(R.string.hc_kind_tips),
+                                              message = context.getString(R.string.hc_if_the_account_does_not_arrive_aft),
+                                              positiveButtonText = context.getString(R.string.hc_sure),
+                                              negativeButtonText = context.getString(R.string.hc_cancel),
                                               onPositiveClick = {
                                                   fetchTradeInfo(tradeNo)
 
@@ -107,7 +107,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
 
                                       }
                                   } catch (e: Exception) {
-                                      println("当前手机未安装浏览器")
+                                      println(context.getString(R.string.hc_there_is_currently_no_browser_inst))
                                   }
                               }
                         }
@@ -127,7 +127,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
                             }
                         }else{
                             withContext(Dispatchers.Main) {
-                                showToast("结算失败:请求数据失败", ToastDuration.Long)
+                                showToast(context.getString(R.string.hc_settlement_failed_requesting_data), ToastDuration.Long)
                             }
                         }
                     }
@@ -144,7 +144,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
 
     fun fetchTradeInfo(trade_no: String?){
         tradeNo = trade_no ?: ""
-        LoadingDialog.show(context, "请求订单数据...")
+        LoadingDialog.show(context, context.getString(R.string.hc_request_order_data))
 
         CoroutineScope(Dispatchers.IO).launch {
             val apiService = ApiClient.retrofit.create(ApiService::class.java)
@@ -241,7 +241,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
                         }
                     }else{
                         withContext(Dispatchers.Main) {
-                            showToast("下单失败:请求数据失败", ToastDuration.Long)
+                            showToast(context.getString(R.string.hc_order_failed_requesting_data_faile), ToastDuration.Long)
                         }
                     }
 

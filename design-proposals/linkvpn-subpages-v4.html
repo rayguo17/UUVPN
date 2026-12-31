@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkVPN · 子页重设计原型 v4</title>
+<style>
+  :root{--font:"Noto Sans SC","Noto Sans CJK SC",Roboto,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:var(--font);color:#EAF1FF;background:radial-gradient(90% 40% at 50% 0%, #10193a 0%, transparent 70%), #0a0f1c;-webkit-font-smoothing:antialiased;padding:28px 24px 64px}
+  [hidden]{display:none !important}
+  .page{max-width:1000px;margin:0 auto}
+  .eyebrow{font-size:12px;letter-spacing:2px;color:#4BE3FF;text-transform:uppercase;font-weight:600}
+  h1{font-size:28px;line-height:1.25;margin:8px 0 6px;font-weight:700}
+  .lede{color:#8A9ABE;font-size:14px;line-height:1.7;margin:0 0 20px;max-width:680px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+  .tabs > button{font-family:inherit;font-size:13px;font-weight:600;color:#8A9ABE;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);padding:9px 16px;border-radius:999px;cursor:pointer;transition:all .18s ease}
+  .tabs > button:hover{color:#EAF1FF;border-color:rgba(255,255,255,.14)}
+  .tabs > button.is-active{color:#04122A;background:linear-gradient(135deg,#39D2FF,#2F7BF6);border-color:transparent}
+  .theme-switch{margin-left:auto;display:flex;gap:4px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:999px;padding:3px}
+  .theme-switch button{font-family:inherit;font-size:12px;font-weight:600;color:#8A9ABE;background:transparent;border:none;padding:6px 12px;border-radius:999px;cursor:pointer}
+  .theme-switch button.is-active{background:rgba(255,255,255,.12);color:#EAF1FF}
+  .stage{display:flex;gap:36px;align-items:flex-start}
+  @media (max-width:900px){.stage{flex-direction:column;align-items:center}}
+
+  .phone{
+    --bg-grad:radial-gradient(130% 60% at 50% 0%, #1A2E58 0%, #0A1226 55%, #070D1B 100%);
+    --statusbar-text:#FFFFFF;--icon:#A9B9D9;
+    --chip-bg:rgba(255,255,255,.06);--chip-bg-2:rgba(255,255,255,.11);
+    --node-ic-bg:rgba(59,168,255,.15);--node-ic:#58BFFF;
+    --seg-bg:rgba(255,255,255,.045);
+    --surface:#101B33;--surface-2:#16233F;
+    --stroke:rgba(255,255,255,.07);--stroke-2:rgba(255,255,255,.14);
+    --text:#EAF1FF;--muted:#8A9ABE;--faint:#5E6E92;
+    --accent:#3BA8FF;--accent-soft:rgba(59,168,255,.18);--accent-ink:#8FD0FF;
+    --grad:linear-gradient(135deg,#39D2FF,#2F7BF6);
+    --field-bg:rgba(255,255,255,.05);--field-border:rgba(255,255,255,.09);
+    --good:#3EE8C5;--good-bg:rgba(62,232,197,.14);
+    --warn:#FFB162;--warn-bg:rgba(255,177,98,.14);
+    --home-ind:rgba(255,255,255,.35);
+    position:relative;flex:none;width:360px;height:800px;border-radius:44px;border:1px solid rgba(255,255,255,.13);
+    box-shadow:0 40px 90px -24px rgba(0,0,0,.8), 0 0 0 8px #0c1222;overflow:hidden;
+    background:var(--bg-grad);color:var(--text);display:flex;flex-direction:column;transition:background .3s ease;
+  }
+  html[data-theme="light"] .phone{
+    --bg-grad:radial-gradient(130% 60% at 50% 0%, #E3EEFF 0%, #F5F9FF 55%, #FBFDFF 100%);
+    --statusbar-text:#0E1B33;--icon:#4A5C7E;
+    --chip-bg:rgba(14,27,51,.05);--chip-bg-2:rgba(14,27,51,.09);
+    --node-ic-bg:rgba(47,123,246,.12);--node-ic:#2F7BF6;
+    --seg-bg:rgba(14,27,51,.045);
+    --surface:#FFFFFF;--surface-2:#F2F6FD;
+    --stroke:rgba(14,27,51,.08);--stroke-2:rgba(14,27,51,.16);
+    --text:#0E1B33;--muted:#5B6C8C;--faint:#8A99B8;
+    --accent:#2F7BF6;--accent-soft:rgba(47,123,246,.12);--accent-ink:#1E66D0;
+    --field-bg:rgba(14,27,51,.035);--field-border:rgba(14,27,51,.12);
+    --good:#0B9C82;--good-bg:rgba(11,156,130,.12);
+    --warn:#B0691A;--warn-bg:rgba(176,105,26,.12);
+    --home-ind:rgba(14,27,51,.25);border-color:rgba(14,27,51,.10);
+    box-shadow:0 40px 90px -24px rgba(30,50,90,.35), 0 0 0 8px #e8edf6;
+  }
+  .statusbar{height:34px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:13px;font-weight:600;color:var(--statusbar-text)}
+  .sb-right{display:flex;align-items:center;gap:6px}
+  .screen{flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+  .home-indicator{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);width:120px;height:4px;border-radius:2px;background:var(--home-ind)}
+  .appbar{height:52px;flex:none;display:flex;align-items:center;gap:6px;padding:0 12px 0 10px;margin-top:2px}
+  .icon-btn{width:36px;height:36px;border-radius:50%;border:none;cursor:pointer;background:transparent;color:var(--icon);display:grid;place-items:center}
+  .icon-btn:hover{background:var(--chip-bg);color:var(--text)}
+  .appbar h2{font-size:18px;font-weight:700;margin:0;letter-spacing:.3px}
+  .appbar .right{margin-left:auto;display:flex;gap:6px}
+  .content{flex:1;min-height:0;overflow-y:auto;padding:4px 20px 24px;display:flex;flex-direction:column;gap:12px;scrollbar-width:none}
+  .content::-webkit-scrollbar{display:none}
+  .grouplabel{font-size:12px;color:var(--muted);letter-spacing:.4px;margin:4px 2px -4px}
+  .card{background:var(--surface);border:1px solid var(--stroke);border-radius:16px;overflow:hidden}
+  .row{display:flex;align-items:center;gap:12px;padding:13px 15px;border:none;background:transparent;width:100%;text-align:left;font-family:inherit;color:inherit;cursor:pointer}
+  .row + .row{box-shadow:inset 0 1px 0 var(--stroke)}
+  .row:hover{background:var(--surface-2)}
+  .tile{width:40px;height:40px;flex:none;border-radius:12px;background:var(--node-ic-bg);color:var(--node-ic);display:grid;place-items:center}
+  .rt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+  .rt b{font-size:15px;font-weight:600}
+  .rt i{font-style:normal;font-size:12px;color:var(--muted)}
+  .chev{color:var(--faint);flex:none}
+  .val{font-size:13px;color:var(--muted);flex:none;white-space:nowrap}
+
+  /* node rows */
+  .pill{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;font-variant-numeric:tabular-nums;flex:none}
+  .pill.good{color:var(--good);background:var(--good-bg)}
+  .pill.warn{color:var(--warn);background:var(--warn-bg)}
+  .pill.dead{color:var(--muted);background:var(--seg-bg)}
+  .row.sel{background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent-soft)}
+  .row.sel + .row{box-shadow:inset 0 1px 0 var(--stroke)}
+  .row.sel .rt b{color:var(--accent-ink)}
+  .check{color:var(--accent);flex:none}
+  .subtag{display:inline-flex;font-size:10.5px;font-weight:700;letter-spacing:.4px;color:var(--accent-ink);background:var(--accent-soft);border-radius:5px;padding:1px 5px;margin-left:6px;vertical-align:middle}
+
+  /* ticket */
+  .field{background:var(--field-bg);border:1px solid var(--field-border);border-radius:14px;padding:13px 14px;color:var(--faint);font-size:15px;min-height:52px;display:flex;align-items:center}
+  .field.area{min-height:150px;align-items:flex-start;line-height:1.6}
+  .field:focus-within{border-color:rgba(90,190,255,.6);box-shadow:0 0 0 3px rgba(59,168,255,.13)}
+  .field input,.field textarea{all:unset;font-family:inherit;font-size:15px;color:var(--text);flex:1;min-width:0}
+  .field textarea{resize:none;height:130px;line-height:1.6}
+  .cta{height:52px;border:none;border-radius:15px;cursor:pointer;background:var(--grad);color:#04122A;font-family:inherit;font-size:16px;font-weight:700;letter-spacing:2px;box-shadow:0 10px 26px -8px rgba(47,123,246,.55);margin-top:4px}
+
+  /* language bottom sheet */
+  .sheet-mask{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;z-index:9}
+  .sheet{width:100%;background:var(--surface);border-radius:22px 22px 0 0;padding:10px 14px 26px;box-shadow:0 -18px 40px rgba(0,0,0,.35)}
+  .sheet-handle{width:36px;height:4px;border-radius:2px;background:var(--stroke-2);margin:2px auto 12px}
+  .sheet-title{font-size:13px;color:var(--muted);letter-spacing:.4px;margin:0 6px 8px}
+  .sheet-opt{display:flex;align-items:center;gap:10px;width:100%;border:none;background:transparent;font-family:inherit;color:var(--text);font-size:15px;font-weight:600;padding:13px 10px;border-radius:12px;cursor:pointer;text-align:left}
+  .sheet-opt:hover{background:var(--surface-2)}
+  .sheet-opt small{font-size:12px;color:var(--muted);font-weight:500;margin-left:auto}
+  .sheet-opt .onmark{width:18px;height:18px;flex:none;color:var(--accent);opacity:0}
+  .sheet-opt.is-on .onmark{opacity:1}
+  .sheet-opt.is-on{color:var(--accent-ink)}
+
+  /* notes */
+  .notes{flex:1;min-width:0;max-width:520px}
+  .notes h2{font-size:18px;margin:0 0 4px;font-weight:700}
+  .notes .nsub{font-size:13px;color:#8A9ABE;margin:0 0 16px}
+  .notes ol{list-style:none;counter-reset:n;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .notes li{position:relative;padding:12px 14px 12px 42px;border-radius:13px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07)}
+  .notes li::before{counter-increment:n;content:counter(n);position:absolute;left:12px;top:13px;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:700;color:#04122A;background:var(--grad)}
+  .notes li b{display:block;font-size:13.5px;margin-bottom:3px;font-weight:650}
+  .notes li span{display:block;font-size:12.5px;line-height:1.65;color:#8A9ABE}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">LinkVPN · Android UI 提案 v4</div>
+    <h1>四个子页：设置列表 / Meta 功能 / 节点选择 / 工单</h1>
+    <p class="lede">基于 5001bc2 之后的真机截图（Settings 列表、Meta Features、选择节点、工单表单）。统一成和主界面 v2 / 设置中心 v3 同一套 lv_* token：渐变底 + 大字标题、卡片行 16dp 圆角、44dp 圆角图标底 + 电光线稿。右上角可切深/浅主题。</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="子页切换">
+    <button type="button" data-page="settings" class="is-active">设置列表</button>
+    <button type="button" data-page="meta">Meta 功能</button>
+    <button type="button" data-page="nodes">节点选择</button>
+    <button type="button" data-page="ticket">工单表单</button>
+    <div class="theme-switch" role="group" aria-label="主题切换">
+      <button type="button" data-theme-pick="dark" class="is-active">深色</button>
+      <button type="button" data-theme-pick="light">浅色</button>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="phone" id="phone" aria-label="LinkVPN 子页原型">
+      <div class="statusbar">
+        <span>1:58</span>
+        <span class="sb-right">
+          <svg width="15" height="11" viewBox="0 0 15 11" fill="none" aria-hidden="true"><path d="M1 4.2C3.8 1.6 11.2 1.6 14 4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M3.5 6.4C5.4 4.7 9.6 4.7 11.5 6.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="7.5" cy="9.4" r="1.1" fill="currentColor"/></svg>
+          <svg width="21" height="11" viewBox="0 0 21 11" fill="none" aria-hidden="true"><rect x="0.6" y="0.6" width="17" height="9.8" rx="2.6" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="2.2" y="2.2" width="11.5" height="6.6" rx="1.4" fill="#4ADE80"/><rect x="18.8" y="3.6" width="1.6" height="3.8" rx=".8" fill="currentColor" opacity=".5"/></svg>
+        </span>
+      </div>
+
+      <!-- ════════ 1 · 设置列表 ════════ -->
+      <div class="screen" data-pane="settings">
+        <header class="appbar">
+          <button type="button" class="icon-btn" aria-label="返回"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+          <h2>设置</h2>
+        </header>
+        <div class="content">
+          <div class="card">
+            <button type="button" class="row" id="langRow">
+              <span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9Z"/></svg></span>
+              <span class="rt"><b>语言</b><i>应用内切换 · 默认跟随系统</i></span>
+              <span class="val" id="langVal">跟随系统</span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button type="button" class="row">
+              <span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.55-1.1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg></span>
+              <span class="rt"><b>应用</b><i>行为 · 深色模式</i></span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button type="button" class="row">
+              <span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9Z"/></svg></span>
+              <span class="rt"><b>网络</b><i>访问控制 · DNS · TUN</i></span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button type="button" class="row">
+              <span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M4 12h16"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></span>
+              <span class="rt"><b>覆写</b><i>端口 · 认证 · TUN</i></span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <button type="button" class="row">
+              <span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg></span>
+              <span class="rt"><b>Meta 功能</b><i>统一延迟 · Sniffer</i></span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ════════ 2 · Meta 功能 ════════ -->
+      <div class="screen" data-pane="meta" hidden>
+        <header class="appbar">
+          <button type="button" class="icon-btn" aria-label="返回"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+          <h2>Meta 功能</h2>
+          <span class="right">
+            <button type="button" class="icon-btn" aria-label="重置">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+            </button>
+          </span>
+        </header>
+        <div class="content">
+          <div class="grouplabel">设置</div>
+          <div class="card">
+            <button type="button" class="row"><span class="rt"><b>统一延迟</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button type="button" class="row"><span class="rt"><b>GeoData 模式</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button type="button" class="row"><span class="rt"><b>TCP 并发</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button type="button" class="row"><span class="rt"><b>进程查找模式</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+          <div class="grouplabel">Sniffer</div>
+          <div class="card">
+            <button type="button" class="row"><span class="rt"><b>嗅探</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button type="button" class="row"><span class="rt"><b>嗅探策略</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button type="button" class="row"><span class="rt"><b>强制 DNS 映射</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button type="button" class="row"><span class="rt"><b>解析纯 IP</b></span><span class="val">不修改</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ════════ 3 · 节点选择 ════════ -->
+      <div class="screen" data-pane="nodes" hidden>
+        <header class="appbar">
+          <button type="button" class="icon-btn" aria-label="返回"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+          <h2>选择节点</h2>
+          <span class="right">
+            <button type="button" class="icon-btn" aria-label="测速">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>
+            </button>
+          </span>
+        </header>
+        <div class="content">
+          <div class="card">
+            <button type="button" class="row sel">
+              <span class="tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg></span>
+              <span class="rt"><b>自动选择</b><i>延迟最低的线路</i></span>
+              <span class="check"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            </button>
+          </div>
+          <div class="grouplabel">节点</div>
+          <div class="card">
+            <button type="button" class="row">
+              <span class="tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="16" width="3" height="5" rx="1"/><rect x="8.5" y="12" width="3" height="9" rx="1"/><rect x="14" y="8" width="3" height="13" rx="1"/><rect x="19.5" y="4" width="3" height="17" rx="1" opacity=".35"/></svg></span>
+              <span class="rt"><b>SG-R443<span class="subtag">VLESS</span></b><i>新加坡 · 延迟最低</i></span>
+              <span class="pill good">0 ms</span>
+            </button>
+            <button type="button" class="row">
+              <span class="tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="16" width="3" height="5" rx="1"/><rect x="8.5" y="12" width="3" height="9" rx="1"/><rect x="14" y="8" width="3" height="13" rx="1" opacity=".5"/><rect x="19.5" y="4" width="3" height="17" rx="1" opacity=".35"/></svg></span>
+              <span class="rt"><b>JP-Tokyo-01<span class="subtag">TROJAN</span></b><i>日本 · 8443</i></span>
+              <span class="pill warn">86 ms</span>
+            </button>
+            <button type="button" class="row">
+              <span class="tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="16" width="3" height="5" rx="1" opacity=".4"/><rect x="8.5" y="12" width="3" height="9" rx="1" opacity=".4"/><rect x="14" y="8" width="3" height="13" rx="1" opacity=".4"/><rect x="19.5" y="4" width="3" height="17" rx="1" opacity=".4"/></svg></span>
+              <span class="rt"><b>US-LA-02<span class="subtag">VLESS</span></b><i>美国 · 443</i></span>
+              <span class="pill dead">超时</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ════════ 4 · 工单表单 ════════ -->
+      <div class="screen" data-pane="ticket" hidden>
+        <header class="appbar">
+          <button type="button" class="icon-btn" aria-label="返回"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+          <h2>提交工单</h2>
+        </header>
+        <div class="content">
+          <label class="field"><input type="text" placeholder="请输入工单标题"></label>
+          <label class="field area"><textarea placeholder="请描述你遇到的问题…" aria-label="工单内容"></textarea></label>
+          <button type="button" class="cta">提 交</button>
+        </div>
+      </div>
+
+      <div class="sheet-mask" id="langMask" hidden>
+        <div class="sheet" role="dialog" aria-label="选择语言">
+          <div class="sheet-handle"></div>
+          <div class="sheet-title">语言</div>
+          <button type="button" class="sheet-opt is-on" data-lang="跟随系统"><svg class="onmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>跟随系统<small>System default</small></button>
+          <button type="button" class="sheet-opt" data-lang="简体中文"><svg class="onmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>简体中文<small>zh-CN</small></button>
+          <button type="button" class="sheet-opt" data-lang="English"><svg class="onmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>English<small>en</small></button>
+          <button type="button" class="sheet-opt" data-lang="မြန်မာ"><svg class="onmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>မြန်မာ<small>my</small></button>
+        </div>
+      </div>
+
+      <div class="home-indicator" aria-hidden="true"></div>
+    </div>
+
+    <aside class="notes">
+      <h2 id="notesTitle">设置列表</h2>
+      <p class="nsub" id="notesSub"></p>
+      <ol id="notesList"></ol>
+    </aside>
+  </div>
+</div>
+
+<script>
+(function(){
+  var NOTES = {
+    settings: {
+      title:'设置列表（SettingsActivity）',
+      sub:'5 个入口（含新增的语言）+ 底部弹层选择，从裸文字行 → 卡片行',
+      items:[
+        ['新增「语言」入口','设置列表顶部一行：语言 → 跟随系统 / 简体中文 / English / မြန်မာ；点它弹单选底部弹层，选完用 AppCompatDelegate.setApplicationLocales 立即生效（见 i18n/README.md §4）'],
+        ['绿色顶栏 → 渐变底 + 返回钮 + 标题','单点换色：ActivityBarLayout 的 gradient_background_navi + common_activity_bar 的白色 tint（全子页一起生效）'],
+        ['4 行改成一张 16dp 圆角卡片','行间 1dp 分隔；每行 44dp 圆角图标底（accent 软底 + 电光线稿）+ 标题 15sp/650 + 副标题 12sp muted + chevron'],
+        ['补副标题摘要','现在只有「App / Network / Override / Meta Features」四个词，不知道点进去是什么 → 行为·深色模式 / 访问控制·DNS·TUN / 端口·认证 / 统一延迟·Sniffer'],
+        ['行高 64dp、整行可点','热区从图标扩到整行'],
+        ['文案走 strings','目前是英文资源名直出（App/Network…），统一用 linkvpn_* 中文 key']
+      ]
+    },
+    meta: {
+      title:'Meta 功能（MetaFeatureSettings）',
+      sub:'两组 9 项，双行密排 → 分组卡片 + 当前值右对齐',
+      items:[
+        ['蓝色分组标题 → 12sp muted 小标','放卡片上方：「设置」/「Sniffer」'],
+        ['每组一张 16dp 卡片，行间 1dp 分隔','行：标题 15sp/650 + 右侧当前值 13sp muted（「不修改」）+ chevron'],
+        ['双行变单行','现在每项是「标题 + 第二行 Do not modify」两行密排，9 项看下来很累 → 值右对齐，一屏能看全'],
+        ['右上重置按钮保留','做成 36dp 圆钮（原 reset 图标）'],
+        ['深色底已 OK（P0 lv_bg 生效）','只需换顶栏 + 行样式']
+      ]
+    },
+    nodes: {
+      title:'节点选择（ProxyActivity）',
+      sub:'绿顶栏 + 浅底 + 裸行 → 品牌化列表 + 延迟 pill',
+      items:[
+        ['顶栏：渐变底 + 返回 +「选择节点」+ 右侧测速圆钮','原闪电图标保留功能，改成 36dp 圆钮'],
+        ['页面浅底 → 渐变底','design_proxy.xml 根 background 从 gradient_background 换 bg_lv_page'],
+        ['「自动选择」置顶一张卡','accent 软底 + ✓ 选中态，副标题「延迟最低的线路」'],
+        ['节点行：40dp 信号图标底 + 名称 15sp/650 + 协议 chip + 副标题','名称后挂 VLESS/TROJAN 小 tag；第二行「地区 · 端口」12sp muted'],
+        ['延迟做成 pill，三态','<150ms 绿 / 150–400ms 橙 / 超时 灰；数字等宽（原 0ms 是纯绿字，无底色，深浅主题都难读）'],
+        ['选中态：accent 软底 + 右侧 ✓','原界面没有选中指示；彩色方形图标不再使用，统一线稿']
+      ]
+    },
+    ticket: {
+      title:'工单表单（NewGongdan / 工单）',
+      sub:'复用登录页的字段样式，去掉 #6495ED 蓝按钮',
+      items:[
+        ['顶栏同上（渐变 + 返回 +「提交工单」）',''],
+        ['标题 52dp 单行 + 内容 150dp 多行','bg_lv_field：14dp 圆角、1dp 边、聚焦青描边 + 3dp 柔光（和登录页一致）'],
+        ['提交按钮：#6495ED 直角 → 52dp 渐变圆角','和登录主按钮同款（bg_lv_button）'],
+        ['间距 12dp、页边 20dp','内容不够一屏时才滚动（ScrollView）'],
+        ['同时修 design_settings_common.xml','那个 0dp 高度 + 工单残留的布局就是让 App/Network 设置页显示成这个表单的元凶']
+      ]
+    }
+  };
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs > button'));
+  var panes = {};
+  ['settings','meta','nodes','ticket'].forEach(function(p){ panes[p] = document.querySelector('[data-pane="'+p+'"]'); });
+  var notesTitle = document.getElementById('notesTitle'), notesSub = document.getElementById('notesSub'), notesList = document.getElementById('notesList');
+
+  function renderNotes(key){
+    var n = NOTES[key];
+    notesTitle.textContent = n.title; notesSub.textContent = n.sub; notesList.innerHTML='';
+    n.items.forEach(function(it){
+      var li = document.createElement('li'), b=document.createElement('b'), s=document.createElement('span');
+      b.textContent = it[0]; s.textContent = it[1]; li.appendChild(b); li.appendChild(s); notesList.appendChild(li);
+    });
+  }
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      var key = t.dataset.page;
+      tabs.forEach(function(x){ x.classList.toggle('is-active', x===t); });
+      Object.keys(panes).forEach(function(k){ panes[k].hidden = (k !== key); });
+      renderNotes(key);
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll('.theme-switch button')).forEach(function(b){
+    b.addEventListener('click', function(){
+      document.documentElement.dataset.theme = b.dataset.themePick;
+      Array.prototype.slice.call(document.querySelectorAll('.theme-switch button')).forEach(function(x){ x.classList.toggle('is-active', x===b); });
+    });
+  });
+  var langMask = document.getElementById('langMask');
+  var langRow = document.getElementById('langRow');
+  if (langRow) langRow.addEventListener('click', function(){ langMask.hidden = false; });
+  if (langMask) {
+    langMask.addEventListener('click', function(e){ if (e.target === langMask) langMask.hidden = true; });
+    Array.prototype.slice.call(langMask.querySelectorAll('.sheet-opt')).forEach(function(o){
+      o.addEventListener('click', function(){
+        Array.prototype.slice.call(langMask.querySelectorAll('.sheet-opt')).forEach(function(x){ x.classList.toggle('is-on', x === o); });
+        document.getElementById('langVal').textContent = o.dataset.lang;
+        langMask.hidden = true;
+      });
+    });
+  }
+  renderNotes('settings');
+})();
+</script>
+</body>
+</html>

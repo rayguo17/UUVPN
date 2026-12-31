@@ -38,10 +38,10 @@ class GongdanActivity  : BaseListActivity<TicketsData>() {
             startActivity(intent)
         }, onCloseItemClick = { planData ->
             showCustomDialog(
-                title = "提示",
-                message = "确定关闭当前工单吗？",
-                positiveButtonText = "确定",
-                negativeButtonText = "取消",
+                title = getString(R.string.hc_hint),
+                message = getString(R.string.hc_are_you_sure_you_want_to_close_the),
+                positiveButtonText = getString(R.string.hc_sure),
+                negativeButtonText = getString(R.string.hc_cancel),
                 onPositiveClick = {
                     // 执行确认操作
                     //  startActivity(PlansActivity::class.intent)
@@ -62,7 +62,7 @@ class GongdanActivity  : BaseListActivity<TicketsData>() {
                                 }
                                 if (it != null && it.isSuccessful) {
                                     withContext(Dispatchers.Main) {
-                                        Toast.makeText(this@GongdanActivity, "关闭成功", Toast.LENGTH_SHORT).show()
+                                        Toast.makeText(this@GongdanActivity, getString(R.string.hc_closed_successfully), Toast.LENGTH_SHORT).show()
 
                                     }
                                     refereshData()
@@ -71,7 +71,7 @@ class GongdanActivity  : BaseListActivity<TicketsData>() {
                                     withContext(Dispatchers.Main) {
                                         Toast.makeText(
                                             this@GongdanActivity,
-                                            "关闭失败",
+                                            getString(R.string.hc_close_failed),
                                             Toast.LENGTH_SHORT
                                         ).show()
                                     }
@@ -89,7 +89,7 @@ class GongdanActivity  : BaseListActivity<TicketsData>() {
     override fun onCreate() {
         // Create the top-right icon
         val iconView = Button(this)
-        iconView.setText("新建工单")
+        iconView.setText(getString(R.string.hc_create_new_work_order))
         iconView.layoutParams = FrameLayout.LayoutParams(
             FrameLayout.LayoutParams.WRAP_CONTENT,
             FrameLayout.LayoutParams.WRAP_CONTENT,
@@ -149,7 +149,7 @@ class GongdanActivity  : BaseListActivity<TicketsData>() {
             if (it != null && it.isSuccessful) {
                 callback(it.body()?.data,null)
             }else{
-                callback(null, Throwable("请求失败"))
+                callback(null, Throwable(getString(R.string.hc_request_failed)))
             }
         }
     }

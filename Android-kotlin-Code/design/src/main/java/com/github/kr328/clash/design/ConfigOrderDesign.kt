@@ -50,7 +50,7 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
     fun request(request: Request) {
         if (request == Request.SubmitOrder){
             //提交订单
-            LoadingDialog.show(context, "正在下单中...")
+            LoadingDialog.show(context, context.getString(R.string.hc_ordering_now))
 
 
             CoroutineScope(Dispatchers.IO).launch {
@@ -82,7 +82,7 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
                             }
                         }else{
                             withContext(Dispatchers.Main) {
-                                showToast("下单失败:请求数据失败", ToastDuration.Long)
+                                showToast(context.getString(R.string.hc_order_failed_requesting_data_faile), ToastDuration.Long)
                             }
                         }
 
@@ -97,11 +97,11 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
 
         binding.configorderPlanname = "商品名称：${plan?.name}"
         if (plan?.onetime_price != null && plan.onetime_price > 0) {
-            binding.configorderPlantype = "类型/周期：一次性"
-            binding.configorderPlantype2 = "一次性"
+            binding.configorderPlantype = context.getString(R.string.hc_type_cycle_disposable)
+            binding.configorderPlantype2 = context.getString(R.string.hc_disposable)
         }else{
-            binding.configorderPlantype = "类型/周期：按月"
-            binding.configorderPlantype2 = "按月"
+            binding.configorderPlantype = context.getString(R.string.hc_type_period_monthly)
+            binding.configorderPlantype2 = context.getString(R.string.hc_by_month)
         }
 
         binding.configorderPlanname2 = "${plan?.name}"
@@ -119,13 +119,13 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
         if (plan?.onetime_price != null && plan.onetime_price > 0) {
             //一次性
             val map =  HashMap<String,String>()
-            map.put("type","一次性");//存储key和value
+            map.put("type",context.getString(R.string.hc_disposable));//存储key和value
             map.put("amount","${plan.onetime_price}");
             map.put("period","onetime_price");
             map.put("plan_id","${plan.id}");
 
             val frameLayout =  ActivityPlanItemBinding.inflate(context.layoutInflater, context.root, false)
-            frameLayout.typeTextView.text = "一次性"
+            frameLayout.typeTextView.text = context.getString(R.string.hc_disposable)
             frameLayout.amountTextView.text = "¥ ${ (map.get("amount")?.toDouble() ?: 0.0)/100}0"
 
             binding.container.addView(frameLayout.root)
@@ -138,27 +138,27 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
 
         }else{
             val map =  HashMap<String,String>()
-            map.put("type","按月");//存储key和value
+            map.put("type",context.getString(R.string.hc_by_month));//存储key和value
             map.put("amount","${plan?.month_price ?: 0}");
             map.put("period","month_price");
             map.put("plan_id","${plan?.id}");
 
             currentChoose = map
             val map2 =  HashMap<String,String>()
-            map2.put("type","按季");//存储key和value
+            map2.put("type",context.getString(R.string.hc_quarterly));//存储key和value
             map2.put("amount","${plan?.quarter_price ?: 0}");
             map2.put("period","quarter_price");
             map2.put("plan_id","${plan?.id}");
 
             val map3 =  HashMap<String,String>()
-            map3.put("type","半年");//存储key和value
+            map3.put("type",context.getString(R.string.hc_half_a_year));//存储key和value
             map3.put("amount","${plan?.half_year_price ?: 0}");
             map3.put("period","half_year_price");
             map3.put("plan_id","${plan?.id}");
 
 
             val map4 =  HashMap<String,String>()
-            map4.put("type","一年");//存储key和value
+            map4.put("type",context.getString(R.string.hc_one_year));//存储key和value
             map4.put("amount","${plan?.year_price ?: 0}");
             map4.put("period","year_price");
             map4.put("plan_id","${plan?.id}");

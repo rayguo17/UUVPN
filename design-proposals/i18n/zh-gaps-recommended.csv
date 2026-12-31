@@ -1,0 +1,45 @@
+key,en,zh_now,zh_recommended
+url,URL,URL,URL
+github_releases,Github Releases,Github Releases,GitHub Releases
+logcat,Logcat,Logcat,日志
+dns,DNS,DNS,DNS
+prefer_h3,Prefer h3,Prefer h3,优先 HTTP/3
+ipv6,IPv6,IPv6,IPv6
+hosts,Hosts,Hosts,Hosts
+name_server,Name Server,Name Server,名称服务器
+fallback,Fallback Name Server,Fallback Name Server,备用名称服务器
+default_name_server,Default Name Server,Default Name Server,默认名称服务器
+geoip_fallback,GeoIP Fallback,GeoIP Fallback,GeoIP 备用
+ipcidr_fallback,IPCIDR Fallback,IPCIDR Fallback,IPCIDR 备用
+off,OFF,OFF,关
+strict,Strict,Strict,严格
+always,Always,Always,总是
+clash_meta_for_android,LinkVPN,LinkVPN,LinkVPN
+github_issues,Github Issues,Github Issues,GitHub Issues
+http,HTTP,HTTP,HTTP
+clash_meta_wiki,Clash Meta Wiki,Clash Meta Wiki,Clash Meta Wiki
+meta_features,Meta Features,Meta Features,Meta 功能
+unified_delay,Unified Delay,Unified Delay,统一延迟
+geodata_mode,Geodata Mode,Geodata Mode,GeoData 模式
+tcp_concurrent,TCP Concurrent,TCP Concurrent,TCP 并发
+find_process_mode,Find Process Mode,Find Process Mode,进程查找模式
+sniffer_setting,Sniffer Setting,Sniffer Setting,Sniffer 设置
+sniffer,Sniffer,Sniffer,Sniffer
+sniffing,Sniffer Mode,Sniffer Mode,嗅探模式
+force_domain,Force Domain,Force Domain,强制域名
+skip_domain,Skip Domain,Skip Domain,跳过域名
+port_whitelist,Port Whitelist,Port Whitelist,端口白名单
+disable_sniffer,Disable Sniffer,Disable Sniffer,禁用 Sniffer
+sniffer_config,Load Sniffer From Config,Load Sniffer From Config,从配置加载 Sniffer
+sniffer_override,Override Sniffer Config,Override Sniffer Config,覆写 Sniffer 配置
+geox_url_setting,GeoX Url Setting,GeoX Url Setting,GeoX 地址设置
+geox_geoip,GeoIp Url,GeoIp Url,GeoIP 地址
+geox_mmdb,MMDB Url,MMDB Url,MMDB 地址
+geox_geosite,Geosite Url,Geosite Url,Geosite 地址
+geox_files,Geo Files,Geo Files,Geo 文件
+press_to_import,Press to import...,Press to import...,点击导入…
+external_control_activity,External Control,External Control,外部控制
+force_dns_mapping,Force DNS Mapping,Force DNS Mapping,强制 DNS 映射
+parse_pure_ip,Parse Pure IP,Parse Pure IP,解析纯 IP
+override_destination,Override Destination,Override Destination,覆写目标地址
+linkvpn_footer,© 2026 · LinkVPN,© 2026 · LinkVPN,© 2026 · LinkVPN

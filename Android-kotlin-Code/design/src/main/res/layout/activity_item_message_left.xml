@@ -45,7 +45,7 @@
                     android:id="@+id/messageTextView"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="读书xasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;读书读的"
+                    android:text="@string/hc_readingxasdjfkl_asjhklfjaskjdfkl_a"
                     android:textColor="@android:color/white"
                     android:layout_margin="8dp"
 

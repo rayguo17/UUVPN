@@ -83,14 +83,14 @@ class ServerListAdapter(private val surface: Surface,
             it.proxy.title.uppercase() == "DIRECT"
             || it.proxy.title.uppercase() == "REJECT"
             || it.proxy.subtitle  == "Selector"
-            || it.proxy.title.contains("流量")
-                    || it.proxy.title.contains("故障转移")
-                    || it.proxy.title.contains("套餐到期")
-                    || it.proxy.title.contains("节点异常")
-            || it.proxy.title.contains("续费")
-            || it.proxy.title.contains("充值")
-            || it.proxy.title.contains("官网")
-            || it.proxy.title.contains("剩余")
+            || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_flow))
+                    || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_failover))
+                    || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_package_expires))
+                    || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_node_abnormality))
+            || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_renewal))
+            || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_top_up))
+            || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_official_website))
+            || it.proxy.title.contains(com.github.kr328.clash.common.Global.application.getString(R.string.hc_remaining))
         }
 
 
@@ -113,44 +113,44 @@ class ServerListAdapter(private val surface: Surface,
     }
 
     val countryMap = mapOf(
-        "美国" to "us",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_usa) to "us",
         "United States" to "us",
-        "中国" to "zh",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_china) to "zh",
         "China" to "zh",
-        "香港" to "hk",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_hongkong) to "hk",
         "Hong" to "hk",
-        "日本" to "jp",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_japan) to "jp",
         "Japan" to "jp",
-        "新加坡" to "sg",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_singapore) to "sg",
         "Singapore" to "sg",
-        "越南" to "vn",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_vietnam) to "vn",
         "Vietnam" to "vn",
-        "马来西亚" to "my",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_malaysia) to "my",
         "Malaysia" to "my",
-        "泰国" to "th",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_thailand) to "th",
         "Thailand" to "th",
-        "韩国" to "kr",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_south_korea) to "kr",
         "South Korea" to "kr",
-        "巴西" to "br",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_brazil) to "br",
         "Brazil" to "br",
-        "印度" to "in",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_india) to "in",
         "India" to "in",
-        "智利" to "cl",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_chile) to "cl",
         "Chile" to "cl",
-        "迪拜" to "ae",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_dubai) to "ae",
         "United Arab" to "ae",
-        "德国" to "de",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_germany) to "de",
         "Germany" to "de",
-        "法国" to "fr",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_france) to "fr",
         "France" to "fr",
-        "英国" to "gb",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_u_k) to "gb",
         "Great Britain" to "gb",
-        "意大利" to "it",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_italy) to "it",
         "Italy" to "it",
-        "澳大利亚" to "au",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_australia) to "au",
         "Australia" to "au",
-        "土耳其" to "tr",
-        "台湾" to "tw",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_t_rkiye) to "tr",
+        com.github.kr328.clash.common.Global.application.getString(R.string.hc_taiwan) to "tw",
         "Turkey" to "tr"
         // 添加其他国家映射
     )
@@ -199,8 +199,8 @@ class ServerListAdapter(private val surface: Surface,
 
             holder.serverInfo.text = server.title
 
-            if (server.title == "自动选择"){
-                holder.serverLimit.text = "智能匹配最优路线"
+            if (server.title == com.github.kr328.clash.common.Global.application.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)){
+                holder.serverLimit.text = com.github.kr328.clash.common.Global.application.getString(R.string.hc_intelligent_matching_of_optimal_ro)
             }else{
                 holder.serverLimit.text = server.subtitle
             }

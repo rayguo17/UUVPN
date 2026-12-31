@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LinkVPN v2 · 深色（night）tokens —— 新建 design/src/main/res/values-night/colors.xml
+
+  资源限定符 -night 自动生效（App 已用 values-night/themes.xml → BootstrapTheme，跟随系统深浅）。
+  只覆盖 linkvpn_* 名字；不改现有 color_*。
+-->
+<resources>
+    <!-- ── 底色 / 表面（night） ── -->
+    <color name="linkvpn_bg">#070D1B</color>
+    <color name="linkvpn_bg_top">#1A2E58</color>
+    <color name="linkvpn_surface">#101B33</color>
+    <color name="linkvpn_surface_pressed">#16233F</color>
+    <color name="linkvpn_stroke">#12FFFFFF</color>       <!-- rgba(255,255,255,.07) -->
+    <color name="linkvpn_stroke_strong">#24FFFFFF</color> <!-- rgba(255,255,255,.14) -->
+
+    <!-- ── 文字 ── -->
+    <color name="linkvpn_text">#EAF1FF</color>
+    <color name="linkvpn_text_muted">#8A9ABE</color>
+    <color name="linkvpn_text_faint">#5E6E92</color>
+
+    <!-- ── 品牌 / 强调 ── -->
+    <color name="linkvpn_accent">#3BA8FF</color>
+    <color name="linkvpn_accent_cyan">#4BE3FF</color>
+    <color name="linkvpn_accent_soft">#2E3BA8FF</color>     <!-- rgba(59,168,255,.18) -->
+    <color name="linkvpn_accent_stroke">#473BA8FF</color>   <!-- rgba(59,168,255,.28) -->
+    <color name="linkvpn_accent_ink">#8FD0FF</color>
+    <color name="linkvpn_node_ic_bg">#263BA8FF</color>
+    <color name="linkvpn_node_ic">#58BFFF</color>
+    <color name="linkvpn_link">#6FB8FF</color>
+    <color name="linkvpn_on_accent">#04122A</color>
+
+    <!-- ── 状态 ── -->
+    <color name="linkvpn_connected">#5CF0D2</color>
+    <color name="linkvpn_connected_ink">#5CF0D2</color>
+    <color name="linkvpn_status_dot">#3EE8C5</color>
+    <color name="linkvpn_ring_connected_1">#3EE8C5</color>
+    <color name="linkvpn_ring_connected_2">#39D2FF</color>
+    <color name="linkvpn_ring_connected_3">#4A7CFF</color>
+    <color name="linkvpn_grad_start">#39D2FF</color>
+    <color name="linkvpn_grad_end">#2F7BF6</color>
+
+    <!-- ── 连接环 ── -->
+    <color name="linkvpn_ring_off_start">#2B3654</color>
+    <color name="linkvpn_ring_off_end">#1A2338</color>
+    <color name="linkvpn_core_start">#1D2B4C</color>
+    <color name="linkvpn_core_end">#0A1224</color>
+
+    <!-- ── 组件 ── -->
+    <color name="linkvpn_chip_bg">#0FFFFFFF</color>        <!-- rgba(255,255,255,.06) -->
+    <color name="linkvpn_chip_bg_pressed">#1CFFFFFF</color> <!-- rgba(255,255,255,.11) -->
+    <color name="linkvpn_icon">#A9B9D9</color>
+    <color name="linkvpn_seg_bg">#0CFFFFFF</color>
+    <color name="linkvpn_field_bg">#0DFFFFFF</color>       <!-- rgba(255,255,255,.05) -->
+    <color name="linkvpn_field_bg_focus">#12FFFFFF</color> <!-- rgba(255,255,255,.07) -->
+    <color name="linkvpn_field_border">#17FFFFFF</color>   <!-- rgba(255,255,255,.09) -->
+    <color name="linkvpn_field_border_focus">#9958B8FF</color> <!-- 输入框聚焦描边 rgba(88,184,255,.60) -->
+    <color name="linkvpn_cb_border">#47FFFFFF</color>      <!-- rgba(255,255,255,.28) -->
+    <color name="linkvpn_ad_tag_bg">#52000000</color>
+    <color name="linkvpn_ad_start">#16233F</color>
+    <color name="linkvpn_ad_end">#0F1A31</color>
+    <color name="linkvpn_home_ind">#59FFFFFF</color>
+</resources>

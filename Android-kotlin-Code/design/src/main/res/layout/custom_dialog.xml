@@ -46,7 +46,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textColor="@color/blue"
-                android:text="取消"
+                android:text="@string/hc_cancel"
                 android:background="@drawable/button_background"
                 />
 
@@ -54,7 +54,7 @@
                 android:id="@+id/positiveButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="确定"
+                android:text="@string/hc_sure"
                 android:textStyle="bold"
                 android:textColor="@color/blue"
                 android:background="@drawable/button_background"

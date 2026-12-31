@@ -93,7 +93,7 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
 
             binding.accountPlanname =  APIGlobalObject.subData?.plan?.name ?: ""
             if ( APIGlobalObject.subData?.expired_at == null){
-                binding.accountPlantime = "该订阅长期有效"
+                binding.accountPlantime = context.getString(R.string.hc_this_subscription_is_valid_for_a_l)
             }else{
                 binding.accountPlantime = "到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}"
             }
@@ -118,9 +118,9 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
             }
             binding.accountBlance = "${ APIGlobalObject.subData?.transfer_enable }"
         }else{
-            binding.accountPlanname = "未订阅任何套餐"
-            binding.accountPlantime = "已过期"
-            binding.accountPlanuseinfo = "已用 0GB/总计 0GB"
+            binding.accountPlanname = context.getString(R.string.hc_not_subscribed_to_any_package)
+            binding.accountPlantime = context.getString(R.string.hc_expired)
+            binding.accountPlanuseinfo = context.getString(R.string.hc_0gb_used_0gb_total)
         }
 
     }

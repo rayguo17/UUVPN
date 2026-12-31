@@ -119,7 +119,7 @@ class SubscriptionViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView)
 
 
         }else{
-            onemohtthtest.text = "一次性"
+            onemohtthtest.text = itemView.context.getString(R.string.hc_disposable)
             planPrice.text = "流量：${data.transfer_enable ?: 0}GB 一次性"
             planDescription.text = "¥${(data.onetime_price ?:  0.00).toDouble()/100}"
             val month_price = (data.onetime_price ?: 0.00).toDouble()/100

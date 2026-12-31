@@ -112,7 +112,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:textColor="@color/black"
-                                android:text="订单信息"
+                                android:text="@string/hc_order_information"
 
                                 android:textSize="16sp"
                                 android:textStyle="bold"/>
@@ -126,7 +126,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:textColor="@color/white"
-                                android:text="状态"
+                                android:text="@string/hc_state"
                                 android:textSize="14sp"
                                 android:background="@drawable/order_status_backgroud_close"
                                 />
@@ -207,7 +207,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="付款方式"
+                            android:text="@string/hc_payment_method"
                             android:textColor="@color/black"
                             android:textSize="16sp"
                             android:textStyle="bold"
@@ -269,7 +269,7 @@
                             android:id="@+id/order_total_title"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="订单总额"
+                            android:text="@string/hc_order_total"
                             android:textSize="16sp"
                             android:textColor="@color/black"
                             android:textStyle="bold"
@@ -322,7 +322,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:textColor="@color/black"
-                                android:text="总计："/>
+                                android:text="@string/hc_total"/>
                             <Space
                                 android:layout_width="0dp"
                                 android:layout_height="match_parent"
@@ -341,7 +341,7 @@
                             android:id="@+id/confirm_payment_button"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="结账"
+                            android:text="@string/hc_bill_please"
                             android:textSize="16sp"
                             android:onClick="@{() -> self.request(Request.SubmitPay)}"
                             android:backgroundTint="@color/blue_gradient"

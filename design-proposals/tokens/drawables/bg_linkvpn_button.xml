@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_linkvpn_button.xml — 登录主按钮（135° 青→蓝渐变，圆角15dp）
+     angle=315 即左上→右下（对应 CSS 135deg） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="@color/linkvpn_grad_start"
+        android:endColor="@color/linkvpn_grad_end"
+        android:type="linear" />
+    <corners android:radius="@dimen/linkvpn_button_radius" />
+</shape>

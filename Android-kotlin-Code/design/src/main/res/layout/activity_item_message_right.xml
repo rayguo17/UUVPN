@@ -25,7 +25,7 @@
                 android:id="@+id/messageTextView"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="读书读读书读读书读读书读读试试试试"
+                android:text="@string/hc_read_read_read_read_read_read_read"
                 android:textColor="@android:color/black"
                 android:layout_margin="8dp"
                 android:gravity="start"

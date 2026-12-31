@@ -1,0 +1,46 @@
+﻿key,en,zh_now,zh_proposed_mt
+url,URL,URL,网址
+github_releases,Github Releases,Github Releases,Github 发布
+logcat,Logcat,Logcat,日志猫
+dns,DNS,DNS,域名系统
+prefer_h3,Prefer h3,Prefer h3,更喜欢h3
+ipv6,IPv6,IPv6,IPv6
+hosts,Hosts,Hosts,主办方
+name_server,Name Server,Name Server,名称服务器
+fallback,Fallback Name Server,Fallback Name Server,后备名称服务器
+default_name_server,Default Name Server,Default Name Server,默认名称服务器
+geoip_fallback,GeoIP Fallback,GeoIP Fallback,GeoIP 后备
+ipcidr_fallback,IPCIDR Fallback,IPCIDR Fallback,IPCIDR 后备
+off,OFF,OFF,离开
+strict,Strict,Strict,严格的
+always,Always,Always,总是
+clash_meta_for_android,LinkVPN,LinkVPN,联VPN
+github_issues,Github Issues,Github Issues,Github 问题
+format_provider_type,"formatted=""false"">%1$s(%2$s)","formatted=""false"">%1$s(%2$s)",格式化=“假”>％1$s（％2$s）
+http,HTTP,HTTP,HTTP协议
+clash_meta_wiki,Clash Meta Wiki,Clash Meta Wiki,冲突元维基
+meta_features,Meta Features,Meta Features,元特征
+unified_delay,Unified Delay,Unified Delay,统一延迟
+geodata_mode,Geodata Mode,Geodata Mode,地理数据模式
+tcp_concurrent,TCP Concurrent,TCP Concurrent,TCP并发
+find_process_mode,Find Process Mode,Find Process Mode,查找进程模式
+sniffer_setting,Sniffer Setting,Sniffer Setting,嗅探器设置
+sniffer,Sniffer,Sniffer,嗅探器
+sniffing,Sniffer Mode,Sniffer Mode,嗅探模式
+force_domain,Force Domain,Force Domain,力域
+skip_domain,Skip Domain,Skip Domain,跳过域
+port_whitelist,Port Whitelist,Port Whitelist,端口白名单
+disable_sniffer,Disable Sniffer,Disable Sniffer,禁用嗅探器
+sniffer_config,Load Sniffer From Config,Load Sniffer From Config,从配置加载嗅探器
+sniffer_override,Override Sniffer Config,Override Sniffer Config,覆盖嗅探器配置
+geox_url_setting,GeoX Url Setting,GeoX Url Setting,GeoX 网址设置
+geox_geoip,GeoIp Url,GeoIp Url,地理地址
+geox_mmdb,MMDB Url,MMDB Url,MMDB 网址
+geox_geosite,Geosite Url,Geosite Url,地理站点网址
+geox_files,Geo Files,Geo Files,地理文件
+press_to_import,Press to import...,Press to import...,按导入...
+external_control_activity,External Control,External Control,外部控制
+force_dns_mapping,Force DNS Mapping,Force DNS Mapping,强制 DNS 映射
+parse_pure_ip,Parse Pure IP,Parse Pure IP,解析纯IP
+override_destination,Override Destination,Override Destination,覆盖目的地
+linkvpn_footer,© 2026 · LinkVPN,© 2026 · LinkVPN,© 2026 · LinkVPN

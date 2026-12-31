@@ -13,7 +13,7 @@ import com.github.kr328.clash.design.R
 object LoadingDialog {
     private var dialog: AlertDialog? = null
 
-    fun show(context: Context, message: String = "请稍等...") {
+    fun show(context: Context, message: String = context.getString(R.string.hc_please_wait)) {
         if (dialog == null) {
             val inflater = LayoutInflater.from(context)
             val view: View = inflater.inflate(R.layout.loading_dialog, null)

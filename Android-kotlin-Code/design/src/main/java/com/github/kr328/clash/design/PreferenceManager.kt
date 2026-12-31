@@ -9,8 +9,10 @@ object PreferenceManager {
     private const val PREF_NAME = "app_preferences"
 
     private lateinit var prefs: SharedPreferences
+    private lateinit var appContext: Context
 
     fun init(context: Context) {
+        appContext = context
         prefs = context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE or Context.MODE_MULTI_PROCESS)
     }
 
@@ -36,13 +38,13 @@ object PreferenceManager {
         }
 
     var selectnodeName: String
-        get() = prefs.getString("selectnodeName", "自动选择") ?: "自动选择"
+        get() = prefs.getString("selectnodeName", appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)) ?: appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
         set(value) {
             prefs.edit().putString("selectnodeName", value).apply()
         }
 
     var modeName: String
-        get() = prefs.getString("modeName", "智能模式") ?: "智能模式"
+        get() = prefs.getString("modeName", appContext.getString(com.github.kr328.clash.common.R.string.hc_smart_mode)) ?: appContext.getString(com.github.kr328.clash.common.R.string.hc_smart_mode)
         set(value) {
             prefs.edit().putString("modeName", value).apply()
         }
@@ -193,7 +195,7 @@ object PreferenceManager {
 class PreferenceLiveData(private val context: Context,) : LiveData<String>() {
     private var pref: SharedPreferences? = null
     private val key: String = "selectnodeName"
-    private val defValue: String = "自动选择"
+    private val defValue: String get() = context.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
     private var listener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
         if (key == this.key) {
             value = pref?.getString(key, defValue)

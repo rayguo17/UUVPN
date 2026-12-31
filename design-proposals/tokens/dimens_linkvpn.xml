@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LinkVPN v2 · dimens / 字号 —— 追加到 design/src/main/res/values/dimens.xml
+  （sp 也放 dimen，Android 允许 <dimen>22sp</dimen>；命名统一 linkvpn_ 前缀）
+-->
+<resources>
+    <!-- ── 页面节奏 ── -->
+    <dimen name="linkvpn_page_padding_h">20dp</dimen>     <!-- 卡片区左右留白 -->
+    <dimen name="linkvpn_card_gap">12dp</dimen>           <!-- 卡片间距 -->
+    <dimen name="linkvpn_card_radius">16dp</dimen>
+    <dimen name="linkvpn_card_padding_v">13dp</dimen>
+    <dimen name="linkvpn_card_padding_h">15dp</dimen>
+
+    <!-- ── 顶栏 ── -->
+    <dimen name="linkvpn_appbar_height">52dp</dimen>
+    <dimen name="linkvpn_brand_mark">26dp</dimen>
+    <dimen name="linkvpn_brand_name">17sp</dimen>
+    <dimen name="linkvpn_icon_button">36dp</dimen>
+    <dimen name="linkvpn_icon_button_icon">18dp</dimen>
+
+    <!-- ── 连接环 ── -->
+    <dimen name="linkvpn_ring_size">208dp</dimen>         <!-- 外径 -->
+    <dimen name="linkvpn_ring_stroke">12dp</dimen>        <!-- 环宽 -->
+    <dimen name="linkvpn_ring_icon">46dp</dimen>
+    <dimen name="linkvpn_ring_label">14sp</dimen>
+
+    <!-- ── 状态区 ── -->
+    <dimen name="linkvpn_status_title">22sp</dimen>
+    <dimen name="linkvpn_status_sub">13sp</dimen>
+    <dimen name="linkvpn_status_dot">8dp</dimen>
+
+    <!-- ── 节点卡 ── -->
+    <dimen name="linkvpn_node_icon_tile">40dp</dimen>
+    <dimen name="linkvpn_node_icon">20dp</dimen>
+    <dimen name="linkvpn_node_label">12sp</dimen>
+    <dimen name="linkvpn_node_value">15sp</dimen>
+    <dimen name="linkvpn_chevron">18dp</dimen>
+
+    <!-- ── 速率卡 ── -->
+    <dimen name="linkvpn_stat_value">18sp</dimen>
+    <dimen name="linkvpn_stat_unit">11.5sp</dimen>
+    <dimen name="linkvpn_stat_label">12sp</dimen>
+
+    <!-- ── 分段控件 ── -->
+    <dimen name="linkvpn_seg_height">36dp</dimen>
+    <dimen name="linkvpn_seg_radius">10dp</dimen>
+    <dimen name="linkvpn_seg_container_radius">14dp</dimen>
+    <dimen name="linkvpn_seg_padding">4dp</dimen>
+    <dimen name="linkvpn_seg_text">13sp</dimen>
+
+    <!-- ── 广告位 ── -->
+    <dimen name="linkvpn_banner_height">120dp</dimen>     <!-- 原 180dp -->
+    <dimen name="linkvpn_banner_radius">16dp</dimen>
+    <dimen name="linkvpn_ad_tag">10sp</dimen>
+
+    <!-- ── 登录页 ── -->
+    <dimen name="linkvpn_login_padding_h">24dp</dimen>
+    <dimen name="linkvpn_login_logo">92dp</dimen>         <!-- 原 160dp -->
+    <dimen name="linkvpn_login_title">22sp</dimen>
+    <dimen name="linkvpn_login_sub">13sp</dimen>
+    <dimen name="linkvpn_field_height">52dp</dimen>
+    <dimen name="linkvpn_field_radius">14dp</dimen>
+    <dimen name="linkvpn_field_padding_h">14dp</dimen>
+    <dimen name="linkvpn_field_text">15sp</dimen>
+    <dimen name="linkvpn_field_icon">18dp</dimen>
+    <dimen name="linkvpn_button_height">52dp</dimen>
+    <dimen name="linkvpn_button_radius">15dp</dimen>
+    <dimen name="linkvpn_button_text">16sp</dimen>
+    <dimen name="linkvpn_checkbox">17dp</dimen>
+    <dimen name="linkvpn_checkbox_radius">5dp</dimen>
+    <dimen name="linkvpn_agree_text">12sp</dimen>
+    <dimen name="linkvpn_footer_text">11sp</dimen>
+</resources>

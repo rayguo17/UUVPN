@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LinkVPN v2 · 浅色（day）tokens —— 追加到 design/src/main/res/values/colors.xml
+
+  用法：把下面所有 <color name="linkvpn_*"> 条目贴进 design/src/main/res/values/colors.xml 的 <resources> 内。
+  夜间值见同目录 colors_linkvpn_night.xml（放 design/src/main/res/values-night/colors.xml，整文件新建）。
+  命名统一 linkvpn_ 前缀，不改动现有上游 color_* 名（避免影响其它页面）。
+-->
+<resources>
+    <!-- ── 底色 / 表面（day） ── -->
+    <color name="linkvpn_bg">#F5F9FF</color>            <!-- 页面底（配 linkvpn_bg_top 做顶部径向→纵向渐变） -->
+    <color name="linkvpn_bg_top">#E3EEFF</color>        <!-- 顶部第一屏径向光的起始色 -->
+    <color name="linkvpn_surface">#FFFFFF</color>       <!-- 卡片底 -->
+    <color name="linkvpn_surface_pressed">#F2F6FD</color> <!-- 卡片按下/点击态 -->
+    <color name="linkvpn_stroke">#140E1B33</color>      <!-- 卡片描边 rgba(14,27,51,.08) -->
+    <color name="linkvpn_stroke_strong">#290E1B33</color> <!-- 强描边 rgba(14,27,51,.16) -->
+
+    <!-- ── 文字 ── -->
+    <color name="linkvpn_text">#0E1B33</color>
+    <color name="linkvpn_text_muted">#5B6C8C</color>
+    <color name="linkvpn_text_faint">#8A99B8</color>
+
+    <!-- ── 品牌 / 强调 ── -->
+    <color name="linkvpn_accent">#2F7BF6</color>        <!-- 主蓝 -->
+    <color name="linkvpn_accent_cyan">#39D2FF</color>   <!-- 亮青（副） -->
+    <color name="linkvpn_accent_soft">#1F2F7BF6</color> <!-- 选中/图标底 rgba(47,123,246,.12) -->
+    <color name="linkvpn_accent_stroke">#332F7BF6</color> <!-- 选中描边 rgba(47,123,246,.20) -->
+    <color name="linkvpn_accent_ink">#1E66D0</color>    <!-- 选中分段上的字 -->
+    <color name="linkvpn_node_ic_bg">#1F2F7BF6</color>
+    <color name="linkvpn_node_ic">#2F7BF6</color>
+    <color name="linkvpn_link">#2F7BF6</color>          <!-- 链接色（协议/注册） -->
+    <color name="linkvpn_on_accent">#04122A</color>     <!-- 渐变按钮上的字（两主题相同） -->
+
+    <!-- ── 状态 ── -->
+    <color name="linkvpn_connected">#0B9C82</color>     <!-- 已连接文字/图标墨绿（day） -->
+    <color name="linkvpn_connected_ink">#0B9C82</color>
+    <color name="linkvpn_status_dot">#3EE8C5</color>
+    <color name="linkvpn_ring_connected_1">#3EE8C5</color>
+    <color name="linkvpn_ring_connected_2">#39D2FF</color>
+    <color name="linkvpn_ring_connected_3">#4A7CFF</color>
+    <color name="linkvpn_grad_start">#39D2FF</color>    <!-- 按钮 135° 渐变起 -->
+    <color name="linkvpn_grad_end">#2F7BF6</color>      <!-- 按钮 135° 渐变止 -->
+
+    <!-- ── 连接环 ── -->
+    <color name="linkvpn_ring_off_start">#DEE8F7</color> <!-- 未连接环渐变起 -->
+    <color name="linkvpn_ring_off_end">#C6D4EB</color>   <!-- 未连接环渐变止 -->
+    <color name="linkvpn_core_start">#FFFFFF</color>     <!-- 环内芯径向起 -->
+    <color name="linkvpn_core_end">#EEF4FD</color>       <!-- 环内芯径向止（外缘） -->
+
+    <!-- ── 组件 ── -->
+    <color name="linkvpn_chip_bg">#0D0E1B33</color>        <!-- 圆钮底 rgba(14,27,51,.05) -->
+    <color name="linkvpn_chip_bg_pressed">#1C0E1B33</color> <!-- 圆钮按下 rgba(14,27,51,.11) -->
+    <color name="linkvpn_icon">#4A5C7E</color>            <!-- 顶栏图标 -->
+    <color name="linkvpn_seg_bg">#0C0E1B33</color>        <!-- 分段控件容器底 rgba(14,27,51,.047) -->
+    <color name="linkvpn_field_bg">#090E1B33</color>      <!-- 输入框底 rgba(14,27,51,.035) -->
+    <color name="linkvpn_field_bg_focus">#0F2F7BF6</color> <!-- 输入框聚焦底 -->
+    <color name="linkvpn_field_border">#1F0E1B33</color>  <!-- 输入框描边 rgba(14,27,51,.12) -->
+    <color name="linkvpn_field_border_focus">#992F7BF6</color> <!-- 输入框聚焦描边 rgba(47,123,246,.60) -->
+    <color name="linkvpn_cb_border">#470E1B33</color>     <!-- 复选框描边 rgba(14,27,51,.28) -->
+    <color name="linkvpn_ad_tag_bg">#0D0E1B33</color>
+    <color name="linkvpn_ad_start">#EEF4FF</color>        <!-- 广告卡渐变起 -->
+    <color name="linkvpn_ad_end">#F7FAFF</color>          <!-- 广告卡渐变止 -->
+    <color name="linkvpn_home_ind">#400E1B33</color>      <!-- （可选）手势条色 rgba(14,27,51,.25) -->
+</resources>

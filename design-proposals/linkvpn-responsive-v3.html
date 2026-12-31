@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkVPN · 响应式多尺寸预览 v3</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Noto Sans SC","Noto Sans CJK SC",Roboto,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    color:#EAF1FF;background:radial-gradient(90% 40% at 50% 0%, #10193a 0%, transparent 70%), #0a0f1c;
+    -webkit-font-smoothing:antialiased;padding:28px 24px 64px;
+  }
+  .page{max-width:1280px;margin:0 auto}
+  .eyebrow{font-size:12px;letter-spacing:2px;color:#4BE3FF;text-transform:uppercase;font-weight:600}
+  h1{font-size:28px;margin:8px 0 6px;font-weight:700}
+  .lede{color:#8A9ABE;font-size:14px;line-height:1.7;max-width:760px;margin:0 0 10px}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 26px}
+  .chip{font-size:11.5px;color:#8A9ABE;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);padding:5px 10px;border-radius:999px}
+  .chip b{color:#EAF1FF;font-weight:600}
+
+  .grid{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start}
+  .frame{flex:none}
+  .cap{font-size:12.5px;color:#8A9ABE;margin-bottom:8px;line-height:1.5}
+  .cap b{color:#EAF1FF;font-weight:650}
+
+  .phone{
+    width:var(--w);height:var(--h);border-radius:36px;overflow:hidden;position:relative;
+    border:1px solid rgba(255,255,255,.13);
+    box-shadow:0 30px 70px -22px rgba(0,0,0,.8), 0 0 0 6px #0c1222;
+    background:radial-gradient(130% 60% at 50% 0%, #1A2E58 0%, #0A1226 55%, #070D1B 100%);
+    display:flex;flex-direction:column;
+  }
+  .sb{height:30px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-size:12px;font-weight:600}
+  .col{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;width:100%;max-width:var(--cmax,100%);margin:0 auto;scrollbar-width:none}
+  .col::-webkit-scrollbar{display:none}
+  .appbar{height:var(--toolbar,52px);flex:none;display:flex;align-items:center;gap:8px;padding:0 14px}
+  .logo{width:var(--logo);height:var(--logo);object-fit:contain;display:block;filter:drop-shadow(0 0 8px rgba(57,210,255,.35))}
+  .bname{font-size:var(--bname);font-weight:650;letter-spacing:.3px}
+  .sp{flex:1}
+  .ib{width:var(--btn,36px);height:var(--btn,36px);border-radius:50%;background:rgba(255,255,255,.06);display:grid;place-items:center;color:#A9B9D9;flex:none}
+
+  .hero{display:flex;flex-direction:column;align-items:center;margin-top:var(--heroTop)}
+  .power{position:relative;width:var(--ring);height:var(--ring);border-radius:50%;flex:none}
+  .power .r{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 200deg,#3EE8C5,#39D2FF,#4A7CFF,#3EE8C5);box-shadow:0 0 40px rgba(57,210,255,.3)}
+  .power .core{position:absolute;inset:var(--rw);border-radius:50%;background:radial-gradient(circle at 50% 30%, #1D2B4C, #0A1224 72%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5CF0D2}
+  .power svg{width:var(--ri);height:var(--ri);display:block}
+  .rlabel{font-size:var(--rl);font-weight:600;letter-spacing:.3px}
+  .stitle{display:flex;align-items:center;gap:7px;font-size:var(--stitle);font-weight:700;letter-spacing:.6px;margin-top:12px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#3EE8C5;box-shadow:0 0 10px rgba(62,232,197,.8)}
+  .ssub{font-size:13px;color:#8A9ABE;margin-top:4px}
+
+  .stack{padding:14px var(--padx) 20px;display:flex;flex-direction:column;gap:12px}
+  .card{display:flex;align-items:center;gap:12px;background:#101B33;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:13px 15px}
+  .ntile{width:40px;height:40px;border-radius:12px;background:rgba(59,168,255,.15);color:#58BFFF;display:grid;place-items:center;flex:none}
+  .ntext{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .ntext i{font-style:normal;font-size:12px;color:#8A9ABE}
+  .ntext b{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chev{margin-left:auto;color:#5E6E92;flex:none;font-size:20px;line-height:1}
+  .stats{padding:13px 6px}
+  .stat{flex:1;display:flex;flex-direction:column;gap:3px;padding:0 10px}
+  .stat i{font-style:normal;font-size:12px;color:#8A9ABE}
+  .stat b{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums}
+  .stat b em{font-style:normal;font-size:11.5px;font-weight:500;color:#8A9ABE;margin-left:3px}
+  .sep{width:1px;align-self:stretch;background:rgba(255,255,255,.07)}
+  .seg{display:flex;gap:4px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:4px}
+  .seg span{flex:1;height:var(--segh,36px);border-radius:10px;display:grid;place-items:center;font-size:var(--segt,13px);font-weight:600;color:#8A9ABE}
+  .seg span.on{background:rgba(59,168,255,.18);color:#8FD0FF;box-shadow:inset 0 0 0 1px rgba(59,168,255,.28)}
+  .ad{height:var(--banner);border-radius:16px;border:1px solid rgba(255,255,255,.07);position:relative;overflow:hidden;
+      background:radial-gradient(120% 140% at 100% 0%, rgba(75,227,255,.16) 0%, transparent 55%), linear-gradient(120deg,#16233F 0%, #0F1A31 70%);
+      display:flex;align-items:flex-end;padding:12px 14px}
+  .ad b{font-size:14px;display:block}
+  .ad i{font-style:normal;font-size:11px;color:#8A9ABE}
+  .ad .tag{position:absolute;top:9px;right:11px;font-size:10px;color:#8A9ABE;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.07);border-radius:6px;padding:2px 6px}
+  .hi{color:#5CF0D2}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="eyebrow">LinkVPN · 响应式规范 v3</div>
+  <h1>一套布局，四种屏幕</h1>
+  <p class="lede">主界面同一份结构在 320 / 360 / 411 / 600dp 下的样子：只靠 <code>sw</code> 限定符的 dimens 覆盖 + 内容列限宽，不写第二套布局。环形按钮、字号、留白随桶位缩放；平板（≥600dp）内容列居中限宽 480dp。</p>
+  <div class="legend">
+    <span class="chip"><b>320dp</b> 小屏基线：环 184 / 留白 16 / 标题 21</span>
+    <span class="chip"><b>360dp</b> 常见：环 208 / 留白 20 / 标题 22</span>
+    <span class="chip"><b>411dp</b> Pixel 7a 等：环 224 / 留白 20 / 标题 24</span>
+    <span class="chip"><b>≥600dp</b> 平板：环 240 / 留白 24 / 标题 26 / 内容列 ≤480 居中</span>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+(function(){
+  var POWER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.5a8 8 0 1 0 11.4 0"/></svg>';
+  var GLOBE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9Z"/></svg>';
+  var HEADSET = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v3a2 2 0 0 0 2 2h1v-5H6a2 2 0 0 0-2 2Z"/><path d="M20 13v3a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2Z"/></svg>';
+  var MENU = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+
+  var frames = [
+    { cap:'<b>320dp</b> · 小屏基线（<360dp）', w:320, h:640,
+      vars:{'--padx':'16px','--ring':'184px','--rw':'11px','--ri':'42px','--rl':'13px','--bname':'16px','--logo':'24px','--stitle':'21px','--banner':'108px','--heroTop':'8px'} },
+    { cap:'<b>360dp</b> · 常见机型（360–399dp）', w:360, h:800,
+      vars:{'--padx':'20px','--ring':'208px','--rw':'12px','--ri':'46px','--rl':'14px','--bname':'17px','--logo':'26px','--stitle':'22px','--banner':'120px','--heroTop':'14px'} },
+    { cap:'<b>411dp</b> · 大屏手机 / Pixel 7a（400–599dp）', w:411, h:914,
+      vars:{'--padx':'20px','--ring':'224px','--rw':'13px','--ri':'50px','--rl':'14px','--bname':'17px','--logo':'26px','--stitle':'24px','--banner':'132px','--heroTop':'18px','--cmax':'420px'} },
+    { cap:'<b>≥600dp</b> · 平板：内容列 ≤480dp 居中', w:600, h:960,
+      vars:{'--padx':'24px','--ring':'240px','--rw':'14px','--ri':'54px','--rl':'15px','--bname':'19px','--logo':'30px','--stitle':'26px','--banner':'140px','--heroTop':'20px','--cmax':'480px','--toolbar':'56px','--btn':'40px','--segh':'40px','--segt':'14px'} }
+  ];
+
+  var grid = document.getElementById('grid');
+  frames.forEach(function(f){
+    var frame = document.createElement('div');
+    frame.className = 'frame';
+    var style = 'width:'+f.w+'px;height:'+f.h+'px;';
+    Object.keys(f.vars).forEach(function(k){ style += k+':'+f.vars[k]+';'; });
+
+    frame.innerHTML =
+      '<div class="cap">'+f.cap+'</div>' +
+      '<div class="phone" style="'+style+'">' +
+        '<div class="sb"><span>9:41</span><span>▂▄▆  ▮▮▮</span></div>' +
+        '<div class="col">' +
+          '<div class="appbar"><img class="logo" src="assets/linkvpn-splash-logo.png" alt=""><span class="bname">LinkVPN</span><span class="sp"></span><span class="ib">'+HEADSET+'</span><span class="ib">'+MENU+'</span></div>' +
+          '<div class="hero">' +
+            '<div class="power"><div class="r"></div><div class="core">'+POWER+'<span class="rlabel">点击断开</span></div></div>' +
+            '<div class="stitle"><span class="dot"></span>已连接</div>' +
+            '<div class="ssub">已加密 · 连接 00:12:34</div>' +
+          '</div>' +
+          '<div class="stack">' +
+            '<div class="card"><span class="ntile">'+GLOBE+'</span><span class="ntext"><i>当前节点</i><b>自动选择 · 最优线路</b></span><span class="chev">›</span></div>' +
+            '<div class="card stats"><div class="stat"><i>↑ 上传</i><b>1.2<em>MB/s</em></b></div><div class="sep"></div><div class="stat"><i>↓ 下载</i><b>3.4<em>MB/s</em></b></div></div>' +
+            '<div class="seg"><span class="on">智能模式</span><span>全局模式</span><span>直连模式</span></div>' +
+            '<div class="ad"><span class="tag">广告</span><div><b>推广 Banner</b><i>' + (f.w>=600?'140':'120') + 'dp 高 · 换运营图</i></div></div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    grid.appendChild(frame);
+  });
+})();
+</script>
+</body>
+</html>

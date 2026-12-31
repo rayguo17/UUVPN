@@ -7,12 +7,12 @@ import android.content.SharedPreferences
 
 object PreferenceManagerServer {
     private const val PREF_NAME = "app_preferences"
-
     private lateinit var prefs: SharedPreferences
+    private lateinit var appContext: Context
 
     fun init(context: Context) {
+        appContext = context
         prefs = context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE or Context.MODE_MULTI_PROCESS)
-
     }
 
     var modeName: String
@@ -22,7 +22,7 @@ object PreferenceManagerServer {
         }
 
     var selectnodeName: String
-        get() = prefs.getString("selectnodeName", "自动选择") ?: "自动选择"
+        get() = prefs.getString("selectnodeName", appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)) ?: appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
         set(value) {
             prefs.edit().putString("selectnodeName", value).apply()
         }

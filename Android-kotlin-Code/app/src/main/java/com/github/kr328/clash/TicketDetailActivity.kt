@@ -109,7 +109,7 @@ class TicketDetailActivity  : BaseListActivity<TicketMessage>() {
 
         // Create the EditText for message input
         val editText = EditText(this).apply {
-            hint = "输入内容回复工单..."
+            hint = getString(R.string.hc_enter_content_to_reply_to_the_tick)
             setHintTextColor(ContextCompat.getColor(this@TicketDetailActivity, R.color.gray)) // Set the placeholder color
             // Utility function to convert dp to pixels
             fun dpToPx2(dp: Int): Int {
@@ -137,7 +137,7 @@ class TicketDetailActivity  : BaseListActivity<TicketMessage>() {
         // Create the Send Button
 
         val sendButton = Button(this).apply {
-            text = "回复"
+            text = getString(R.string.hc_reply)
             setTextColor(ContextCompat.getColor(this@TicketDetailActivity, android.R.color.white)) // Set text color for better contrast
 
             layoutParams = LinearLayout.LayoutParams(
@@ -175,7 +175,7 @@ class TicketDetailActivity  : BaseListActivity<TicketMessage>() {
                     safeApiRequestCall { apiService.replyTicket(PreferenceManager.loginauthData, fieldMap)}.let {
                         if (it != null && it.isSuccessful) {
                             withContext(Dispatchers.Main) {
-                                Toast.makeText(this@TicketDetailActivity, "回复成功",  Toast.LENGTH_SHORT).show()
+                                Toast.makeText(this@TicketDetailActivity, getString(R.string.hc_reply_successful),  Toast.LENGTH_SHORT).show()
                                 editText.setText("")
                             }
                             refereshData()
@@ -196,7 +196,7 @@ class TicketDetailActivity  : BaseListActivity<TicketMessage>() {
                                 }
                             }else{
                                 withContext(Dispatchers.Main) {
-                                    Toast.makeText(this@TicketDetailActivity, "回复失败",  Toast.LENGTH_SHORT).show()
+                                    Toast.makeText(this@TicketDetailActivity, getString(R.string.hc_reply_failed),  Toast.LENGTH_SHORT).show()
                                 }
                             }
 
@@ -250,7 +250,7 @@ class TicketDetailActivity  : BaseListActivity<TicketMessage>() {
                 callback(it.body()?.data?.message,null)
 
             }else{
-                callback(null, Throwable("请求失败"))
+                callback(null, Throwable(getString(R.string.hc_request_failed)))
             }
         }
     }

@@ -211,7 +211,7 @@ abstract class BaseListActivity<T> : AppCompatActivity() {
      */
     private fun showEmptyDataToast() {
         runOnUiThread {
-            Toast.makeText(this, "没有更多数据", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.hc_no_more_data), Toast.LENGTH_SHORT).show()
         }
     }
 
@@ -250,7 +250,7 @@ abstract class BaseListActivity<T> : AppCompatActivity() {
 
             if (data.isNullOrEmpty()) {
                 runOnUiThread {
-                    Toast.makeText(this, "没有更多数据", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this, getString(R.string.hc_no_more_data), Toast.LENGTH_SHORT).show()
                 }
             } else {
                 // 更新列表

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LinkVPN 响应式 · 新建 design/src/main/res/values-sw600dp/dimens.xml（≥600dp 平板） -->
+<resources>
+    <dimen name="lv_page_h_margin">24dp</dimen>
+    <dimen name="lv_ring_size">240dp</dimen>
+    <dimen name="lv_ring_width">14dp</dimen>
+    <dimen name="lv_ring_icon">54dp</dimen>
+    <dimen name="lv_ring_label">15sp</dimen>
+    <dimen name="lv_banner_h">140dp</dimen>
+    <dimen name="lv_logo">30dp</dimen>
+    <dimen name="lv_brand_name">19sp</dimen>
+    <dimen name="lv_status_title">26sp</dimen>
+    <dimen name="lv_status_sub">14sp</dimen>
+    <dimen name="lv_login_pad_h">32dp</dimen>
+    <dimen name="lv_login_logo">104dp</dimen>
+    <dimen name="lv_segment_h">40dp</dimen>
+    <dimen name="lv_segment_text">14sp</dimen>
+    <dimen name="lv_toolbar_h">56dp</dimen>
+    <dimen name="lv_top_btn">40dp</dimen>
+    <dimen name="lv_top_btn_icon">20dp</dimen>
+    <dimen name="lv_card_gap">14dp</dimen>
+    <dimen name="lv_card_pad_v">15dp</dimen>
+    <dimen name="lv_card_pad_h">18dp</dimen>
+    <dimen name="lv_button_h">56dp</dimen>
+    <dimen name="lv_input_h">56dp</dimen>
+    <dimen name="lv_content_max_width">480dp</dimen>
+    <dimen name="lv_hero_margin_top">20dp</dimen>
+</resources>

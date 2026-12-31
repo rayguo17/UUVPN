@@ -42,7 +42,7 @@
     <string name="import_from_url">从 URL 导入</string>
     <string name="interface_">界面</string>
     <string name="invalid_url">无效的 URL</string>
-    <string name="logcat">Logcat</string>
+    <string name="logcat">日志</string>
     <string name="logs">日志</string>
     <string name="mode">模式</string>
     <string name="name">名称</string>
@@ -79,7 +79,7 @@
     <string name="install_time">安装时间</string>
     <string name="clash_meta_for_android">LinkVPN</string>
     <string name="feedback">反馈</string>
-    <string name="github_issues">Github Issues</string>
+    <string name="github_issues">GitHub Issues</string>
     <string name="tips_properties"><![CDATA[仅接受 <strong>LinkVPN 配置文件</strong>(包含<strong>代理</strong>/<strong>规则</strong>)]]></string>
     <string name="loading">载入中</string>
     <string name="donate">捐赠</string>
@@ -119,21 +119,21 @@
     <string name="format_elements"> formatted="false">%d 个条目</string>
     <string name="strategy">策略</string>
     <string name="enhanced_mode">增强模式</string>
-    <string name="name_server">Name Server</string>
-    <string name="fallback">Fallback Name Server</string>
-    <string name="default_name_server">Default Name Server</string>
+    <string name="name_server">名称服务器</string>
+    <string name="fallback">备用名称服务器</string>
+    <string name="default_name_server">默认名称服务器</string>
     <string name="fakeip_filter">FakeIP 过滤器</string>
     <string name="fakeip_filter_mode">FakeIP 过滤器模式</string>
-    <string name="geoip_fallback">GeoIP Fallback</string>
-    <string name="ipcidr_fallback">IPCIDR Fallback</string>
+    <string name="geoip_fallback">GeoIP 备用</string>
+    <string name="ipcidr_fallback">IPCIDR 备用</string>
     <string name="use_built_in">使用内置</string>
     <string name="mapping">Real-IP 至 域名映射</string>
     <string name="fakeip">Fake-IP 至 域名映射</string>
     <string name="blacklist">黑名单</string>
     <string name="whitelist">白名单</string>
-    <string name="off">OFF</string>
-    <string name="strict">Strict</string>
-    <string name="always">Always</string>
+    <string name="off">关</string>
+    <string name="strict">严格</string>
+    <string name="always">总是</string>
     <string name="sort">排序</string>
     <string name="layout">布局</string>
     <string name="single">单列</string>
@@ -199,7 +199,7 @@
     <string name="application_crashed">应用崩溃</string>
     <string name="application_broken_tips">应用缺少必要的运行组件，这通常由于下载不完整的 apk 导致。</string>
     <string name="reinstall">重新安装</string>
-    <string name="github_releases">Github Releases</string>
+    <string name="github_releases">GitHub Releases</string>
     <string name="unable_to_start_vpn">无法启动 VPN 组件</string>
     <string name="version_updated">应用已更新</string>
     <string name="version_updated_tips">设置已被清除，旧的配置文件需要再次保存。</string>
@@ -217,28 +217,28 @@
     <string name="allow_ipv6">允许Ipv6</string>
     <string name="allow_ipv6_summary">通过 VpnService 代理Ipv6流量</string>
     <string name="clash_meta_wiki">Clash Meta Wiki</string>
-    <string name="meta_features">Meta Features</string>
-    <string name="unified_delay">Unified Delay</string>
-    <string name="geodata_mode">Geodata Mode</string>
-    <string name="tcp_concurrent">TCP Concurrent</string>
-    <string name="find_process_mode">Find Process Mode</string>
-    <string name="sniffer_setting">Sniffer Setting</string>
+    <string name="meta_features">Meta 功能</string>
+    <string name="unified_delay">统一延迟</string>
+    <string name="geodata_mode">GeoData 模式</string>
+    <string name="tcp_concurrent">TCP 并发</string>
+    <string name="find_process_mode">进程查找模式</string>
+    <string name="sniffer_setting">Sniffer 设置</string>
     <string name="sniffer">Sniffer</string>
-    <string name="sniffing">Sniffer Mode</string>
-    <string name="force_domain">Force Domain</string>
-    <string name="skip_domain">Skip Domain</string>
-    <string name="disable_sniffer">Disable Sniffer</string>
-    <string name="sniffer_config">Load Sniffer From Config</string>
-    <string name="sniffer_override">Override Sniffer Config</string>
-    <string name="geox_url_setting">GeoX Url Setting</string>
-    <string name="geox_geoip">GeoIp Url</string>
-    <string name="geox_mmdb">MMDB Url</string>
-    <string name="geox_geosite">Geosite Url</string>
-    <string name="prefer_h3">Prefer h3</string>
-    <string name="port_whitelist">Port Whitelist</string>
-    <string name="geox_files" >Geo Files</string>
+    <string name="sniffing">嗅探模式</string>
+    <string name="force_domain">强制域名</string>
+    <string name="skip_domain">跳过域名</string>
+    <string name="disable_sniffer">禁用 Sniffer</string>
+    <string name="sniffer_config">从配置加载 Sniffer</string>
+    <string name="sniffer_override">覆写 Sniffer 配置</string>
+    <string name="geox_url_setting">GeoX 地址设置</string>
+    <string name="geox_geoip">GeoIP 地址</string>
+    <string name="geox_mmdb">MMDB 地址</string>
+    <string name="geox_geosite">Geosite 地址</string>
+    <string name="prefer_h3">优先 HTTP/3</string>
+    <string name="port_whitelist">端口白名单</string>
+    <string name="geox_files" >Geo 文件</string>
     <string name="import_geoip_file">导入 GeoIP 数据库</string>
-    <string name="press_to_import">Press to import...</string>
+    <string name="press_to_import">点击导入…</string>
     <string name="import_geosite_file">导入 GeoSite 数据库</string>
     <string name="import_country_file">导入 Country 数据库</string>
     <string name="geofile_import_failed">导入失败</string>
@@ -247,12 +247,12 @@
     <string name="geofile_imported"> formatted="false">%1$s 已导入</string>
     <string name="toast_profile_updated_complete"> formatted="false">更新配置 %s 成功</string>
     <string name="toast_profile_updated_failed"> formatted="false">更新配置 %1$s 失败: %2$s</string>
-    <string name="external_control_activity">External Control</string>
+    <string name="external_control_activity">外部控制</string>
     <string name="external_control_started">VPN服务已启动</string>
     <string name="external_control_stopped">VPN服务已停止</string>
-    <string name="force_dns_mapping">Force DNS Mapping</string>
-    <string name="parse_pure_ip">Parse Pure IP</string>
-    <string name="override_destination">Override Destination</string>
+    <string name="force_dns_mapping">强制 DNS 映射</string>
+    <string name="parse_pure_ip">解析纯 IP</string>
+    <string name="override_destination">覆写目标地址</string>
 
     <!-- LinkVPN v2 redesign（中文） -->
     <string name="linkvpn_tap_to_connect">点击连接</string>
@@ -284,14 +284,12 @@
     <string name="linkvpn_privacy_terms">《隐私政策》及《用户协议》</string>
     <string name="linkvpn_and">及</string>
     <string name="hc_sure">确定</string>
-    <string name="hc_automatic_selection">自动选择</string>
     <string name="hc_cancel">取消</string>
     <string name="hc_hint">提示</string>
     <string name="hc_0_8_yuan_day">0.8元/天</string>
     <string name="hc_request_failed">请求失败</string>
     <string name="hc_disposable">一次性</string>
     <string name="hc_paid">已支付</string>
-    <string name="hc_smart_mode">智能模式</string>
     <string name="hc_available_online">在线可用</string>
     <string name="hc_buy_a_subscription">购买订阅</string>
     <string name="hc_my_work_order">我的工单</string>
@@ -322,7 +320,6 @@
     <string name="hc_paid_for_two_years">两年付</string>
     <string name="hc_pay_in_three_years">三年付</string>
     <string name="hc_one_time_payment">一次性付</string>
-    <string name="hc_the_node_data_is_refreshed_success">刷新节点数据成功，请重新点击连接VPN</string>
     <string name="hc_please_enter_the_title_of_the_work">请输入工单标题</string>
     <string name="hc_please_enter_the_work_order_conten">请输入工单内容</string>
     <string name="hc_submit">提  交</string>
@@ -508,7 +505,6 @@
     <string name="hc_current_status_closed">当前状态： 已关闭</string>
     <string name="hc_time_out">超时</string>
     <string name="hc_please_wait">请稍等...</string>
-    <string name="hc_global_mode">全局模式</string>
     <string name="linkvpn_language">语言</string>
     <string name="linkvpn_language_system">跟随系统</string>
     <string name="allow_origins">外部控制器允许来源</string>
@@ -521,4 +517,5 @@
     <string name="tun_stack_mixed">混合堆栈</string>
     <string name="tun_stack_mode">堆栈模式</string>
     <string name="tun_stack_system">系统堆栈</string>
+    <string name="raw_cn">国内直连</string>
 </resources>

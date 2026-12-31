@@ -22,7 +22,7 @@
                 android:textSize="12sp"
                 android:textColor="@color/black"
                 android:textStyle="bold"
-                android:text="微信支付宝ssssss"
+                android:text="@string/hc_wechat_alipay_ssssss"
                 android:layout_marginTop="4dp"
                 android:layout_marginBottom="4dp"/>
 
@@ -33,7 +33,7 @@
                 android:layout_height="wrap_content"
                 android:textSize="14sp"
                 android:textColor="@color/black"
-                android:text="手续费:2%"
+                android:text="@string/hc_handling_fee_2"
                 android:textStyle="normal"/>
 
         </LinearLayout>

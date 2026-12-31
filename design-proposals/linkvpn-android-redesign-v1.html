@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkVPN · Android 界面重设计原型 v1</title>
+<style>
+  :root{
+    --bg:#070D1B;
+    --surface:#101B33;
+    --surface-2:#16233F;
+    --stroke:rgba(255,255,255,.07);
+    --stroke-2:rgba(255,255,255,.14);
+    --text:#EAF1FF;
+    --muted:#8A9ABE;
+    --faint:#5E6E92;
+    --blue:#3BA8FF;
+    --cyan:#4BE3FF;
+    --teal:#3EE8C5;
+    --grad:linear-gradient(135deg,#39D2FF,#2F7BF6);
+    --font:"Noto Sans SC","Noto Sans CJK SC",Roboto,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:var(--font);
+    color:var(--text);
+    background:
+      radial-gradient(90% 40% at 50% 0%, #10193a 0%, transparent 70%),
+      #0a0f1c;
+    -webkit-font-smoothing:antialiased;
+    padding:28px 24px 64px;
+  }
+  .page{max-width:1000px;margin:0 auto}
+
+  /* ── page header ── */
+  .eyebrow{font-size:12px;letter-spacing:2px;color:var(--cyan);text-transform:uppercase;font-weight:600}
+  h1{font-size:28px;line-height:1.25;margin:8px 0 6px;font-weight:700;letter-spacing:.3px}
+  .lede{color:var(--muted);font-size:14px;line-height:1.7;margin:0 0 20px;max-width:640px}
+
+  /* ── tabs ── */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .tabs button{
+    font-family:inherit;font-size:13px;font-weight:600;color:var(--muted);
+    background:rgba(255,255,255,.04);border:1px solid var(--stroke);
+    padding:9px 16px;border-radius:999px;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .tabs button:hover{color:var(--text);border-color:var(--stroke-2)}
+  .tabs button.is-active{color:#04122A;background:var(--grad);border-color:transparent}
+
+  /* ── stage ── */
+  .stage{display:flex;gap:36px;align-items:flex-start}
+  @media (max-width:900px){.stage{flex-direction:column;align-items:center}}
+
+  /* ── phone ── */
+  .phone{
+    position:relative;flex:none;width:360px;height:800px;border-radius:44px;
+    border:1px solid rgba(255,255,255,.13);
+    box-shadow:0 40px 90px -24px rgba(0,0,0,.8), 0 0 0 8px #0c1222;
+    overflow:hidden;
+    background:radial-gradient(130% 60% at 50% 0%, #1A2E58 0%, #0A1226 55%, #070D1B 100%);
+    display:flex;flex-direction:column;
+  }
+  .statusbar{
+    height:34px;flex:none;display:flex;align-items:center;justify-content:space-between;
+    padding:0 22px;font-size:13px;font-weight:600;color:#fff;
+  }
+  .sb-right{display:flex;align-items:center;gap:6px;color:#fff}
+  .sb-right svg{display:block}
+  .screen{flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+  .screen[hidden]{display:none}
+  .home-indicator{
+    position:absolute;left:50%;bottom:10px;transform:translateX(-50%);
+    width:120px;height:4px;border-radius:2px;background:rgba(255,255,255,.35);
+  }
+
+  /* ── appbar ── */
+  .appbar{height:52px;flex:none;display:flex;align-items:center;padding:0 16px;margin-top:4px}
+  .brand{display:flex;align-items:center;gap:8px}
+  .brand-mark{width:26px;height:26px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(57,210,255,.35))}
+  .brand-name{font-size:17px;font-weight:650;letter-spacing:.3px}
+  .appbar-actions{margin-left:auto;display:flex;gap:8px}
+  .icon-btn{
+    width:36px;height:36px;border-radius:50%;border:none;cursor:pointer;
+    background:rgba(255,255,255,.06);color:#A9B9D9;display:grid;place-items:center;
+    transition:background .18s ease, color .18s ease;
+  }
+  .icon-btn:hover{background:rgba(255,255,255,.11);color:var(--text)}
+  .icon-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+
+  /* ── hero ── */
+  .hero{display:flex;flex-direction:column;align-items:center;margin-top:14px}
+  .power{
+    position:relative;width:208px;height:208px;border-radius:50%;border:none;padding:0;background:none;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+  }
+  .power:focus-visible{outline:2px solid var(--cyan);outline-offset:6px}
+  .power .ring{
+    position:absolute;inset:0;border-radius:50%;
+    background:linear-gradient(160deg,#2B3654,#1A2338);
+    transition:background .35s ease, box-shadow .35s ease;
+  }
+  .power .core{
+    position:absolute;inset:12px;border-radius:50%;
+    background:radial-gradient(circle at 50% 30%, #1D2B4C, #0A1224 72%);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    color:var(--muted);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+    transition:color .3s ease, box-shadow .3s ease;
+  }
+  .power .power-icon{width:46px;height:46px;display:block}
+  .power .power-label{font-size:14px;font-weight:600;letter-spacing:.3px}
+  .phone[data-state="connected"] .power .ring{
+    background:conic-gradient(from 200deg,#3EE8C5,#39D2FF,#4A7CFF,#3EE8C5);
+    box-shadow:0 0 46px rgba(57,210,255,.30);
+  }
+  .phone[data-state="connected"] .power .core{
+    color:#5CF0D2;
+    box-shadow:inset 0 0 24px rgba(62,232,197,.10), inset 0 1px 0 rgba(255,255,255,.08);
+  }
+  .phone[data-state="connected"] .power::before{
+    content:"";position:absolute;inset:-14px;border-radius:50%;
+    box-shadow:0 0 60px 8px rgba(57,210,255,.22);
+    animation:breathe 2.8s ease-in-out infinite;
+    pointer-events:none;
+  }
+  @keyframes breathe{
+    0%,100%{opacity:.55;transform:scale(1)}
+    50%{opacity:1;transform:scale(1.03)}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .phone[data-state="connected"] .power::before{animation:none}
+    *{transition:none !important}
+  }
+
+  .status{text-align:center;margin-top:16px}
+  .status-title{font-size:22px;font-weight:700;letter-spacing:.6px;display:flex;align-items:center;justify-content:center;gap:8px}
+  .status-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px rgba(62,232,197,.8);display:none}
+  .phone[data-state="connected"] .status-dot{display:inline-block}
+  .status-sub{font-size:13px;color:var(--muted);margin-top:5px;letter-spacing:.2px}
+
+  /* ── stack ── */
+  .stack{margin-top:20px;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px;overflow-y:auto}
+  .card{
+    display:flex;align-items:center;gap:12px;width:100%;
+    background:var(--surface);border:1px solid var(--stroke);border-radius:16px;
+    padding:13px 15px;font-family:inherit;color:inherit;text-align:left;
+  }
+  button.card{cursor:pointer;transition:background .18s ease,border-color .18s ease}
+  button.card:hover{background:var(--surface-2);border-color:var(--stroke-2)}
+  button.card:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  .node-ic{
+    width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;
+    background:rgba(59,168,255,.15);color:#58BFFF;
+  }
+  .node-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .node-text .k{font-size:12px;color:var(--muted);letter-spacing:.3px}
+  .node-text .v{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chev{margin-left:auto;color:var(--faint);flex:none}
+
+  /* stats */
+  .stats{padding:14px 4px}
+  .stat{flex:1;display:flex;flex-direction:column;gap:4px;padding:0 12px}
+  .stat-k{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
+  .stat-k svg{width:12px;height:12px}
+  .stat-v{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:.2px}
+  .stat-v i{font-style:normal;font-size:11.5px;font-weight:500;color:var(--muted);margin-left:3px}
+  .stat-sep{width:1px;align-self:stretch;background:var(--stroke);margin:2px 0}
+  .phone[data-state="stopped"] .stats{display:none}
+
+  /* mode segmented */
+  .mode-label{font-size:12px;color:var(--muted);letter-spacing:.4px;margin:2px 2px 8px}
+  .segmented{
+    display:flex;gap:4px;background:rgba(255,255,255,.045);
+    border:1px solid var(--stroke);border-radius:14px;padding:4px;
+  }
+  .seg{
+    flex:1;height:36px;border:none;border-radius:10px;background:transparent;
+    color:var(--muted);font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;
+    transition:background .18s ease,color .18s ease;
+  }
+  .seg:hover{color:var(--text)}
+  .seg.is-active{background:rgba(59,168,255,.18);color:#8FD0FF;box-shadow:inset 0 0 0 1px rgba(59,168,255,.28)}
+  .seg:focus-visible{outline:2px solid var(--cyan);outline-offset:1px}
+
+  /* ad placeholder */
+  .ad-card{
+    position:relative;height:120px;border-radius:16px;overflow:hidden;flex:none;
+    border:1px solid var(--stroke);
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(75,227,255,.16) 0%, transparent 55%),
+      linear-gradient(120deg,#16233F 0%, #0F1A31 70%);
+    display:flex;align-items:flex-end;padding:14px 16px;
+  }
+  .ad-card::after{
+    content:"";position:absolute;right:-26px;top:-26px;width:150px;height:150px;border-radius:50%;
+    border:14px solid rgba(59,168,255,.10);
+  }
+  .ad-tag{
+    position:absolute;top:10px;right:12px;font-size:10px;letter-spacing:.5px;color:var(--muted);
+    background:rgba(0,0,0,.32);border:1px solid var(--stroke);border-radius:6px;padding:2px 6px;
+  }
+  .ad-title{font-size:15px;font-weight:650}
+  .ad-sub{font-size:11.5px;color:var(--muted);margin-top:3px}
+
+  /* ── login ── */
+  .login-screen{padding:0 24px}
+  .login-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:auto;padding-top:20px;position:relative}
+  .login-head::before{
+    content:"";position:absolute;top:-30px;width:220px;height:220px;border-radius:50%;
+    background:radial-gradient(circle, rgba(57,210,255,.18) 0%, transparent 68%);
+    pointer-events:none;
+  }
+  .login-logo{width:92px;height:92px;object-fit:contain;position:relative}
+  .login-head h1{font-size:22px;font-weight:700;margin:14px 0 6px;letter-spacing:.4px}
+  .login-head p{font-size:13px;color:var(--muted);margin:0}
+  .login-form{display:flex;flex-direction:column;margin-top:28px}
+  .field{
+    display:flex;align-items:center;gap:10px;height:52px;padding:0 14px;
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);
+    border-radius:14px;margin-bottom:12px;color:var(--faint);
+    transition:border-color .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .field:focus-within{border-color:rgba(90,190,255,.6);box-shadow:0 0 0 3px rgba(59,168,255,.13);background:rgba(255,255,255,.07)}
+  .field svg{width:18px;height:18px;flex:none;color:var(--faint)}
+  .field:focus-within svg{color:var(--blue)}
+  .field input{
+    flex:1;min-width:0;height:100%;background:transparent;border:none;outline:none;
+    color:var(--text);font-family:inherit;font-size:15px;
+  }
+  .field input::placeholder{color:var(--faint)}
+  .field input:-webkit-autofill{-webkit-text-fill-color:var(--text);-webkit-box-shadow:0 0 0 100px #101B33 inset;border-radius:14px}
+  .eye{
+    width:34px;height:34px;border:none;background:none;color:var(--faint);cursor:pointer;
+    display:grid;place-items:center;border-radius:8px;
+  }
+  .eye:hover{color:var(--text)}
+  .eye:focus-visible{outline:2px solid var(--cyan)}
+  .eye svg{width:18px;height:18px}
+
+  .agree{display:flex;align-items:flex-start;gap:8px;margin:6px 2px 20px;font-size:12px;color:var(--muted);line-height:1.55;cursor:pointer;user-select:none}
+  .agree input{position:absolute;opacity:0;pointer-events:none}
+  .agree .cb-box{
+    width:17px;height:17px;flex:none;margin-top:1px;border-radius:5px;
+    border:1.5px solid rgba(255,255,255,.28);display:grid;place-items:center;
+    transition:all .15s ease;color:transparent;
+  }
+  .agree input:checked + .cb-box{background:var(--grad);border-color:transparent;color:#04122A}
+  .agree input:focus-visible + .cb-box{outline:2px solid var(--cyan);outline-offset:2px}
+  .agree a{color:#6FB8FF;text-decoration:none}
+  .agree a:hover{text-decoration:underline}
+
+  .cta{
+    height:52px;border:none;border-radius:15px;cursor:pointer;
+    background:var(--grad);color:#04122A;font-family:inherit;font-size:16px;font-weight:700;letter-spacing:2px;
+    box-shadow:0 10px 26px -8px rgba(47,123,246,.55);
+    transition:transform .12s ease, box-shadow .18s ease, filter .18s ease;
+  }
+  .cta:hover{filter:brightness(1.06)}
+  .cta:active{transform:translateY(1px)}
+  .cta:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+  .alt{text-align:center;font-size:13px;color:var(--muted);margin-top:18px}
+  .alt a{color:#6FB8FF;text-decoration:none;font-weight:600}
+  .alt a:hover{text-decoration:underline}
+  .login-foot{margin-top:auto;padding:18px 0 30px;text-align:center;font-size:11px;color:var(--faint);letter-spacing:.4px}
+
+  /* ── notes panel ── */
+  .notes{flex:1;min-width:0;max-width:520px}
+  .notes h2{font-size:18px;margin:0 0 4px;font-weight:700}
+  .notes .nsub{font-size:13px;color:var(--muted);margin:0 0 16px}
+  .notes ol{list-style:none;counter-reset:n;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .notes li{
+    position:relative;padding:12px 14px 12px 42px;border-radius:13px;
+    background:rgba(255,255,255,.035);border:1px solid var(--stroke);
+  }
+  .notes li::before{
+    counter-increment:n;content:counter(n);
+    position:absolute;left:12px;top:13px;width:22px;height:22px;border-radius:7px;
+    display:grid;place-items:center;font-size:11px;font-weight:700;color:#04122A;background:var(--grad);
+  }
+  .notes li b{display:block;font-size:13.5px;margin-bottom:3px;font-weight:650}
+  .notes li span{display:block;font-size:12.5px;line-height:1.65;color:var(--muted)}
+
+  .tokens{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+  .tok{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--stroke);padding:5px 9px;border-radius:8px;font-variant-numeric:tabular-nums}
+  .tok i{width:12px;height:12px;border-radius:4px;display:block;flex:none}
+
+  /* ── before strip ── */
+  .before{margin-top:48px;border-top:1px solid var(--stroke);padding-top:24px}
+  .before h2{font-size:16px;margin:0 0 4px;font-weight:700}
+  .before p{font-size:12.5px;color:var(--muted);margin:0 0 16px}
+  .before-row{display:flex;gap:16px;flex-wrap:wrap}
+  .before-row figure{margin:0;flex:none}
+  .before-row img{width:170px;border-radius:14px;border:1px solid var(--stroke);display:block}
+  .before-row figcaption{font-size:11.5px;color:var(--muted);margin-top:7px;text-align:center}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">LinkVPN · Android UI 提案 v1</div>
+    <h1>主界面重设计：把「连接」放回 C 位</h1>
+    <p class="lede">基于真机现状（已连接 / 未连接 / 登录页三张实拍截图）重排的界面方案。沿用「盾环」品牌：深海军蓝夜色 + 电光青蓝渐变，去掉平灰底与杂乱装饰，让状态、节点、速率、模式四件事一眼读清。下面可以点圆钮切换连接状态，也可以切到登录页。</p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="原型页面切换">
+    <button type="button" data-screen="connected" class="is-active" role="tab" aria-selected="true">主界面 · 已连接</button>
+    <button type="button" data-screen="stopped" role="tab" aria-selected="false">主界面 · 未连接</button>
+    <button type="button" data-screen="login" role="tab" aria-selected="false">登录页</button>
+  </div>
+
+  <div class="stage">
+    <!-- ══════════ PHONE ══════════ -->
+    <div class="phone" id="phone" data-state="connected" data-screen="main" aria-label="LinkVPN 手机原型">
+
+      <div class="statusbar">
+        <span>1:34</span>
+        <span class="sb-right">
+          <svg width="15" height="11" viewBox="0 0 15 11" fill="none" aria-hidden="true"><path d="M1 4.2C3.8 1.6 11.2 1.6 14 4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M3.5 6.4C5.4 4.7 9.6 4.7 11.5 6.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="7.5" cy="9.4" r="1.1" fill="currentColor"/></svg>
+          <svg width="13" height="11" viewBox="0 0 13 11" fill="none" aria-hidden="true"><rect x="0.5" y="7" width="2.2" height="3.5" rx=".6" fill="currentColor"/><rect x="3.8" y="5" width="2.2" height="5.5" rx=".6" fill="currentColor"/><rect x="7.1" y="2.8" width="2.2" height="7.7" rx=".6" fill="currentColor"/><rect x="10.4" y="0.5" width="2.2" height="10" rx=".6" fill="currentColor"/></svg>
+          <svg width="21" height="11" viewBox="0 0 21 11" fill="none" aria-hidden="true"><rect x="0.6" y="0.6" width="17" height="9.8" rx="2.6" stroke="currentColor" stroke-width="1.2" opacity=".5"/><rect x="2.2" y="2.2" width="11.5" height="6.6" rx="1.4" fill="#4ADE80"/><rect x="18.8" y="3.6" width="1.6" height="3.8" rx=".8" fill="currentColor" opacity=".5"/></svg>
+        </span>
+      </div>
+
+      <!-- ── MAIN PANE ── -->
+      <div class="screen" data-pane="main">
+        <header class="appbar">
+          <div class="brand">
+            <img class="brand-mark" src="assets/linkvpn-splash-logo.png" alt="LinkVPN 标志">
+            <span class="brand-name">LinkVPN</span>
+          </div>
+          <div class="appbar-actions">
+            <button type="button" class="icon-btn" aria-label="客服">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v3a2 2 0 0 0 2 2h1v-5H6a2 2 0 0 0-2 2Z" fill="none"/><path d="M20 13v3a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2Z"/><path d="M17 18v1a2 2 0 0 1-2 2h-3"/></svg>
+            </button>
+            <button type="button" class="icon-btn" aria-label="更多设置">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M4 12h16"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+            </button>
+          </div>
+        </header>
+
+        <section class="hero">
+          <button type="button" class="power" id="powerBtn" aria-pressed="true" aria-label="切换连接状态">
+            <span class="ring"></span>
+            <span class="core">
+              <svg class="power-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.5a8 8 0 1 0 11.4 0"/></svg>
+              <span class="power-label" id="powerLabel">点击断开</span>
+            </span>
+          </button>
+          <div class="status" aria-live="polite">
+            <div class="status-title"><span class="status-dot" aria-hidden="true"></span><span id="statusTitle">已连接</span></div>
+            <div class="status-sub" id="statusSub">已加密 · 连接 00:12:34</div>
+          </div>
+        </section>
+
+        <div class="stack">
+          <button type="button" class="card node" aria-label="选择节点">
+            <span class="node-ic" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9Z"/></svg>
+            </span>
+            <span class="node-text">
+              <span class="k">当前节点</span>
+              <span class="v">自动选择 · 最优线路</span>
+            </span>
+            <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+
+          <div class="card stats" id="statsCard" aria-label="实时速率，示例数据">
+            <div class="stat">
+              <span class="stat-k"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 10V2M2.5 5.5 6 2l3.5 3.5" stroke="#3EE8C5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>上传</span>
+              <span class="stat-v"><b id="upVal">1.2</b><i>MB/s</i></span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-k"><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 2v8M2.5 6.5 6 10l3.5-3.5" stroke="#39D2FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>下载</span>
+              <span class="stat-v"><b id="downVal">3.4</b><i>MB/s</i></span>
+            </div>
+          </div>
+
+          <div class="mode-wrap">
+            <div class="mode-label">路由模式</div>
+            <div class="segmented" role="tablist" aria-label="路由模式">
+              <button type="button" class="seg is-active" role="tab" aria-selected="true">智能模式</button>
+              <button type="button" class="seg" role="tab" aria-selected="false">全局模式</button>
+              <button type="button" class="seg" role="tab" aria-selected="false">直连模式</button>
+            </div>
+          </div>
+
+          <div class="ad-card" aria-label="广告位占位">
+            <span class="ad-tag">广告 · 占位</span>
+            <div class="ad-copy">
+              <div class="ad-title">推广 Banner</div>
+              <div class="ad-sub">120dp 高 · 替换为运营图（建议 1280×457）</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── LOGIN PANE ── -->
+      <div class="screen login-screen" data-pane="login" hidden>
+        <header class="login-head">
+          <img class="login-logo" src="assets/linkvpn-splash-logo.png" alt="LinkVPN 标志">
+          <h1>欢迎使用 LinkVPN</h1>
+          <p>全球网络加速，注册即享免费试用</p>
+        </header>
+        <form class="login-form" novalidate>
+          <label class="field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            <input type="email" name="email" placeholder="请输入邮箱地址" autocomplete="email">
+          </label>
+          <label class="field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
+            <input type="password" name="password" id="pwdInput" placeholder="请输入密码" autocomplete="current-password">
+            <button type="button" class="eye" id="eyeBtn" aria-label="显示密码" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/><path id="eyeSlash" d="M4 20 20 4"/></svg>
+            </button>
+          </label>
+
+          <label class="agree">
+            <input type="checkbox" id="agree">
+            <span class="cb-box" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M2 6.2 5 9l5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>我已阅读并同意 <a href="#" onclick="return false">《隐私政策》</a> 及 <a href="#" onclick="return false">《用户协议》</a></span>
+          </label>
+
+          <button type="submit" class="cta">登 录</button>
+          <div class="alt">还没有账户？<a href="#" onclick="return false">立即注册</a></div>
+        </form>
+        <div class="login-foot">© 2026 · LinkVPN</div>
+      </div>
+
+      <div class="home-indicator" aria-hidden="true"></div>
+    </div>
+
+    <!-- ══════════ NOTES ══════════ -->
+    <aside class="notes">
+      <h2 id="notesTitle">主界面 · 已连接</h2>
+      <p class="nsub" id="notesSub">连接后：一键看清状态、节点、速率、模式</p>
+      <ol id="notesList"></ol>
+      <div class="tokens" aria-label="设计 token">
+        <span class="tok"><i style="background:#070D1B"></i>底色 #070D1B</span>
+        <span class="tok"><i style="background:#101B33"></i>卡片 #101B33</span>
+        <span class="tok"><i style="background:#3BA8FF"></i>主蓝 #3BA8FF</span>
+        <span class="tok"><i style="background:#4BE3FF"></i>青 #4BE3FF</span>
+        <span class="tok"><i style="background:#3EE8C5"></i>已连接 #3EE8C5</span>
+        <span class="tok"><i style="background:#8A9ABE"></i>次要文字 #8A9ABE</span>
+        <span class="tok">圆角 16dp</span>
+        <span class="tok">连接钮 208dp</span>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ══════════ BEFORE ══════════ -->
+  <section class="before">
+    <h2>现状 Before（真机实拍）</h2>
+    <p>2026-12-30 真机截屏 · Lenovo 1080×2400（360×800dp）· 以便对照改动点</p>
+    <div class="before-row">
+      <figure><img src="screens/before-main-connected.png" alt="现状 · 已连接"><figcaption>现状 · 已连接</figcaption></figure>
+      <figure><img src="screens/before-main-stopped.png" alt="现状 · 未连接"><figcaption>现状 · 未连接</figcaption></figure>
+      <figure><img src="screens/before-login.png" alt="现状 · 登录页"><figcaption>现状 · 登录页</figcaption></figure>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  const phone = document.getElementById('phone');
+  const powerBtn = document.getElementById('powerBtn');
+  const powerLabel = document.getElementById('powerLabel');
+  const statusTitle = document.getElementById('statusTitle');
+  const statusSub = document.getElementById('statusSub');
+  const upVal = document.getElementById('upVal');
+  const downVal = document.getElementById('downVal');
+  const tabs = Array.from(document.querySelectorAll('.tabs button'));
+  const panes = { main: document.querySelector('[data-pane="main"]'), login: document.querySelector('[data-pane="login"]') };
+  const notesTitle = document.getElementById('notesTitle');
+  const notesSub = document.getElementById('notesSub');
+  const notesList = document.getElementById('notesList');
+
+  const NOTES = {
+    connected: {
+      title:'主界面 · 已连接',
+      sub:'连接后：一键看清状态、节点、速率、模式',
+      items:[
+        ['连接按钮成为唯一主角','208dp 圆环居中，电光青→蓝渐变环 + 柔光呼吸（2.8s，可降级为静态），取代原来的绿色 Lottie 图。'],
+        ['全套深海军蓝','#070D1B → #1A2E58 渐变底，与「盾环」Logo 同源；去掉 #2A2A2A 平灰底和页面底部那条绿色弧。'],
+        ['顶栏收敛','左：Logo 26dp + LinkVPN 字标；右：客服 / 更多两个 36dp 单色圆钮，取代原来的彩色 AI 图标，配色统一。'],
+        ['节点卡片常驻','地球图标 +「当前节点」小标 + 节点名，15sp/600，一眼可读；原界面连接后才出现。'],
+        ['新增实时速率','↑ 上传 / ↓ 下载，等宽数字。数据可直连现有 setUploadedSeep / setDownloadedSeep；原界面没有任何速率展示。'],
+        ['模式改分段控件','智能 / 全局 / 直连 三段常驻可见，替代原「Rule Mode → 弹层」的两步操作。'],
+        ['广告位后置减高','180dp → 120dp，从顶部移到底部；品牌化占位图替代随机配图。原 banner 一屏就抢走了连接按钮的注意力。'],
+        ['文案统一中文','原界面在英文 locale 下显示 Running / Stopped / Rule Mode：默认 values/strings.xml 应直接写中文（或明确跟随系统）。']
+      ]
+    },
+    stopped: {
+      title:'主界面 · 未连接',
+      sub:'中性态：不慌、不空，告诉你下一步做什么',
+      items:[
+        ['未连接要有「静」的样子','圆环与电源图标用低饱和蓝灰（#2B3654 → #1A2338），不要原来的白底黑字，廉价感主要来自那里。'],
+        ['状态文案清晰','「未连接」+「点击上方按钮，一键开启保护」，无状态小图标也能读懂。'],
+        ['节点卡片仍可点','未连接时也能提前选节点；统计卡隐藏，避免空数据占位。'],
+        ['模式控件常驻','三段式分段控件在两种状态都在，不随连接隐藏。'],
+        ['顺序不变','顶栏 → 连接钮 → 节点 → 模式 → 广告；两态只增减「速率卡」，布局不跳动。']
+      ]
+    },
+    login: {
+      title:'登录页',
+      sub:'把纯白默认页换成同一套品牌语言',
+      items:[
+        ['深色品牌化','深海军蓝渐变 + Logo 柔光，取代纯白默认页；与主界面同一个世界。'],
+        ['输入框 52dp','14dp 圆角、半透明白 5% 底 + 1dp 边框；聚焦时青色描边 + 3dp 柔光，图标/占位色一致。'],
+        ['主按钮改渐变','电光蓝渐变、52dp 高、15dp 圆角、克制投影；取代原来的 #6495ED 直角默认按钮。'],
+        ['协议行自绘复选框','17dp 圆角方框 + 12sp 文案，链接用青色；原来的系统 Checkbox 视觉过重。'],
+        ['Logo 去掉白底方块','透明标志直接落在深色上 + 径向柔光；原 160dp 白底圆角方块像没加载完。'],
+        ['保留既有元素','密码可见性切换、注册入口、© 2026 · LinkVPN 页脚都保留，只改视觉与节奏（24dp 页边距）。']
+      ]
+    }
+  };
+
+  function renderNotes(key){
+    const n = NOTES[key];
+    if(!n) return;
+    notesTitle.textContent = n.title;
+    notesSub.textContent = n.sub;
+    notesList.innerHTML = '';
+    n.items.forEach(function(it){
+      const li = document.createElement('li');
+      const b = document.createElement('b');
+      b.textContent = it[0];
+      const s = document.createElement('span');
+      s.textContent = it[1];
+      li.appendChild(b); li.appendChild(s);
+      notesList.appendChild(li);
+    });
+  }
+
+  /* ── state ── */
+  let elapsed = 12*60 + 34;
+  let timer = null;
+
+  function fmt(sec){
+    const h = Math.floor(sec/3600), m = Math.floor(sec%3600/60), s = sec%60;
+    const p = function(x){ return String(x).padStart(2,'0'); };
+    return p(h)+':'+p(m)+':'+p(s);
+  }
+
+  function applyState(state){
+    phone.dataset.state = state;
+    const on = state === 'connected';
+    powerLabel.textContent = on ? '点击断开' : '点击连接';
+    statusTitle.textContent = on ? '已连接' : '未连接';
+    statusSub.textContent = on ? '已加密 · 连接 ' + fmt(elapsed) : '点击上方按钮，一键开启保护';
+    powerBtn.setAttribute('aria-pressed', String(on));
+    if(on){ startTimer(); pulseSpeeds(); } else { stopTimer(); }
+  }
+
+  function startTimer(){
+    stopTimer();
+    timer = setInterval(function(){
+      if(phone.dataset.state !== 'connected' || phone.dataset.screen !== 'main') return;
+      elapsed++;
+      statusSub.textContent = '已加密 · 连接 ' + fmt(elapsed);
+    }, 1000);
+  }
+  function stopTimer(){ if(timer){ clearInterval(timer); timer = null; } }
+  function pulseSpeeds(){
+    if(phone.dataset.state !== 'connected') return;
+    upVal.textContent = (0.6 + Math.random()*3.6).toFixed(1);
+    downVal.textContent = (1.2 + Math.random()*8.2).toFixed(1);
+  }
+  setInterval(function(){
+    if(phone.dataset.state === 'connected' && phone.dataset.screen === 'main') pulseSpeeds();
+  }, 1600);
+
+  powerBtn.addEventListener('click', function(){
+    const next = phone.dataset.state === 'connected' ? 'stopped' : 'connected';
+    if(next === 'connected') elapsed = 0;
+    applyState(next);
+    setActiveTab(next);
+    renderNotes(next);
+  });
+
+  function setActiveTab(key){
+    tabs.forEach(function(t){
+      const on = t.dataset.screen === key;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', String(on));
+    });
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      const key = t.dataset.screen;
+      setActiveTab(key);
+      renderNotes(key);
+      if(key === 'login'){
+        phone.dataset.screen = 'login';
+        panes.main.hidden = true;
+        panes.login.hidden = false;
+        stopTimer();
+      } else {
+        phone.dataset.screen = 'main';
+        panes.login.hidden = true;
+        panes.main.hidden = false;
+        if(key === 'connected') elapsed = 12*60 + 34;
+        if(key === 'stopped') elapsed = 0;
+        applyState(key);
+      }
+    });
+  });
+
+  /* mode segmented */
+  document.querySelectorAll('.seg').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.seg').forEach(function(b){
+        b.classList.remove('is-active');
+        b.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-selected','true');
+    });
+  });
+
+  /* login interactions */
+  const pwd = document.getElementById('pwdInput');
+  const eyeBtn = document.getElementById('eyeBtn');
+  const eyeSlash = document.getElementById('eyeSlash');
+  eyeBtn.addEventListener('click', function(){
+    const show = pwd.type === 'password';
+    pwd.type = show ? 'text' : 'password';
+    eyeBtn.setAttribute('aria-pressed', String(show));
+    eyeBtn.setAttribute('aria-label', show ? '隐藏密码' : '显示密码');
+    eyeSlash.style.display = show ? 'none' : '';
+  });
+  document.querySelector('.login-form').addEventListener('submit', function(e){ e.preventDefault(); });
+
+  /* init */
+  renderNotes('connected');
+  applyState('connected');
+})();
+</script>
+</body>
+</html>

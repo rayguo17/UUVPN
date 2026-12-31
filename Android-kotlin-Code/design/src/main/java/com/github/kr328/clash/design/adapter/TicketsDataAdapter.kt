@@ -81,11 +81,11 @@ class TicketViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
 
         creationTimeTextView.text = "创建时间： ${formatTimestamp(data.created_at ?: 0)}"
         if (data.status == 0){
-            statusTextView.text = "当前状态： 待回复"
+            statusTextView.text = itemView.context.getString(R.string.hc_current_status_awaiting_reply_2)
             closeButton.visibility = View.VISIBLE
 
         }else{
-            statusTextView.text = "当前状态： 已关闭"
+            statusTextView.text = itemView.context.getString(R.string.hc_current_status_closed)
             closeButton.visibility = View.GONE
         }
 

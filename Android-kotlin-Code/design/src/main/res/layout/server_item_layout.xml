@@ -45,7 +45,7 @@
             android:id="@+id/server_info"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="德国 - 法兰克福 - 免费"
+            android:text="@string/hc_germany_frankfurt_free"
             android:textColor="#888888"
 
             android:textSize="15sp" />
@@ -54,7 +54,7 @@
             android:id="@+id/server_limit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="禁止 BitTorrent"
+            android:text="@string/hc_ban_bittorrent"
             android:textColor="#888888"
             android:textSize="14sp" />
     </LinearLayout>

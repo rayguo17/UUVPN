@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LinkVPN 响应式 · values/dimens.xml 的「小屏基线」改动（<360dp 生效）
+
+  Android 的 sw 限定符只能表达「≥ X」，没法表达「< X」。
+  所以把 values/dimens.xml 里的取值改成小屏基线，再用 values-sw360dp/ 等把常见屏"还原"为 360 的值。
+  只需改下面这些（名字沿用 P0 的 lv_*；其余保持不动）。
+-->
+<resources>
+    <dimen name="lv_page_h_margin">16dp</dimen>   <!-- 原 20：小屏省 4×2 -->
+    <dimen name="lv_ring_size">184dp</dimen>      <!-- 原 208 -->
+    <dimen name="lv_ring_width">11dp</dimen>      <!-- 原 12 -->
+    <dimen name="lv_banner_h">108dp</dimen>       <!-- 原 120 -->
+    <dimen name="lv_logo">24dp</dimen>            <!-- 原 26 -->
+
+    <!-- additions 里的（如果已追加，同时把这些值按小屏基线改小） -->
+    <dimen name="lv_ring_icon">42dp</dimen>       <!-- 原 46 -->
+    <dimen name="lv_ring_label">13sp</dimen>      <!-- 原 14 -->
+    <dimen name="lv_status_title">21sp</dimen>    <!-- 原 22 -->
+    <dimen name="lv_login_pad_h">20dp</dimen>     <!-- 原 24 -->
+    <dimen name="lv_login_logo">80dp</dimen>      <!-- 原 92 -->
+    <dimen name="lv_brand_name">16sp</dimen>      <!-- 原 17 -->
+
+    <!-- 新增 2 个：内容列最大宽 / Hero 顶部间距（默认值，大屏覆盖） -->
+    <dimen name="lv_content_max_width">400dp</dimen>
+    <dimen name="lv_hero_margin_top">8dp</dimen>
+</resources>

@@ -5,13 +5,6 @@
     <string name="tap_to_start">Tap to start</string>
     <string name="running">Running</string>
     <string name="format_traffic_forwarded"> formatted="false">%s Forwarded</string>
-    <string name="no_traffic" translatable="false"> </string>
-    <string name="upload_traffic" translatable="false"> formatted="false">上传 %s</string>
-    <string name="download_traffic" translatable="false"> formatted="false">下载 %s</string>
-
-
-    <string name="animation_running" translatable="false">51a05581.json</string>
-    <string name="animation_stopped" translatable="false">1d2a0fe5.json</string>
 
     <string name="proxy">Proxy</string>
     <string name="direct_mode">Direct Mode</string>
@@ -371,14 +364,12 @@
     <string name="linkvpn_and">" and "</string>
     <string name="clash_wiki"></string>
     <string name="hc_sure">Sure</string>
-    <string name="hc_automatic_selection">automatic selection</string>
     <string name="hc_cancel">Cancel</string>
     <string name="hc_hint">hint</string>
     <string name="hc_0_8_yuan_day">0.8 yuan/day</string>
     <string name="hc_request_failed">Request failed</string>
     <string name="hc_disposable">Disposable</string>
     <string name="hc_paid">paid</string>
-    <string name="hc_smart_mode">Smart mode</string>
     <string name="hc_available_online">Available online</string>
     <string name="hc_buy_a_subscription">Buy a subscription</string>
     <string name="hc_my_work_order">My work order</string>
@@ -409,7 +400,6 @@
     <string name="hc_paid_for_two_years">Paid for two years</string>
     <string name="hc_pay_in_three_years">Pay in three years</string>
     <string name="hc_one_time_payment">One time payment</string>
-    <string name="hc_the_node_data_is_refreshed_success">The node data is refreshed successfully. Please click Connect to VPN again.</string>
     <string name="hc_please_enter_the_title_of_the_work">Please enter the title of the work order</string>
     <string name="hc_please_enter_the_work_order_conten">Please enter the work order content</string>
     <string name="hc_submit">submit</string>
@@ -595,7 +585,6 @@
     <string name="hc_current_status_closed">Current status: Closed</string>
     <string name="hc_time_out">time out</string>
     <string name="hc_please_wait">Please wait...</string>
-    <string name="hc_global_mode">global mode</string>
     <string name="linkvpn_language">Language</string>
     <string name="linkvpn_language_system">Follow system</string>
 </resources>

@@ -132,10 +132,10 @@ class MainActivity : BaseActivity<MainDesign>() {
 
                         withContext(Dispatchers.Main) {
                             showCustomDialog(
-                                title = "提示",
-                                message = "您的订阅已到期，请续费订阅开启服务",
-                                positiveButtonText = "确定",
-                                negativeButtonText = "取消",
+                                title = getString(R.string.hc_hint),
+                                message = getString(R.string.hc_your_subscription_has_expired_plea),
+                                positiveButtonText = getString(R.string.hc_sure),
+                                negativeButtonText = getString(R.string.hc_cancel),
                                 onPositiveClick = {
                                     // 执行确认操作
                                     startActivity(PlansActivity::class.intent)
@@ -159,7 +159,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                 println("Cache expired, requesting new data")
                 // 重新请求数据
                 //requestNewData()
-                LoadingDialog.show(this, "正在更新节点数据...")
+                LoadingDialog.show(this, getString(R.string.hc_updating_node_data))
                 configRequesting()
 
             }
@@ -245,7 +245,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                             MainDesign.Request.OpenModeGlobal ->  withClash {
                                 CoroutineScope(Dispatchers.Main).launch {
                                     PreferenceManager.modeName =  TunnelState.Mode.Global.name
-                                    LoadingDialog.show(this@MainActivity, "正在切换中...")
+                                    LoadingDialog.show(this@MainActivity, getString(R.string.hc_switching))
 
                                     val names = withClash { queryProxyGroupNames(uiStore.proxyExcludeNotSelectable) }
 
@@ -264,7 +264,7 @@ class MainActivity : BaseActivity<MainDesign>() {
 
                                 CoroutineScope(Dispatchers.Main).launch {
                                     PreferenceManager.modeName =  TunnelState.Mode.Rule.name
-                                    LoadingDialog.show(this@MainActivity, "正在切换中...")
+                                    LoadingDialog.show(this@MainActivity, getString(R.string.hc_switching))
                                         withClash {
                                             val o = queryOverride(Clash.OverrideSlot.Session)
                                             o.mode = TunnelState.Mode.Rule
@@ -373,9 +373,9 @@ class MainActivity : BaseActivity<MainDesign>() {
                     withContext(Dispatchers.Main) {
                         LoadingDialog.hide()
                         showCustomDialog(
-                            title = "提示",
-                            message = "初始化失败，请检查配置是否正确",
-                            positiveButtonText = "确定",
+                            title = getString(R.string.hc_hint),
+                            message = getString(R.string.hc_initialization_failed_please_check),
+                            positiveButtonText = getString(R.string.hc_sure),
                             negativeButtonText = "",
                             onPositiveClick = {
                             },
@@ -429,10 +429,10 @@ class MainActivity : BaseActivity<MainDesign>() {
 
                         withContext(Dispatchers.Main) {
                             showCustomDialog(
-                                title = "提示",
-                                message = "您的订阅已到期，请续费订阅开启服务",
-                                positiveButtonText = "确定",
-                                negativeButtonText = "取消",
+                                title = getString(R.string.hc_hint),
+                                message = getString(R.string.hc_your_subscription_has_expired_plea),
+                                positiveButtonText = getString(R.string.hc_sure),
+                                negativeButtonText = getString(R.string.hc_cancel),
                                 onPositiveClick = {
                                     // 执行确认操作
                                     startActivity(PlansActivity::class.intent)
@@ -455,7 +455,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                                     println(">>>>>>>>> 更新节点订阅地址 catch：${e.message}")
                                 }
                                 finally {
-                                    println(">>>>>>>>> 更新节点订阅地址 完成 finally")
+                                    println(getString(R.string.hc_update_node_subscription_address_c_2))
                                 }
                             }
 
@@ -533,7 +533,7 @@ class MainActivity : BaseActivity<MainDesign>() {
         println("当前订阅文件：${activeProfile}")
         if (activeProfile == null ) { //|| !activeProfile.imported
 
-            LoadingDialog.show(this@MainActivity, "正在请求节点数据...")
+            LoadingDialog.show(this@MainActivity, getString(R.string.hc_requesting_node_data))
 
            // showToast("正在请求节点数据....", ToastDuration.Long)
 
@@ -578,7 +578,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                                    }
                                } catch (e: Exception) {
                                    LoadingDialog.hide()
-                                   showExceptionToast("初始化节点数据失败，请检查网络重试")
+                                   showExceptionToast(getString(R.string.hc_failed_to_initialize_node_data_ple))
 
                                }
                                 coroutineScope {
@@ -741,7 +741,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                     //如果切换全局模式，默认 直接主动选择节点 根据缓存来
                     //if (override.mode == TunnelState.Mode.Global){
                         val names =  queryProxyGroupNames(uiStore.proxyExcludeNotSelectable)
-                        println("模式切换>>>>>>>>>>>>>"+names)
+                        println(getString(R.string.hc_mode_switching)+names)
                         if ( names.size > 0){
                             var progxys  = queryProxyGroup(names[0], ProxySort.Default)
 
@@ -752,7 +752,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                                 if ( progxys.proxies.size > 2)
                                 {
 
-                                    val zutuolist = progxys.proxies.filter {  it.title == "自动选择" }
+                                    val zutuolist = progxys.proxies.filter {  it.title == getString(R.string.hc_automatic_selection) }
                                     var  autoNode = ""
                                     if (PreferenceManager.selectnodeName.length > 0){
                                         autoNode = PreferenceManager.selectnodeName
@@ -760,7 +760,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                                     }  else{
                                         if (zutuolist.size > 0){
                                             //说明存在自动选择
-                                            autoNode = "自动选择"
+                                            autoNode = getString(R.string.hc_automatic_selection)
                                         }else{
                                             autoNode = progxys.proxies.first().title
                                         }

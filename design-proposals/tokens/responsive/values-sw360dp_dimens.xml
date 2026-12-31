@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LinkVPN 响应式 · 新建 design/src/main/res/values-sw360dp/dimens.xml
+     恢复成 360 基线（= P0 提交的原值）。覆盖 <360dp 的基线。 -->
+<resources>
+    <dimen name="lv_page_h_margin">20dp</dimen>
+    <dimen name="lv_ring_size">208dp</dimen>
+    <dimen name="lv_ring_width">12dp</dimen>
+    <dimen name="lv_banner_h">120dp</dimen>
+    <dimen name="lv_logo">26dp</dimen>
+    <dimen name="lv_ring_icon">46dp</dimen>
+    <dimen name="lv_ring_label">14sp</dimen>
+    <dimen name="lv_status_title">22sp</dimen>
+    <dimen name="lv_login_pad_h">24dp</dimen>
+    <dimen name="lv_login_logo">92dp</dimen>
+    <dimen name="lv_brand_name">17sp</dimen>
+    <dimen name="lv_content_max_width">400dp</dimen>
+    <dimen name="lv_hero_margin_top">14dp</dimen>
+</resources>

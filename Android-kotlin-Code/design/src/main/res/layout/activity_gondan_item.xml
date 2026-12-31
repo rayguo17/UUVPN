@@ -19,7 +19,7 @@
             android:id="@+id/titleTextView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="#11 - 速速与"
+            android:text="@string/hc_11_quick_and"
             android:textSize="18sp"
             android:textColor="@android:color/black"
             android:textStyle="bold" />
@@ -30,7 +30,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="创建时间：2024-11-07 21:18"
+            android:text="@string/hc_creation_time_2024_11_07_21_18"
             android:textSize="14sp"
             android:textColor="@color/gray" />
 
@@ -39,7 +39,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="当前状态：待回复"
+            android:text="@string/hc_current_status_awaiting_reply"
             android:textSize="14sp"
             android:textColor="@color/gray" />
 
@@ -55,7 +55,7 @@
                 android:id="@+id/closeButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="关闭"
+                android:text="@string/hc_closure"
                 android:textSize="14sp"
                 android:visibility="gone"
                 android:background="?attr/selectableItemBackground"
@@ -65,7 +65,7 @@
                 android:id="@+id/viewButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="查看"
+                android:text="@string/hc_check"
                 android:textSize="14sp"
                 android:backgroundTint="@color/blue_gradient"
                 android:background="@drawable/rounded_button_background"

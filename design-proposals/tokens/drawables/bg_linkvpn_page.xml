@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_linkvpn_page.xml — 页面背景（top → bottom 渐变；要更贴近原型的径向光可在布局上叠一层 RadialGradient） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="@color/linkvpn_bg_top"
+        android:endColor="@color/linkvpn_bg"
+        android:type="linear" />
+</shape>

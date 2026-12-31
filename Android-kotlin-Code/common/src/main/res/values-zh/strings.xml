@@ -2,4 +2,8 @@
 <resources>
     <string name="receive_clash_broadcasts">接收 Clash 广播</string>
     <string name="receive_broadcasts_of_clash">接收来自 Clash 内部的广播</string>
+    <string name="hc_smart_mode">智能模式</string>
+    <string name="hc_global_mode">全局模式</string>
+    <string name="hc_the_node_data_is_refreshed_success">刷新节点数据成功，请重新点击连接VPN</string>
+    <string name="hc_automatic_selection">自动选择</string>
 </resources>

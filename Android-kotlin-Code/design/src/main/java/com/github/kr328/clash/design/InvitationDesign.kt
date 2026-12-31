@@ -53,7 +53,7 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
         binding.activityBarLayout.applyFrom(context)
 
         binding.CreatenewInvitecodeButton.setOnClickListener {
-            LoadingDialog.show(context, "正在生成中...")
+            LoadingDialog.show(context, context.getString(R.string.hc_generating))
             CoroutineScope(Dispatchers.IO).launch {
                 val apiService = ApiClient.retrofit.create(ApiService::class.java)
                 safeApiRequestCall { apiService.saveinvite(PreferenceManager.loginauthData)}.let {
@@ -81,7 +81,7 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
                             }
                         }else{
                             withContext(Dispatchers.Main) {
-                                Toast.makeText(context, "生成失败",  Toast.LENGTH_SHORT).show()
+                                Toast.makeText(context, context.getString(R.string.hc_build_failed),  Toast.LENGTH_SHORT).show()
                             }
                         }
                     }
@@ -98,15 +98,15 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
 
 
     fun  showDiag(code:String){
-        val message = "目前为止我用过最好的梯子，播放Youtube、Netflix高清视频从未如此轻松。\n\n" +
+        val message = context.getString(R.string.hc_by_far_the_best_ladder_i_have_ever) +
                 "下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n" +
                 "安装后打开填写我的邀请码：${code} 你能多得3天会员!\n"
 
         context.showCustomDialog(
-            title = "推荐文案",
+            title = context.getString(R.string.hc_recommended_copy),
             message = message ,
-            positiveButtonText = "立即分享",
-            negativeButtonText = "复制推荐文案",
+            positiveButtonText = context.getString(R.string.hc_share_now),
+            negativeButtonText = context.getString(R.string.hc_copy_recommendation_copy),
             onPositiveClick = {
 
                 launch {
@@ -119,7 +119,7 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
                     }
 
                     // 启动分享选择器
-                    context.startActivity(Intent.createChooser(shareIntent, "分享给朋友"))
+                    context.startActivity(Intent.createChooser(shareIntent, context.getString(R.string.hc_share_with_friends)))
                 }
 
             },
@@ -151,7 +151,7 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
 //        var str:ClipData= ClipData.newPlainText("Label",PreferenceManager.getConfigFromPreferences(context)?.mainregisterURL+code)
 //
 //        cm.setPrimaryClip(str)
-//        showToast("复制成功到剪切板",ToastDuration.Long)
+//        showToast(context.getString(R.string.hc_successfully_copied_to_clipboard),ToastDuration.Long)
     }
 
     private suspend fun copytoSysString(code: String ){
@@ -159,14 +159,14 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
         var str:ClipData= ClipData.newPlainText("Label",code)
 
         cm.setPrimaryClip(str)
-        showToast("复制成功到剪切板",ToastDuration.Long)
+        showToast(context.getString(R.string.hc_successfully_copied_to_clipboard),ToastDuration.Long)
     }
 
 
 
     fun  requestdataDisible(){
 
-        LoadingDialog.show(context, "正在获取中...")
+        LoadingDialog.show(context, context.getString(R.string.hc_retrieving))
 
         CoroutineScope(Dispatchers.IO).launch {
             val apiService = ApiClient.retrofit.create(ApiService::class.java)

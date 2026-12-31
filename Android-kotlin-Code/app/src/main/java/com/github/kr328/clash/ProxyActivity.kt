@@ -28,7 +28,7 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         val unorderedStates = names.indices.map { names[it] to states[it] }.toMap()
         val reloadLock = Semaphore(10)
 
-        setTitle("选择节点")
+        setTitle(getString(R.string.hc_select_node))
 
         val design = ProxyDesign(
             this,

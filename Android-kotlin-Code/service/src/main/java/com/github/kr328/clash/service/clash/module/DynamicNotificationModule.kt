@@ -70,7 +70,7 @@ class DynamicNotificationModule(service: Service) : Module<Unit>(service) {
 
         PreferenceManagerServer.init(service.application)
         val nodeName = PreferenceManagerServer.selectnodeName
-        val modeNamech = if (PreferenceManagerServer.modeName == "Rule") "智能模式" else "全局模式"
+        val modeNamech = if (PreferenceManagerServer.modeName == "Rule") service.getString(com.github.kr328.clash.common.R.string.hc_smart_mode) else service.getString(com.github.kr328.clash.common.R.string.hc_global_mode)
         var  contentitle = "${modeNamech}(${nodeName})"
         builder.setContentTitle(contentitle)
         notificationManager.notify(R.id.nf_clash_status, notification)

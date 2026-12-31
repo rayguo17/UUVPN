@@ -91,7 +91,7 @@
                             android:id="@+id/order_total_title"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="推荐有奖"
+                            android:text="@string/hc_recommended_and_rewarded"
                             android:textSize="16sp"
                             android:textColor="@color/black"
                             android:textStyle="bold"
@@ -140,7 +140,7 @@
                             android:id="@+id/description"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！"
+                            android:text="@string/hc_after_your_friend_installs_the_app"
                             android:textSize="14sp"
 
                             android:textColor="@color/black"
@@ -157,7 +157,7 @@
                         <Button
                             android:id="@+id/share_link_button"
                             style="@style/AppButtonStyle"
-                            android:text="通过链接分享"
+                            android:text="@string/hc_share_via_link"
                             android:layout_width="match_parent"
                             android:drawableLeft="@drawable/link_24px"
                             app:layout_constraintTop_toBottomOf="@id/description"
@@ -191,7 +191,7 @@
                                     android:id="@+id/success_count_label"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="成功推荐"
+                                    android:text="@string/hc_successfully_recommended"
                                     android:textSize="14sp"
                                     android:textColor="@color/black"/>
 
@@ -215,7 +215,7 @@
                                     android:id="@+id/time_gained_label"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="累计获得"
+                                    android:text="@string/hc_accumulated_gains"
                                     android:textSize="14sp"
                                     android:textColor="@color/black" />
 
@@ -255,7 +255,7 @@
                                     android:id="@+id/success_count_label2"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="佣金比例"
+                                    android:text="@string/hc_commission_ratio"
                                     android:textSize="14sp"
                                     android:textColor="@color/black"/>
 
@@ -279,7 +279,7 @@
                                     android:id="@+id/time_gained_label2"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="确认中的佣金"
+                                    android:text="@string/hc_commission_on_confirmation"
                                     android:textSize="14sp"
                                     android:textColor="@color/black" />
 
@@ -324,7 +324,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="邀请码管理"
+                                android:text="@string/hc_invitation_code_management"
                                 android:textColor="@color/black"
                                 android:textSize="16sp"
                                 android:textStyle="bold" />
@@ -336,7 +336,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:id="@+id/CreatenewInvitecodeButton"
-                                android:text="生成邀请码"
+                                android:text="@string/hc_generate_invitation_code"
                                 android:textColor="@color/blue_gradient"
                                 android:background="?attr/selectableItemBackground"
                                 android:textSize="16sp"

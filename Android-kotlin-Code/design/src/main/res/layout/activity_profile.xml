@@ -96,7 +96,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="账号信息:"
+                    android:text="@string/hc_account_information"
                     android:textColor="@color/black"
                     android:textSize="16sp" />
 
@@ -133,7 +133,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="我的订阅"
+                    android:text="@string/hc_my_subscription"
                     android:textColor="@color/black"
                     android:textSize="16sp" />
                 <!-- Divider between TextViews -->
@@ -208,7 +208,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
-                    android:text="购买订阅"
+                    android:text="@string/hc_buy_a_subscription"
                     android:gravity="center_vertical"
                     android:drawablePadding="10dp"
                     android:drawableEnd="@drawable/arrow_forward_24px"
@@ -230,7 +230,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
-                    android:text="我的订单"
+                    android:text="@string/hc_my_order"
                     android:gravity="center_vertical"
                     android:drawablePadding="10dp"
                     android:textColor="@color/black"
@@ -254,7 +254,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
-                    android:text="我的邀请"
+                    android:text="@string/hc_my_invitation"
                     android:textSize="16sp"
                     android:textColor="@color/black"
                     android:gravity="center_vertical"
@@ -295,7 +295,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
                     android:textColor="@color/black"
-                    android:text="我的工单"
+                    android:text="@string/hc_my_work_order"
                     android:drawableEnd="@drawable/arrow_forward_24px"
                     android:drawablePadding="8dp"
                     android:padding="8dp"
@@ -315,7 +315,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
-                    android:text="在线客服"
+                    android:text="@string/hc_online_customer_service"
                     android:drawableEnd="@drawable/arrow_forward_24px"
                     android:drawablePadding="8dp"
                     android:padding="8dp"
@@ -338,7 +338,7 @@
                         android:layout_height="48dp"
                         android:focusable="true"
                         android:textSize="16sp"
-                        android:text="我的工单"
+                        android:text="@string/hc_my_work_order"
                         android:onClick="@{() -> self.request(Request.OpenMyGongdan)}"
                         android:drawableEnd="@drawable/arrow_forward_24px"
                         android:drawablePadding="8dp"
@@ -360,7 +360,7 @@
                         android:layout_height="48dp"
                         android:textSize="16sp"
                         android:gravity="center_vertical"
-                        android:text="当前版本"
+                        android:text="@string/hc_current_version"
                         android:textColor="@color/black"
                         android:onClick="@{() -> self.request(Request.OpenGSettings)}"
                         android:drawablePadding="8dp"
@@ -424,7 +424,7 @@
                 android:onClick="@{() -> self.request(Request.OpenCustomView)}"
                 android:orientation="vertical"
                 android:padding="10dp"
-                android:text="在线客服"
+                android:text="@string/hc_online_customer_service"
                 android:textColor="@android:color/black"
                 android:textSize="16sp" />
 
@@ -437,7 +437,7 @@
                 android:gravity="center"
                 android:orientation="vertical"
                 android:background="?attr/selectableItemBackground"
-                android:text="购买订阅"
+                android:text="@string/hc_buy_a_subscription"
                 android:onClick="@{() -> self.request(Request.OpenBuyPlan)}"
                 android:textColor="@android:color/black"
                 android:textSize="16sp"
@@ -457,7 +457,7 @@
                 android:orientation="vertical"
                 android:padding="10dp"
                 android:background="?attr/selectableItemBackground"
-                android:text="邀请管理"
+                android:text="@string/hc_invitation_management"
                 android:textColor="@android:color/black"
                 android:onClick="@{() -> self.request(Request.OpenMyInvites)}"
                 android:textSize="16sp"
@@ -477,7 +477,7 @@
                 android:gravity="center"
                 android:orientation="vertical"
                 android:background="?attr/selectableItemBackground"
-                android:text="常见问题"
+                android:text="@string/hc_faq"
                 android:textColor="@android:color/black"
                 android:textSize="16sp"
                 android:drawableTop="@drawable/ic_person_raised_hand_24px"
@@ -495,7 +495,7 @@
                 android:gravity="center"
                 android:orientation="vertical"
                 android:background="?attr/selectableItemBackground"
-                android:text="IP 查询"
+                android:text="@string/hc_ip_query"
                 android:textColor="@android:color/black"
                 android:textSize="16sp"
                 android:drawableTop="@drawable/ic_host_24px"
@@ -513,7 +513,7 @@
                 android:orientation="vertical"
                 android:background="?attr/selectableItemBackground"
                 android:backgroundTint="@color/white"
-                android:text="网速测试"
+                android:text="@string/hc_internet_speed_test"
                 android:onClick="@{() -> self.request(Request.OpenCustomViewSpeed)}"
                 android:padding="10dp"
                 android:textColor="@android:color/black"
@@ -532,7 +532,7 @@
         <Button
             android:layout_width="match_parent"
             android:layout_height="58dp"
-            android:text="退出登录"
+            android:text="@string/hc_log_out"
             android:textSize="16sp"
             android:backgroundTint="@color/blue"
             android:textColor="@android:color/white"

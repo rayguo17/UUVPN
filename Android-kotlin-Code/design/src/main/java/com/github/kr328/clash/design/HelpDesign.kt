@@ -157,7 +157,7 @@ class HelpDesign(
 
 
             if (gondanSubText.isEmpty() || gondanSubContent.isEmpty()) {
-                Toast.makeText(context, "请输入工单标题和内容", Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, context.getString(R.string.hc_please_enter_the_title_and_content), Toast.LENGTH_SHORT).show()
             }  else {
 
                 // Hide the keyboard
@@ -201,7 +201,7 @@ class HelpDesign(
         // Perform login logic here, possibly calling an API
 
         // Show the loading indicator with a custom message
-        LoadingDialog.show(context, "正在提交...")
+        LoadingDialog.show(context, context.getString(R.string.hc_submitting))
 
         val apiServiceApp = ApiClient.retrofit.create(ApiService::class.java)
 
@@ -220,7 +220,7 @@ class HelpDesign(
                     LoadingDialog.hide()
                 }
                 if (it != null &&  it.isSuccessful) {
-                    showToast("提交成功",ToastDuration.Long)
+                    showToast(context.getString(R.string.hc_submission_successful),ToastDuration.Long)
                     requests.trySend(Request.CommitSuccess)
                 }else{
                     val errorinfo = it?.errorBody()?.string()
@@ -238,7 +238,7 @@ class HelpDesign(
                         }
                     }else{
                         withContext(Dispatchers.Main) {
-                            Toast.makeText(context, "提交失败",  Toast.LENGTH_SHORT).show()
+                            Toast.makeText(context, context.getString(R.string.hc_submission_failed),  Toast.LENGTH_SHORT).show()
                         }
                     }
 

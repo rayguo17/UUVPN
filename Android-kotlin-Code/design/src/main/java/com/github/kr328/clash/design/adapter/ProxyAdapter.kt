@@ -120,7 +120,7 @@ class ProxyAdapter(
             //proxySubName.setColorFilter(ContextCompat.getColor(context, R.color.yourColor), PorterDuff.Mode.SRC_IN)
 
             if (current.proxy.delay > 10000){
-                proxySubName.text = "超时" //current.proxy.subtitle
+                proxySubName.text = itemView.context.getString(R.string.hc_time_out) //current.proxy.subtitle
                 proxySubName.setTextColor(Color.parseColor("#6b6d6a"))
                 proxySubName.setCompoundDrawablesWithIntrinsicBounds(drawableStartGray, null, null, null)
                 proxyLatency.setTextColor(Color.parseColor("#6b6d6a"))
@@ -128,19 +128,19 @@ class ProxyAdapter(
             }else if (current.proxy.delay > 500 && current.proxy.delay < 10000){
                 proxyLatency.text = "${current.proxy.delay}ms"
                 proxyLatency.setTextColor(Color.YELLOW)
-                proxySubName.text = "在线可用" //current.proxy.subtitle
+                proxySubName.text = itemView.context.getString(R.string.hc_available_online) //current.proxy.subtitle
                 proxySubName.setTextColor(Color.parseColor("#2a9843"))
                 proxySubName.setCompoundDrawablesWithIntrinsicBounds(drawableStartGreen, null, null, null)
             }else if (current.proxy.delay < 500 && current.proxy.delay > 300){
                 proxyLatency.text = "${current.proxy.delay}ms"
                 proxyLatency.setTextColor(Color.parseColor("#fab610"))
-                proxySubName.text = "在线可用" //current.proxy.subtitle
+                proxySubName.text = itemView.context.getString(R.string.hc_available_online) //current.proxy.subtitle
                 proxySubName.setTextColor(Color.parseColor("#2a9843"))
                 proxySubName.setCompoundDrawablesWithIntrinsicBounds(drawableStartGreen, null, null, null)
             }else{
                 proxyLatency.text = "${current.proxy.delay}ms"
                 proxyLatency.setTextColor(Color.parseColor("#2a9843"))
-                proxySubName.text = "在线可用" //current.proxy.subtitle
+                proxySubName.text = itemView.context.getString(R.string.hc_available_online) //current.proxy.subtitle
                 proxySubName.setTextColor(Color.parseColor("#2a9843"))
                 proxySubName.setCompoundDrawablesWithIntrinsicBounds(drawableStartGreen, null, null, null)
             }

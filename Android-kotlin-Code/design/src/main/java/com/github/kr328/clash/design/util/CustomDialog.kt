@@ -4,13 +4,14 @@ import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
 import android.view.LayoutInflater
 import androidx.appcompat.app.AlertDialog
+import com.github.kr328.clash.design.R
 import com.github.kr328.clash.design.databinding.CustomDialogBinding
 
 fun Context.showCustomDialog(
     title: String,
     message: String,
-    positiveButtonText: String = "确定",
-    negativeButtonText: String = "取消",
+    positiveButtonText: String = getString(R.string.hc_sure),
+    negativeButtonText: String = getString(R.string.hc_cancel),
     onPositiveClick: (() -> Unit)? = null,
     onNegativeClick: (() -> Unit)? = null
 ) {

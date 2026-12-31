@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_linkvpn_node_icon_tile.xml — 节点卡左侧 40dp 图标方底（12dp 圆角） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/linkvpn_node_ic_bg" />
+    <corners android:radius="12dp" />
+</shape>

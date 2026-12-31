@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- design/src/main/res/drawable/bg_lv_pill.xml — 胶囊（「去订阅」等） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/lv_blue" />
+    <corners android:radius="999dp" />
+</shape>
