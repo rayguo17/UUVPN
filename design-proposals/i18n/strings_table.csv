@@ -314,10 +314,10 @@ hc_switching,Switching...,正在切换中...,ပြောင်းနေသည�
 hc_order_failed_requesting_data_faile,Order failed: Requesting data failed,下单失败:请求数据失败,မှာယူမှု မအောင်မြင်ပါ- ဒေတာတောင်းခံခြင်း မအောင်မြင်ပါ။,hardcoded,,ConfigOrderDesign.kt:85
 hc_by_month,by month,按月,လအလိုက်,hardcoded,,ConfigOrderDesign.kt:104
 hc_no_more_data,no more data,没有更多数据,ဒေတာမရှိတော့ပါ။,hardcoded,,BaseListActivity.kt:214
-hc_request_failed_error_code_response,"Request failed, error code: ${response.code()}",请求失败，错误码: ${response.code()},တောင်းဆိုမှု မအောင်မြင်ပါ၊ အမှားကုဒ်- ${response.code()},hardcoded,,ApiService.kt:142
-hc_request_timed_out_please_check_net,"Request timed out, please check network connection: ${e.message}",请求超时，请检查网络连接: ${e.message},တောင်းဆိုမှု အချိန်ကုန်သွားသည်၊ ကျေးဇူးပြု၍ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message},hardcoded,,ApiService.kt:146
-hc_network_error_please_check_network,"Network error, please check network connection: ${e.message}",网络错误，请检查网络连接: ${e.message},ကွန်ရက် အမှားအယွင်း၊ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message},hardcoded,,ApiService.kt:149
-hc_unknown_error_e_message,Unknown error: ${e.message},未知错误: ${e.message},အမည်မသိ အမှား- ${e.message},hardcoded,,ApiService.kt:152
+hc_request_failed_error_code_response,"Request failed, error code: %1$s",请求失败，错误码: %1$s,တောင်းဆိုမှု မအောင်မြင်ပါ၊ အမှားကုဒ်- %1$s,hardcoded,,ApiService.kt:142
+hc_request_timed_out_please_check_net,"Request timed out, please check network connection: %1$s",请求超时，请检查网络连接: %1$s,တောင်းဆိုမှု အချိန်ကုန်သွားသည်၊ ကျေးဇူးပြု၍ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- %1$s,hardcoded,,ApiService.kt:146
+hc_network_error_please_check_network,"Network error, please check network connection: %1$s",网络错误，请检查网络连接: %1$s,ကွန်ရက် အမှားအယွင်း၊ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- %1$s,hardcoded,,ApiService.kt:149
+hc_unknown_error_e_message,Unknown error: %1$s,未知错误: %1$s,အမည်မသိ အမှား- %1$s,hardcoded,,ApiService.kt:152
 hc_to_be_paid,To be paid,待支付,ပေးဆပ်ရန်,hardcoded,,ApiService.kt:272
 hc_canceled,Canceled,已取消,ဖျက်သိမ်းလိုက်သည်။,hardcoded,,ApiService.kt:274
 hc_unknown,unknown,未知,မသိ,hardcoded,,ApiService.kt:276
@@ -391,8 +391,8 @@ hc_smart_mode_recommended,Smart mode (recommended),智能模式(推荐),စမ�
 hc_global_mode_proxy_all_traffic,Global mode (proxy all traffic),全局模式 (代理所有流量),ကမ္ဘာလုံးဆိုင်ရာမုဒ် (အသွားအလာအားလုံးကို ပရောက်စီ),hardcoded,,bottom_sheet_layout.xml
 hc_initializing,Initializing...,正在初始化...,စတင်နေသည်...,hardcoded,,LoginActivity.kt:134
 hc_login,Login...,正在登录...,လော့ဂ်အင်...,hardcoded,,LoginActivity.kt:204
-hc_login_failed_message,Login failed: ${message},登录失败：${message},အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${message},hardcoded,,LoginActivity.kt:250
-hc_login_failed_e_message,Login failed: ${e.message},登录失败：${e.message},အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${e.message},hardcoded,,LoginActivity.kt:257
+hc_login_failed_message,Login failed: %1$s,登录失败：%1$s,အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- %1$s,hardcoded,,LoginActivity.kt:250
+hc_login_failed_e_message,Login failed: %1$s,登录失败：%1$s,အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- %1$s,hardcoded,,LoginActivity.kt:257
 hc_are_you_sure_you_want_to_exit,Are you sure you want to exit?,确定要退出吗？,ထွက်လိုသည်မှာ သေချာပါသလား။,hardcoded,,ProfileActivity.kt:79
 hc_exiting,Exiting...,正在退出...,ထွက်နေသည်...,hardcoded,,ProfileActivity.kt:83
 hc_delete_node_it_source,Delete node: ${it.source},删除节点：${it.source},node ကိုဖျက်ရန်- ${it.source},hardcoded,,ProfileActivity.kt:94
@@ -400,8 +400,8 @@ hc_delayed_execution_in_coroutines,Delayed execution in coroutines,协程中的�
 hc_the_current_version_is_the_latest,The current version is the latest version,当前版本是最新版本,လက်ရှိဗားရှင်းသည် နောက်ဆုံးဗားရှင်းဖြစ်သည်။,hardcoded,,ProfileActivity.kt:122
 hc_api_error_request_failed,API Error: Request failed,API Error: 请求失败,API အမှား- တောင်းဆိုမှု မအောင်မြင်ပါ။,hardcoded,,RegisterActivity.kt:106
 hc_registering,Registering...,正在注册...,မှတ်ပုံတင်နေသည်...,hardcoded,,RegisterActivity.kt:156
-hc_registration_failed_message,Registration failed: ${message},注册失败：${message},မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${message},hardcoded,,RegisterActivity.kt:199
-hc_registration_failed_e_message,Registration failed: ${e.message},注册失败：${e.message},မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${e.message},hardcoded,,RegisterActivity.kt:206
+hc_registration_failed_message,Registration failed: %1$s,注册失败：%1$s,မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- %1$s,hardcoded,,RegisterActivity.kt:199
+hc_registration_failed_e_message,Registration failed: %1$s,注册失败：%1$s,မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- %1$s,hardcoded,,RegisterActivity.kt:206
 hc_select_node,Select node,选择节点,node ကို ရွေးပါ။,hardcoded,,ProxyActivity.kt:31
 hc_are_you_sure_you_want_to_close_the,Are you sure you want to close the current work order?,确定关闭当前工单吗？,လက်ရှိအလုပ်မှာယူမှုကို ပိတ်လိုသည်မှာ သေချာပါသလား။,hardcoded,,GongdanActivity.kt:42
 hc_closed_successfully,Closed successfully,关闭成功,အောင်မြင်စွာ ပိတ်ခဲ့သည်။,hardcoded,,GongdanActivity.kt:65
@@ -410,7 +410,7 @@ hc_create_new_work_order,Create new work order,新建工单,အလုပ်အ�
 hc_enter_content_to_reply_to_the_tick,Enter content to reply to the ticket...,输入内容回复工单...,လက်မှတ်ကို အကြောင်းပြန်ရန် အကြောင်းအရာကို ထည့်သွင်းပါ...,hardcoded,,TicketDetailActivity.kt:112
 hc_reply,reply,回复,အကြောင်းပြန်ပါ။,hardcoded,,TicketDetailActivity.kt:140
 hc_reply_successful,Reply successful,回复成功,ဖြေဆိုအောင်မြင်ပါသည်။,hardcoded,,TicketDetailActivity.kt:178
-hc_reply_failed_submitresponse_messag,Reply failed: ${submitResponse.message},回复失败: ${submitResponse.message},ပြန်ကြားခြင်း မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,TicketDetailActivity.kt:194
+hc_reply_failed_submitresponse_messag,Reply failed: %1$s,回复失败: %1$s,ပြန်ကြားခြင်း မအောင်မြင်ပါ- %1$s,hardcoded,,TicketDetailActivity.kt:194
 hc_reply_failed,Reply failed,回复失败,အကြောင်းပြန်ခြင်း မအောင်မြင်ပါ။,hardcoded,,TicketDetailActivity.kt:199
 hc_updating_node_data,Updating node data...,正在更新节点数据...,node ဒေတာကို အပ်ဒိတ်လုပ်နေသည်...,hardcoded,,MainActivity.kt:162
 hc_update_node_subscription_address_p,>>>>>>>>> Update node subscription address: ${profileActive.uuid} ${profileActive.source},>>>>>>>>> 更新节点订阅地址：${profileActive.uuid}  ${profileActive.source},>>>>>>>>> အပ်ဒိတ် node စာရင်းသွင်းမှုလိပ်စာ- ${profileActive.uuid} ${profileActive.source},hardcoded,,MainActivity.kt:452
@@ -427,58 +427,56 @@ hc_mode_switch_clash_mode_is_now_set,Mode switch Clash mode is now set to: ${ove
 hc_mode_switching,Mode switching>>>>>>>>>>>>>>,模式切换>>>>>>>>>>>>>,မုဒ်ပြောင်းခြင်း>>>>>>>>>>>>>>,hardcoded,,MainActivity.kt:744
 hc_mode_switching_2,Mode switching>>>>>>>>>>>>>>:,模式切换>>>>>>>>>>>>>:,မုဒ်ပြောင်းခြင်း>>>>>>>>>>>>>>:,hardcoded,,MainActivity.kt:751
 hc_ordering_now,Ordering now...,正在下单中...,အခုပဲ အော်ဒါတင်လိုက်ပါတယ်...,hardcoded,,ConfigOrderDesign.kt:53
-hc_order_failed_submitresponse_messag,Order failed:${submitResponse.message},下单失败:${submitResponse.message},မှာယူမှု မအောင်မြင်ပါ-${submitResponse.message},hardcoded,,ConfigOrderDesign.kt:80
-hc_product_name_plan_name,Product name: ${plan?.name},商品名称：${plan?.name},ထုတ်ကုန်အမည်- ${plan?.name},hardcoded,,ConfigOrderDesign.kt:98
+hc_order_failed_submitresponse_messag,Order failed:%1$s,下单失败:%1$s,မှာယူမှု မအောင်မြင်ပါ-%1$s,hardcoded,,ConfigOrderDesign.kt:80
+hc_product_name_plan_name,Product name: %1$s,商品名称：%1$s,ထုတ်ကုန်အမည်- %1$s,hardcoded,,ConfigOrderDesign.kt:98
 hc_type_cycle_disposable,Type/Cycle: Disposable,类型/周期：一次性,အမျိုးအစား/သံသရာ- တစ်ခါသုံး,hardcoded,,ConfigOrderDesign.kt:100
 hc_type_period_monthly,Type/Period: Monthly,类型/周期：按月,အမျိုးအစား/ကာလ- လစဉ်,hardcoded,,ConfigOrderDesign.kt:103
-hc_product_traffic_plan_transfer_enab,Product traffic: ${plan?.transfer_enable} GB,商品流量：${plan?.transfer_enable} GB,ထုတ်ကုန်အသွားအလာ- ${plan?.transfer_enable} GB,hardcoded,,ConfigOrderDesign.kt:109
+hc_product_traffic_plan_transfer_enab,Product traffic: %1$s GB,商品流量：%1$s GB,ထုတ်ကုန်အသွားအလာ- %1$s GB,hardcoded,,ConfigOrderDesign.kt:109
 hc_quarterly,quarterly,按季,သုံးလတစ်ကြိမ်,hardcoded,,ConfigOrderDesign.kt:148
 hc_one_year,one year,一年,တစ်နှစ်,hardcoded,,ConfigOrderDesign.kt:161
 hc_checking_out,Checking out...,正在结账中...,စစ်ဆေးနေသည်...,hardcoded,,SubmitOrderViewDesign.kt:65
 hc_kind_tips,Kind tips,温馨提示,ကြင်နာတတ်တဲ့ အကြံပြုချက်,hardcoded,,SubmitOrderViewDesign.kt:87
 hc_if_the_account_does_not_arrive_aft,"If the account does not arrive after completing the payment, please restart the client to synchronize the subscription package duration.",完成支付后若未到账，请重启一下客户端即可同步订阅套餐时长。,ငွေပေးချေမှုပြီးသည်နှင့် အကောင့်သို့ မရောက်ပါက၊ စာရင်းသွင်းမှုပက်ကေ့ချ်ကြာချိန်ကို ထပ်တူပြုရန် ဖောက်သည်အား ပြန်လည်စတင်ပါ။,hardcoded,,SubmitOrderViewDesign.kt:88
-hc_settlement_request_failed_submitre,Settlement request failed: ${submitResponse.message},结算请求失败:${submitResponse.message},ဖြေရှင်းရန် တောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,SubmitOrderViewDesign.kt:125
+hc_settlement_request_failed_submitre,Settlement request failed: %1$s,结算请求失败:%1$s,ဖြေရှင်းရန် တောင်းဆိုချက် မအောင်မြင်ပါ- %1$s,hardcoded,,SubmitOrderViewDesign.kt:125
 hc_settlement_failed_requesting_data,Settlement failed: Requesting data failed,结算失败:请求数据失败,ဖြေရှင်းမှု မအောင်မြင်ပါ- ဒေတာတောင်းခံခြင်း မအောင်မြင်ပါ။,hardcoded,,SubmitOrderViewDesign.kt:130
 hc_request_order_data,Request order data...,请求订单数据...,မှာယူမှုဒေတာတောင်းရန်...,hardcoded,,SubmitOrderViewDesign.kt:147
-hc_handling_fee_item_handling_fee_per,Handling fee: ${item.handling_fee_percent ?:,手续费：${item.handling_fee_percent ?:,ကိုင်တွယ်ခ- ${item.handling_fee_percent ?:,hardcoded,,SubmitOrderViewDesign.kt:182
-hc_order_request_failed_submitrespons,Order request failed: ${submitResponse.message},订单请求失败:${submitResponse.message},မှာယူမှုတောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,SubmitOrderViewDesign.kt:239
-hc_product_name_data_plan_name,Product name: ${data?.plan?.name},商品名称：${data?.plan?.name},ထုတ်ကုန်အမည်- ${data?.plan?.name},hardcoded,,SubmitOrderViewDesign.kt:268
-hc_order_number_data_trade_no,Order number: ${data?.trade_no},订单号：${data?.trade_no},အော်ဒါနံပါတ်- ${data?.trade_no},hardcoded,,SubmitOrderViewDesign.kt:269
-hc_type_period_data_periodzh,Type/Period: ${data?.periodZh},类型/周期：${data?.periodZh},အမျိုးအစား/ကာလ- ${data?.periodZh},hardcoded,,SubmitOrderViewDesign.kt:273
-hc_product_traffic_data_plan_transfer,Product traffic: ${data?.plan?.transfer_enable} GB,商品流量：${data?.plan?.transfer_enable} GB,ထုတ်ကုန်အသွားအလာ- ${data?.plan?.transfer_enable} GB,hardcoded,,SubmitOrderViewDesign.kt:274
-hc_creation_time_formattimestamp_data,Creation time: ${ formatTimestamp((data?.created_at ?: 0) * 1000L)},创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)},ဖန်တီးချိန်- ${ formatTimestamp((data?.created_at ?: 0) * 1000L)},hardcoded,,SubmitOrderViewDesign.kt:275
+hc_handling_fee_item_handling_fee_per,Handling fee: %1$s%%,手续费：%1$s%%,ကိုင်တွယ်ခ- %1$s%%,hardcoded,,SubmitOrderViewDesign.kt:182
+hc_order_request_failed_submitrespons,Order request failed: %1$s,订单请求失败:%1$s,မှာယူမှုတောင်းဆိုချက် မအောင်မြင်ပါ- %1$s,hardcoded,,SubmitOrderViewDesign.kt:239
+hc_product_name_data_plan_name,Product name: %1$s,商品名称：%1$s,ထုတ်ကုန်အမည်- %1$s,hardcoded,,SubmitOrderViewDesign.kt:268
+hc_order_number_data_trade_no,Order number: %1$s,订单号：%1$s,အော်ဒါနံပါတ်- %1$s,hardcoded,,SubmitOrderViewDesign.kt:269
+hc_type_period_data_periodzh,Type/Period: %1$s,类型/周期：%1$s,အမျိုးအစား/ကာလ- %1$s,hardcoded,,SubmitOrderViewDesign.kt:273
+hc_product_traffic_data_plan_transfer,Product traffic: %1$s GB,商品流量：%1$s GB,ထုတ်ကုန်အသွားအလာ- %1$s GB,hardcoded,,SubmitOrderViewDesign.kt:274
+hc_creation_time_formattimestamp_data,Creation time: %1$s,创建时间：%1$s,ဖန်တီးချိန်- %1$s,hardcoded,,SubmitOrderViewDesign.kt:275
 hc_please_enter_the_title_and_content,Please enter the title and content of the work order,请输入工单标题和内容,အလုပ်မှာယူမှု၏ ခေါင်းစဉ်နှင့် အကြောင်းအရာကို ကျေးဇူးပြု၍ ထည့်သွင်းပါ။,hardcoded,,HelpDesign.kt:160
 hc_submitting,Submitting...,正在提交...,တင်ပြနေသည်...,hardcoded,,HelpDesign.kt:204
 hc_submission_successful,Submission successful,提交成功,တင်ပြမှု အောင်မြင်ပါသည်။,hardcoded,,HelpDesign.kt:223
-hc_submission_failed_submitresponse_m,Submission failed: ${submitResponse.message},提交失败: ${submitResponse.message},တင်ပြမှု မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,HelpDesign.kt:236
+hc_submission_failed_submitresponse_m,Submission failed: %1$s,提交失败: %1$s,တင်ပြမှု မအောင်မြင်ပါ- %1$s,hardcoded,,HelpDesign.kt:236
 hc_submission_failed,Submission failed,提交失败,တင်ပြမှု မအောင်မြင်ပါ။,hardcoded,,HelpDesign.kt:241
 hc_this_subscription_is_valid_for_a_l,This subscription is valid for a long time,该订阅长期有效,ဤစာရင်းသွင်းမှုသည် အချိန်ကြာမြင့်စွာ အကျုံးဝင်ပါသည်။,hardcoded,,ProfileDesign.kt:96
-hc_expiration_time_formattimestamp_ap,Expiration time: ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)},到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)},သက်တမ်းကုန်ဆုံးချိန်- ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)},hardcoded,,ProfileDesign.kt:98
-hc_used_string_format,Used ${String.format(,已用 ${String.format(,${String.format(,hardcoded,,ProfileDesign.kt:104
-hc_usd_gb_total_total_gb,", usd)}GB/total ${total}GB",", usd)}GB/总计 ${total}GB",", usd)}GB/စုစုပေါင်း ${total}GB",hardcoded,,ProfileDesign.kt:104
+hc_expiration_time_formattimestamp_ap,Expiration time: %1$s,到期时间：%1$s,သက်တမ်းကုန်ဆုံးချိန်- %1$s,hardcoded,,ProfileDesign.kt:98
 hc_not_subscribed_to_any_package,Not subscribed to any package,未订阅任何套餐,မည်သည့်ပက်ကေ့ဂျ်မှ စာရင်းသွင်းထားခြင်းမရှိပါ။,hardcoded,,ProfileDesign.kt:121
 hc_expired,Expired,已过期,သက်တမ်းကုန်သွားပြီ,hardcoded,,ProfileDesign.kt:122
 hc_0gb_used_0gb_total,0GB used/0GB total,已用 0GB/总计 0GB,0GB အသုံးပြုပြီး စုစုပေါင်း 0GB,hardcoded,,ProfileDesign.kt:123
-hc_loading_failed_error_message,Loading failed: ${error.message},加载失败: ${error.message},တင်ခြင်း မအောင်မြင်ပါ- ${error.message},hardcoded,,BaseListActivity.kt:269
+hc_loading_failed_error_message,Loading failed: %1$s,加载失败: %1$s,တင်ခြင်း မအောင်မြင်ပါ- %1$s,hardcoded,,BaseListActivity.kt:269
 hc_generating,Generating...,正在生成中...,ထုတ်လုပ်နေသည်...,hardcoded,,InvitationDesign.kt:56
-hc_generation_failed_submitresponse_m,Generation failed: ${submitResponse.message},生成失败: ${submitResponse.message},မျိုးဆက် မအောင်မြင်ပါ- ${submitResponse.message},hardcoded,,InvitationDesign.kt:79
+hc_generation_failed_submitresponse_m,Generation failed: %1$s,生成失败: %1$s,မျိုးဆက် မအောင်မြင်ပါ- %1$s,hardcoded,,InvitationDesign.kt:79
 hc_build_failed,Build failed,生成失败,တည်ဆောက်မှု မအောင်မြင်ပါ။,hardcoded,,InvitationDesign.kt:84
 hc_by_far_the_best_ladder_i_have_ever,"By far the best ladder I have ever used, playing HD videos from Youtube and Netflix has never been easier. \n\n",目前为止我用过最好的梯子，播放Youtube、Netflix高清视频从未如此轻松。\n\n,Youtube နှင့် Netflix တို့မှ HD ဗီဒီယိုများကို ကျွန်ုပ်အသုံးပြုဖူးသမျှ အကောင်းဆုံးလှေကားသည် မည်သည့်အခါမျှ မလွယ်ကူပါ။ \n\n,hardcoded,,InvitationDesign.kt:101
-hc_download_link_recommended_to_use_c,Download link (recommended to use Chrome browser): ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n,下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n,ဒေါင်းလုဒ်လင့်ခ် (Chrome ဘရောက်ဆာကို အသုံးပြုရန် အကြံပြုထားသည်- ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n,hardcoded,,InvitationDesign.kt:102
-hc_after_installation_open_and_fill_i,"After installation, open and fill in my invitation code: ${code} You can get 3 more days of membership! \n",安装后打开填写我的邀请码：${code} 你能多得3天会员!\n,ထည့်သွင်းပြီးနောက်၊ ဖွင့်ပြီး ကျွန်ုပ်၏ ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပါ- ${code} သင်သည် နောက်ထပ် 3 ရက်အဖွဲ့ဝင်ခြင်းကို ရနိုင်သည်။ \n,hardcoded,,InvitationDesign.kt:103
+hc_download_link_recommended_to_use_c,Download link (recommended to use Chrome browser): %1$s\n\n,下载链接（推荐使用Chrome浏览器访问）：%1$s\n\n,ဒေါင်းလုဒ်လင့်ခ် (Chrome ဘရောက်ဆာကို အသုံးပြုရန် အကြံပြုထားသည်- %1$s\n\n,hardcoded,,InvitationDesign.kt:102
+hc_after_installation_open_and_fill_i,"After installation, open and fill in my invitation code: %1$s You can get 3 more days of membership! \n",安装后打开填写我的邀请码：%1$s 你能多得3天会员!\n,ထည့်သွင်းပြီးနောက်၊ ဖွင့်ပြီး ကျွန်ုပ်၏ ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပါ- %1$s သင်သည် နောက်ထပ် 3 ရက်အဖွဲ့ဝင်ခြင်းကို ရနိုင်သည်။ \n,hardcoded,,InvitationDesign.kt:103
 hc_recommended_copy,Recommended copy,推荐文案,အကြံပြုမိတ္တူ,hardcoded,,InvitationDesign.kt:106
 hc_share_now,Share now,立即分享,ယခုမျှဝေပါ။,hardcoded,,InvitationDesign.kt:108
 hc_copy_recommendation_copy,Copy recommendation copy,复制推荐文案,အကြံပြုချက် မိတ္တူကူးယူပါ။,hardcoded,,InvitationDesign.kt:109
 hc_share_with_friends,Share with friends,分享给朋友,သူငယ်ချင်းများနှင့်မျှဝေပါ။,hardcoded,,InvitationDesign.kt:122
 hc_successfully_copied_to_clipboard,Successfully copied to clipboard,复制成功到剪切板,ကလစ်ဘုတ်သို့ အောင်မြင်စွာ ကူးယူထားပါသည်။,hardcoded,,InvitationDesign.kt:162
 hc_retrieving,Retrieving...,正在获取中...,ပြန်လည်ရယူနေသည်...,hardcoded,,InvitationDesign.kt:169
-hc_item_people,${item}people,${item}人,${item}လူတွေ,hardcoded,,InvitationDesign.kt:187
-hc_traffic_data_transfer_enable_0_gb,Traffic: ${data.transfer_enable ?: 0}GB,流量：${data.transfer_enable ?: 0}GB,ယာဉ်အသွားအလာ- ${data.transfer_enable ?: 0}GB,hardcoded,,PlanDataAdapter.kt:84
+hc_item_people,%1$speople,%1$s人,%1$sလူတွေ,hardcoded,,InvitationDesign.kt:187
+hc_traffic_data_transfer_enable_0_gb,Traffic: %1$sGB,流量：%1$sGB,ယာဉ်အသွားအလာ- %1$sGB,hardcoded,,PlanDataAdapter.kt:84
 hc_month_price_30_yuan_day,",month_price/30)}yuan/day",",month_price/30)}元/天",၊month_price/30)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:94
 hc_quarter_price_90_yuan_day,",quarter_price/90)}yuan/day",",quarter_price/90)}元/天",၊quarter_price/90)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:101
 hc_half_year_price_180_yuan_day,",half_year_price/180)}yuan/day",",half_year_price/180)}元/天",၊half_year_price/180)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:108
 hc_year_price_360_yuan_day,",year_price/360)}yuan/day",",year_price/360)}元/天",၊year_price/360)}ယွမ်/ရက်,hardcoded,,PlanDataAdapter.kt:115
-hc_traffic_data_transfer_enable_0_gb_2,Traffic: ${data.transfer_enable ?: 0}GB one-time,流量：${data.transfer_enable ?: 0}GB 一次性,အသွားအလာ- ${data.transfer_enable ?: 0}GB တစ်ကြိမ်,hardcoded,,PlanDataAdapter.kt:123
+hc_traffic_data_transfer_enable_0_gb_2,Traffic: %1$sGB one-time,流量：%1$sGB 一次性,အသွားအလာ- %1$sGB တစ်ကြိမ်,hardcoded,,PlanDataAdapter.kt:123
 hc_month_price_transform_yuan_gb,",month_price/transform)}yuan/GB",",month_price/transform)}元/GB",၊month_price/transform)}ယွမ်/GB,hardcoded,,PlanDataAdapter.kt:128
 hc_flow,flow,流量,စီးဆင်း,hardcoded,,ServerListAdapter.kt:86
 hc_failover,failover,故障转移,ရှုံးနိမ့်မှု,hardcoded,,ServerListAdapter.kt:87
@@ -509,9 +507,10 @@ hc_australia,Australia,澳大利亚,သြစတြေးလျ,hardcoded,,Serve
 hc_t_rkiye,Türkiye,土耳其,Türkiye,hardcoded,,ServerListAdapter.kt:152
 hc_taiwan,Taiwan,台湾,ထိုင်ဝမ်,hardcoded,,ServerListAdapter.kt:153
 hc_intelligent_matching_of_optimal_ro,Intelligent matching of optimal routes,智能匹配最优路线,အကောင်းဆုံးလမ်းကြောင်းများကို ဉာဏ်ရည်ဉာဏ်သွေးနှင့် ကိုက်ညီမှုရှိသည်။,hardcoded,,ServerListAdapter.kt:203
-hc_creation_time_formattimestamp_data_2,Creation time: ${formatTimestamp(data.created_at ?: 0)},创建时间： ${formatTimestamp(data.created_at ?: 0)},ဖန်တီးချိန်- ${formatTimestamp(data.created_at ?: 0)},hardcoded,,TicketsDataAdapter.kt:82
+hc_creation_time_formattimestamp_data_2,Creation time: %1$s,创建时间： %1$s,ဖန်တီးချိန်- %1$s,hardcoded,,TicketsDataAdapter.kt:82
 hc_current_status_awaiting_reply_2,Current status: awaiting reply,当前状态： 待回复,လက်ရှိအခြေအနေ- အကြောင်းပြန်ချက်ကို စောင့်ဆိုင်းနေသည်။,hardcoded,,TicketsDataAdapter.kt:84
 hc_current_status_closed,Current status: Closed,当前状态： 已关闭,လက်ရှိအခြေအနေ- ပိတ်ထားသည်။,hardcoded,,TicketsDataAdapter.kt:88
 hc_time_out,time out,超时,ခဏပွဲရပ်ခြင်း,hardcoded,,ProxyAdapter.kt:123
 hc_please_wait,Please wait...,请稍等...,ကျေးဇူးပြုပြီးခဏစောင့်ပါ...,hardcoded,,LoadingIndicator.kt:16
 hc_global_mode,global mode,全局模式,ကမ္ဘာလုံးဆိုင်ရာမုဒ်,hardcoded,,DynamicNotificationModule.kt:73
+linkvpn_plan_usage,Used %1$s GB / Total %2$s GB,已用 %1$s GB／总计 %2$s GB,%1$s GB အသုံးပြုပြီး စုစုပေါင်း %2$s GB,strings,,

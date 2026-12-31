@@ -31,5 +31,4 @@
     <!-- 定义默认背景颜色 -->
     <color name="colorNormal">#FFFFFFFF</color>
     <color name="green">#65b266</color> <!-- 白色背景 -->
-
 </resources>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>LinkVPN banner placeholders (textless)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000}
+  .banner{position:relative;width:1280px;height:480px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .banner + .banner{margin-top:24px}
+  .mark{position:relative;z-index:2;width:300px;opacity:.95}
+  .mark.big{width:340px}
+  .glow{position:absolute;border-radius:50%;pointer-events:none}
+  .ring{position:absolute;border-radius:50%;border:26px solid rgba(59,168,255,.14);pointer-events:none}
+  .ring.thin{border-width:3px}
+  .ring.dim{border-color:rgba(59,168,255,.10)}
+
+  /* 1 · deep navy, mark left-of-center with big glow ring to the right */
+  .b1{background:radial-gradient(120% 150% at 78% 10%, #1F4FA8 0%, rgba(31,79,168,0) 56%), linear-gradient(115deg,#0A142C 0%,#152A52 58%,#0C1A38 100%)}
+  .b1 .glow{right:-160px;top:-180px;width:700px;height:700px;background:radial-gradient(circle, rgba(57,210,255,.28) 0%, transparent 65%)}
+  .b1 .mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:250px}
+</style>
+</head>
+<body>
+
+<!-- 1: scrim + logo centered, glow right -->
+<div class="banner b1">
+  <span class="glow"></span>
+  <span class="ring" style="right:-120px;top:-140px;width:560px;height:560px"></span>
+  <span class="ring thin dim" style="right:40px;top:-40px;width:320px;height:320px"></span>
+  <img class="mark" src="../assets/linkvpn-splash-logo.png" alt="">
+</div>
+
+<!-- 2: cyan→blue gradient, white mono mark -->
+<div class="banner" style="background:radial-gradient(130% 170% at 15% 0%, #9FF0FF 0%, rgba(159,240,255,0) 60%), linear-gradient(120deg,#2F7BF6 0%,#39D2FF 100%);color:#04122A">
+  <span class="ring" style="left:-140px;bottom:-200px;width:600px;height:600px;border-color:rgba(4,18,42,.10)"></span>
+  <span class="glow" style="right:-120px;top:-160px;width:600px;height:600px;background:radial-gradient(circle, rgba(255,255,255,.34) 0%, transparent 64%)"></span>
+  <img class="mark big" src="../assets/linkvpn-mono-white.png" alt="" style="opacity:.92;filter:drop-shadow(0 8px 30px rgba(4,18,42,.25))">
+</div>
+
+<!-- 3: night navy, glow bottom, ring outlines, transparent mark -->
+<div class="banner" style="background:radial-gradient(90% 120% at 50% 120%, #1B3B78 0%, rgba(27,59,120,0) 62%), linear-gradient(180deg,#070D1B 0%,#0E1B36 100%)">
+  <span class="ring" style="right:120px;top:-260px;width:640px;height:640px;border-color:rgba(57,210,255,.12)"></span>
+  <span class="glow" style="left:36%;bottom:-260px;width:700px;height:700px;background:radial-gradient(circle, rgba(62,232,197,.18) 0%, transparent 62%)"></span>
+  <img class="mark big" src="../assets/linkvpn-mark-transparent.png" alt="" style="opacity:.9">
+</div>
+
+</body>
+</html>

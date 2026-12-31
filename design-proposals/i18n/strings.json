@@ -3247,9 +3247,9 @@
    "ref": "SubmitOrderViewDesign.kt:147"
   },
   "hc_handling_fee_item_handling_fee_per": {
-   "en": "Handling fee: ${item.handling_fee_percent ?:",
-   "zh": "手续费：${item.handling_fee_percent ?:",
-   "my": "ကိုင်တွယ်ခ- ${item.handling_fee_percent ?:",
+   "en": "Handling fee: %1$s%%",
+   "zh": "手续费：%1$s%%",
+   "my": "ကိုင်တွယ်ခ- %1$s%%",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:182"
@@ -3357,22 +3357,6 @@
    "src": "hardcoded",
    "note": "",
    "ref": "ProfileDesign.kt:98"
-  },
-  "hc_used_string_format": {
-   "en": "Used ${String.format(",
-   "zh": "已用 ${String.format(",
-   "my": "${String.format(",
-   "src": "hardcoded",
-   "note": "",
-   "ref": "ProfileDesign.kt:104"
-  },
-  "hc_usd_gb_total_total_gb": {
-   "en": ", usd)}GB/total ${total}GB",
-   "zh": ", usd)}GB/总计 ${total}GB",
-   "my": ", usd)}GB/စုစုပေါင်း ${total}GB",
-   "src": "hardcoded",
-   "note": "",
-   "ref": "ProfileDesign.kt:104"
   },
   "hc_not_subscribed_to_any_package": {
    "en": "Not subscribed to any package",
@@ -3845,6 +3829,13 @@
    "src": "hardcoded",
    "note": "",
    "ref": "DynamicNotificationModule.kt:73"
+  },
+  "linkvpn_plan_usage": {
+   "en": "Used %1$s GB / Total %2$s GB",
+   "zh": "已用 %1$s GB／总计 %2$s GB",
+   "my": "%1$s GB အသုံးပြုပြီး စုစုပေါင်း %2$s GB",
+   "src": "strings",
+   "note": ""
   }
  }
 }
