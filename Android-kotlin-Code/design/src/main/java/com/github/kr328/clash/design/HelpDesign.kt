@@ -233,7 +233,7 @@ class HelpDesign(
 
                         if (submitResponse?.message != null){
                             withContext(Dispatchers.Main) {
-                                Toast.makeText(context, "提交失败: ${submitResponse.message}",  Toast.LENGTH_SHORT).show()
+                                Toast.makeText(context, context.getString(R.string.hc_submission_failed_submitresponse_m, submitResponse.message),  Toast.LENGTH_SHORT).show()
                             }
                         }
                     }else{

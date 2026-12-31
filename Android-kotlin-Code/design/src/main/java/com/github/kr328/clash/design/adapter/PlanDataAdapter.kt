@@ -81,7 +81,7 @@ class SubscriptionViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView)
         planName.text = data.name
 
         if (data.onetime_price == null) {
-            planPrice.text = "流量：${data.transfer_enable ?: 0}GB"
+            planPrice.text = itemView.context.getString(R.string.hc_traffic_data_transfer_enable_0_gb, data.transfer_enable ?: 0)
             planDescription.text = "¥${(data.month_price ?: 0.00).toDouble()/100}"
 
             val month_price = (data.month_price ?: 0.00).toDouble()/100
@@ -120,7 +120,7 @@ class SubscriptionViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView)
 
         }else{
             onemohtthtest.text = itemView.context.getString(R.string.hc_disposable)
-            planPrice.text = "流量：${data.transfer_enable ?: 0}GB 一次性"
+            planPrice.text = itemView.context.getString(R.string.hc_traffic_data_transfer_enable_0_gb_2, data.transfer_enable ?: 0)
             planDescription.text = "¥${(data.onetime_price ?:  0.00).toDouble()/100}"
             val month_price = (data.onetime_price ?: 0.00).toDouble()/100
             val transform = data.transfer_enable ?: 0

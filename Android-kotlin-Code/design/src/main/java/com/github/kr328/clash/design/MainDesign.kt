@@ -78,7 +78,7 @@ class MainDesign(context: Context) : Design<MainDesign.Request>(context) ,PopupM
 
     suspend fun setSelectNodeName(name: String?) {
         withContext(Dispatchers.Main) {
-            binding.selectnodeName = name
+            binding.selectnodeName = PreferenceManager.displayNodeName(name ?: "")
         }
     }
 

@@ -76,7 +76,7 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
 
                             if (submitResponse?.message != null){
                                 withContext(Dispatchers.Main) {
-                                    Toast.makeText(context, "生成失败: ${submitResponse.message}",  Toast.LENGTH_SHORT).show()
+                                    Toast.makeText(context, context.getString(R.string.hc_generation_failed_submitresponse_m, submitResponse.message),  Toast.LENGTH_SHORT).show()
                                 }
                             }
                         }else{
@@ -99,8 +99,8 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
 
     fun  showDiag(code:String){
         val message = context.getString(R.string.hc_by_far_the_best_ladder_i_have_ever) +
-                "下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\n\n" +
-                "安装后打开填写我的邀请码：${code} 你能多得3天会员!\n"
+                context.getString(R.string.hc_download_link_recommended_to_use_c, PreferenceManager.getConfigFromPreferences(context)?.websiteURL) +
+                context.getString(R.string.hc_after_installation_open_and_fill_i, code)
 
         context.showCustomDialog(
             title = context.getString(R.string.hc_recommended_copy),
@@ -184,7 +184,7 @@ class InvitationDesign  (context: Context) : Design<InvitationDesign.Request>(co
                         listdata?.forEach { item ->
                             withContext(Dispatchers.Main) {
                                 if (index == 0) {
-                                    binding.inviteZhucenum = "${item}人"
+                                    binding.inviteZhucenum = context.getString(R.string.hc_item_people, item)
                                 } else if (index == 1) {
                                     binding.inviteQuerenzhong = "¥${item}.00"
                                 } else if (index == 2) {

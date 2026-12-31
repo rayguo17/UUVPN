@@ -24,6 +24,7 @@ class MainApplication : Application() {
 
         PreferenceManagerServer.init(this)
         PreferenceManager.init(this)
+        com.github.kr328.clash.network.ApiContext.init(this)
 
         Global.init(this)
 

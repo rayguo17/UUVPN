@@ -196,14 +196,14 @@ class RegisterActivity : AppCompatActivity() {
                         // Process the error message or show it to the user
                         if (!message.isNullOrEmpty()) {
                             withContext(Dispatchers.Main) {
-                                Toast.makeText(this@RegisterActivity, "注册失败：${message}", Toast.LENGTH_LONG).show()
+                                Toast.makeText(this@RegisterActivity, getString(R.string.hc_registration_failed_message, message), Toast.LENGTH_LONG).show()
                             }
                         }
                         println( "Message: $message,  ")
                     } catch (e: JSONException) {
                         // Handle JSON parsing error
                         withContext(Dispatchers.Main) {
-                            Toast.makeText(this@RegisterActivity, "注册失败：${e.message}", Toast.LENGTH_LONG).show()
+                            Toast.makeText(this@RegisterActivity, getString(R.string.hc_registration_failed_e_message, e.message), Toast.LENGTH_LONG).show()
                         }
                     }
                 }

@@ -9,6 +9,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.github.kr328.clash.core.model.Proxy
+import com.github.kr328.clash.design.PreferenceManager
 import com.github.kr328.clash.design.R
 import com.github.kr328.clash.design.adapter.ProxyAdapter.Holder
 import com.github.kr328.clash.design.component.ProxyViewConfig
@@ -199,7 +200,7 @@ class ServerListAdapter(private val surface: Surface,
 
             holder.serverInfo.text = server.title
 
-            if (server.title == com.github.kr328.clash.common.Global.application.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)){
+            if (server.title == com.github.kr328.clash.common.Global.application.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection) || PreferenceManager.isAutoNode(server.title)){
                 holder.serverLimit.text = com.github.kr328.clash.common.Global.application.getString(R.string.hc_intelligent_matching_of_optimal_ro)
             }else{
                 holder.serverLimit.text = server.subtitle

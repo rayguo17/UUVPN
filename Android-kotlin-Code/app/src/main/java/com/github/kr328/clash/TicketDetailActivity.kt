@@ -191,7 +191,7 @@ class TicketDetailActivity  : BaseListActivity<TicketMessage>() {
 
                                 if (submitResponse?.message != null){
                                     withContext(Dispatchers.Main) {
-                                        Toast.makeText(this@TicketDetailActivity, "回复失败: ${submitResponse.message}",  Toast.LENGTH_SHORT).show()
+                                        Toast.makeText(this@TicketDetailActivity, getString(R.string.hc_reply_failed_submitresponse_messag, submitResponse.message),  Toast.LENGTH_SHORT).show()
                                     }
                                 }
                             }else{

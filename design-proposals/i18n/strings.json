@@ -2239,33 +2239,33 @@
    "ref": "BaseListActivity.kt:214"
   },
   "hc_request_failed_error_code_response": {
-   "en": "Request failed, error code: ${response.code()}",
-   "zh": "请求失败，错误码: ${response.code()}",
-   "my": "တောင်းဆိုမှု မအောင်မြင်ပါ၊ အမှားကုဒ်- ${response.code()}",
+   "en": "Request failed, error code: %1$s",
+   "zh": "请求失败，错误码: %1$s",
+   "my": "တောင်းဆိုမှု မအောင်မြင်ပါ၊ အမှားကုဒ်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ApiService.kt:142"
   },
   "hc_request_timed_out_please_check_net": {
-   "en": "Request timed out, please check network connection: ${e.message}",
-   "zh": "请求超时，请检查网络连接: ${e.message}",
-   "my": "တောင်းဆိုမှု အချိန်ကုန်သွားသည်၊ ကျေးဇူးပြု၍ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message}",
+   "en": "Request timed out, please check network connection: %1$s",
+   "zh": "请求超时，请检查网络连接: %1$s",
+   "my": "တောင်းဆိုမှု အချိန်ကုန်သွားသည်၊ ကျေးဇူးပြု၍ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ApiService.kt:146"
   },
   "hc_network_error_please_check_network": {
-   "en": "Network error, please check network connection: ${e.message}",
-   "zh": "网络错误，请检查网络连接: ${e.message}",
-   "my": "ကွန်ရက် အမှားအယွင်း၊ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- ${e.message}",
+   "en": "Network error, please check network connection: %1$s",
+   "zh": "网络错误，请检查网络连接: %1$s",
+   "my": "ကွန်ရက် အမှားအယွင်း၊ ကွန်ရက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ApiService.kt:149"
   },
   "hc_unknown_error_e_message": {
-   "en": "Unknown error: ${e.message}",
-   "zh": "未知错误: ${e.message}",
-   "my": "အမည်မသိ အမှား- ${e.message}",
+   "en": "Unknown error: %1$s",
+   "zh": "未知错误: %1$s",
+   "my": "အမည်မသိ အမှား- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ApiService.kt:152"
@@ -2855,17 +2855,17 @@
    "ref": "LoginActivity.kt:204"
   },
   "hc_login_failed_message": {
-   "en": "Login failed: ${message}",
-   "zh": "登录失败：${message}",
-   "my": "အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${message}",
+   "en": "Login failed: %1$s",
+   "zh": "登录失败：%1$s",
+   "my": "အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "LoginActivity.kt:250"
   },
   "hc_login_failed_e_message": {
-   "en": "Login failed: ${e.message}",
-   "zh": "登录失败：${e.message}",
-   "my": "အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- ${e.message}",
+   "en": "Login failed: %1$s",
+   "zh": "登录失败：%1$s",
+   "my": "အကောင့်ဝင်ခြင်း မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "LoginActivity.kt:257"
@@ -2927,17 +2927,17 @@
    "ref": "RegisterActivity.kt:156"
   },
   "hc_registration_failed_message": {
-   "en": "Registration failed: ${message}",
-   "zh": "注册失败：${message}",
-   "my": "မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${message}",
+   "en": "Registration failed: %1$s",
+   "zh": "注册失败：%1$s",
+   "my": "မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "RegisterActivity.kt:199"
   },
   "hc_registration_failed_e_message": {
-   "en": "Registration failed: ${e.message}",
-   "zh": "注册失败：${e.message}",
-   "my": "မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- ${e.message}",
+   "en": "Registration failed: %1$s",
+   "zh": "注册失败：%1$s",
+   "my": "မှတ်ပုံတင်ခြင်း မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "RegisterActivity.kt:206"
@@ -3007,9 +3007,9 @@
    "ref": "TicketDetailActivity.kt:178"
   },
   "hc_reply_failed_submitresponse_messag": {
-   "en": "Reply failed: ${submitResponse.message}",
-   "zh": "回复失败: ${submitResponse.message}",
-   "my": "ပြန်ကြားခြင်း မအောင်မြင်ပါ- ${submitResponse.message}",
+   "en": "Reply failed: %1$s",
+   "zh": "回复失败: %1$s",
+   "my": "ပြန်ကြားခြင်း မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "TicketDetailActivity.kt:194"
@@ -3143,17 +3143,17 @@
    "ref": "ConfigOrderDesign.kt:53"
   },
   "hc_order_failed_submitresponse_messag": {
-   "en": "Order failed:${submitResponse.message}",
-   "zh": "下单失败:${submitResponse.message}",
-   "my": "မှာယူမှု မအောင်မြင်ပါ-${submitResponse.message}",
+   "en": "Order failed:%1$s",
+   "zh": "下单失败:%1$s",
+   "my": "မှာယူမှု မအောင်မြင်ပါ-%1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ConfigOrderDesign.kt:80"
   },
   "hc_product_name_plan_name": {
-   "en": "Product name: ${plan?.name}",
-   "zh": "商品名称：${plan?.name}",
-   "my": "ထုတ်ကုန်အမည်- ${plan?.name}",
+   "en": "Product name: %1$s",
+   "zh": "商品名称：%1$s",
+   "my": "ထုတ်ကုန်အမည်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ConfigOrderDesign.kt:98"
@@ -3175,9 +3175,9 @@
    "ref": "ConfigOrderDesign.kt:103"
   },
   "hc_product_traffic_plan_transfer_enab": {
-   "en": "Product traffic: ${plan?.transfer_enable} GB",
-   "zh": "商品流量：${plan?.transfer_enable} GB",
-   "my": "ထုတ်ကုန်အသွားအလာ- ${plan?.transfer_enable} GB",
+   "en": "Product traffic: %1$s GB",
+   "zh": "商品流量：%1$s GB",
+   "my": "ထုတ်ကုန်အသွားအလာ- %1$s GB",
    "src": "hardcoded",
    "note": "",
    "ref": "ConfigOrderDesign.kt:109"
@@ -3223,9 +3223,9 @@
    "ref": "SubmitOrderViewDesign.kt:88"
   },
   "hc_settlement_request_failed_submitre": {
-   "en": "Settlement request failed: ${submitResponse.message}",
-   "zh": "结算请求失败:${submitResponse.message}",
-   "my": "ဖြေရှင်းရန် တောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message}",
+   "en": "Settlement request failed: %1$s",
+   "zh": "结算请求失败:%1$s",
+   "my": "ဖြေရှင်းရန် တောင်းဆိုချက် မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:125"
@@ -3255,49 +3255,49 @@
    "ref": "SubmitOrderViewDesign.kt:182"
   },
   "hc_order_request_failed_submitrespons": {
-   "en": "Order request failed: ${submitResponse.message}",
-   "zh": "订单请求失败:${submitResponse.message}",
-   "my": "မှာယူမှုတောင်းဆိုချက် မအောင်မြင်ပါ- ${submitResponse.message}",
+   "en": "Order request failed: %1$s",
+   "zh": "订单请求失败:%1$s",
+   "my": "မှာယူမှုတောင်းဆိုချက် မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:239"
   },
   "hc_product_name_data_plan_name": {
-   "en": "Product name: ${data?.plan?.name}",
-   "zh": "商品名称：${data?.plan?.name}",
-   "my": "ထုတ်ကုန်အမည်- ${data?.plan?.name}",
+   "en": "Product name: %1$s",
+   "zh": "商品名称：%1$s",
+   "my": "ထုတ်ကုန်အမည်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:268"
   },
   "hc_order_number_data_trade_no": {
-   "en": "Order number: ${data?.trade_no}",
-   "zh": "订单号：${data?.trade_no}",
-   "my": "အော်ဒါနံပါတ်- ${data?.trade_no}",
+   "en": "Order number: %1$s",
+   "zh": "订单号：%1$s",
+   "my": "အော်ဒါနံပါတ်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:269"
   },
   "hc_type_period_data_periodzh": {
-   "en": "Type/Period: ${data?.periodZh}",
-   "zh": "类型/周期：${data?.periodZh}",
-   "my": "အမျိုးအစား/ကာလ- ${data?.periodZh}",
+   "en": "Type/Period: %1$s",
+   "zh": "类型/周期：%1$s",
+   "my": "အမျိုးအစား/ကာလ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:273"
   },
   "hc_product_traffic_data_plan_transfer": {
-   "en": "Product traffic: ${data?.plan?.transfer_enable} GB",
-   "zh": "商品流量：${data?.plan?.transfer_enable} GB",
-   "my": "ထုတ်ကုန်အသွားအလာ- ${data?.plan?.transfer_enable} GB",
+   "en": "Product traffic: %1$s GB",
+   "zh": "商品流量：%1$s GB",
+   "my": "ထုတ်ကုန်အသွားအလာ- %1$s GB",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:274"
   },
   "hc_creation_time_formattimestamp_data": {
-   "en": "Creation time: ${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
-   "zh": "创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
-   "my": "ဖန်တီးချိန်- ${ formatTimestamp((data?.created_at ?: 0) * 1000L)}",
+   "en": "Creation time: %1$s",
+   "zh": "创建时间：%1$s",
+   "my": "ဖန်တီးချိန်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "SubmitOrderViewDesign.kt:275"
@@ -3327,9 +3327,9 @@
    "ref": "HelpDesign.kt:223"
   },
   "hc_submission_failed_submitresponse_m": {
-   "en": "Submission failed: ${submitResponse.message}",
-   "zh": "提交失败: ${submitResponse.message}",
-   "my": "တင်ပြမှု မအောင်မြင်ပါ- ${submitResponse.message}",
+   "en": "Submission failed: %1$s",
+   "zh": "提交失败: %1$s",
+   "my": "တင်ပြမှု မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "HelpDesign.kt:236"
@@ -3351,9 +3351,9 @@
    "ref": "ProfileDesign.kt:96"
   },
   "hc_expiration_time_formattimestamp_ap": {
-   "en": "Expiration time: ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
-   "zh": "到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
-   "my": "သက်တမ်းကုန်ဆုံးချိန်- ${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}",
+   "en": "Expiration time: %1$s",
+   "zh": "到期时间：%1$s",
+   "my": "သက်တမ်းကုန်ဆုံးချိန်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "ProfileDesign.kt:98"
@@ -3399,9 +3399,9 @@
    "ref": "ProfileDesign.kt:123"
   },
   "hc_loading_failed_error_message": {
-   "en": "Loading failed: ${error.message}",
-   "zh": "加载失败: ${error.message}",
-   "my": "တင်ခြင်း မအောင်မြင်ပါ- ${error.message}",
+   "en": "Loading failed: %1$s",
+   "zh": "加载失败: %1$s",
+   "my": "တင်ခြင်း မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "BaseListActivity.kt:269"
@@ -3415,9 +3415,9 @@
    "ref": "InvitationDesign.kt:56"
   },
   "hc_generation_failed_submitresponse_m": {
-   "en": "Generation failed: ${submitResponse.message}",
-   "zh": "生成失败: ${submitResponse.message}",
-   "my": "မျိုးဆက် မအောင်မြင်ပါ- ${submitResponse.message}",
+   "en": "Generation failed: %1$s",
+   "zh": "生成失败: %1$s",
+   "my": "မျိုးဆက် မအောင်မြင်ပါ- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "InvitationDesign.kt:79"
@@ -3439,17 +3439,17 @@
    "ref": "InvitationDesign.kt:101"
   },
   "hc_download_link_recommended_to_use_c": {
-   "en": "Download link (recommended to use Chrome browser): ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
-   "zh": "下载链接（推荐使用Chrome浏览器访问）：${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
-   "my": "ဒေါင်းလုဒ်လင့်ခ် (Chrome ဘရောက်ဆာကို အသုံးပြုရန် အကြံပြုထားသည်- ${PreferenceManager.getConfigFromPreferences(context)?.websiteURL}\\n\\n",
+   "en": "Download link (recommended to use Chrome browser): %1$s\\n\\n",
+   "zh": "下载链接（推荐使用Chrome浏览器访问）：%1$s\\n\\n",
+   "my": "ဒေါင်းလုဒ်လင့်ခ် (Chrome ဘရောက်ဆာကို အသုံးပြုရန် အကြံပြုထားသည်- %1$s\\n\\n",
    "src": "hardcoded",
    "note": "",
    "ref": "InvitationDesign.kt:102"
   },
   "hc_after_installation_open_and_fill_i": {
-   "en": "After installation, open and fill in my invitation code: ${code} You can get 3 more days of membership! \\n",
-   "zh": "安装后打开填写我的邀请码：${code} 你能多得3天会员!\\n",
-   "my": "ထည့်သွင်းပြီးနောက်၊ ဖွင့်ပြီး ကျွန်ုပ်၏ ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပါ- ${code} သင်သည် နောက်ထပ် 3 ရက်အဖွဲ့ဝင်ခြင်းကို ရနိုင်သည်။ \\n",
+   "en": "After installation, open and fill in my invitation code: %1$s You can get 3 more days of membership! \\n",
+   "zh": "安装后打开填写我的邀请码：%1$s 你能多得3天会员!\\n",
+   "my": "ထည့်သွင်းပြီးနောက်၊ ဖွင့်ပြီး ကျွန်ုပ်၏ ဖိတ်ကြားချက်ကုဒ်ကို ဖြည့်ပါ- %1$s သင်သည် နောက်ထပ် 3 ရက်အဖွဲ့ဝင်ခြင်းကို ရနိုင်သည်။ \\n",
    "src": "hardcoded",
    "note": "",
    "ref": "InvitationDesign.kt:103"
@@ -3503,17 +3503,17 @@
    "ref": "InvitationDesign.kt:169"
   },
   "hc_item_people": {
-   "en": "${item}people",
-   "zh": "${item}人",
-   "my": "${item}လူတွေ",
+   "en": "%1$speople",
+   "zh": "%1$s人",
+   "my": "%1$sလူတွေ",
    "src": "hardcoded",
    "note": "",
    "ref": "InvitationDesign.kt:187"
   },
   "hc_traffic_data_transfer_enable_0_gb": {
-   "en": "Traffic: ${data.transfer_enable ?: 0}GB",
-   "zh": "流量：${data.transfer_enable ?: 0}GB",
-   "my": "ယာဉ်အသွားအလာ- ${data.transfer_enable ?: 0}GB",
+   "en": "Traffic: %1$sGB",
+   "zh": "流量：%1$sGB",
+   "my": "ယာဉ်အသွားအလာ- %1$sGB",
    "src": "hardcoded",
    "note": "",
    "ref": "PlanDataAdapter.kt:84"
@@ -3551,9 +3551,9 @@
    "ref": "PlanDataAdapter.kt:115"
   },
   "hc_traffic_data_transfer_enable_0_gb_2": {
-   "en": "Traffic: ${data.transfer_enable ?: 0}GB one-time",
-   "zh": "流量：${data.transfer_enable ?: 0}GB 一次性",
-   "my": "အသွားအလာ- ${data.transfer_enable ?: 0}GB တစ်ကြိမ်",
+   "en": "Traffic: %1$sGB one-time",
+   "zh": "流量：%1$sGB 一次性",
+   "my": "အသွားအလာ- %1$sGB တစ်ကြိမ်",
    "src": "hardcoded",
    "note": "",
    "ref": "PlanDataAdapter.kt:123"
@@ -3799,9 +3799,9 @@
    "ref": "ServerListAdapter.kt:203"
   },
   "hc_creation_time_formattimestamp_data_2": {
-   "en": "Creation time: ${formatTimestamp(data.created_at ?: 0)}",
-   "zh": "创建时间： ${formatTimestamp(data.created_at ?: 0)}",
-   "my": "ဖန်တီးချိန်- ${formatTimestamp(data.created_at ?: 0)}",
+   "en": "Creation time: %1$s",
+   "zh": "创建时间： %1$s",
+   "my": "ဖန်တီးချိန်- %1$s",
    "src": "hardcoded",
    "note": "",
    "ref": "TicketsDataAdapter.kt:82"

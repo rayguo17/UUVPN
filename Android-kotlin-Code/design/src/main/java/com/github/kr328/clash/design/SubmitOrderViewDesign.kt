@@ -122,7 +122,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
 
                             if (submitResponse?.message != null){
                                 withContext(Dispatchers.Main) {
-                                    showToast("结算请求失败:${submitResponse.message}", ToastDuration.Long)
+                                    showToast(context.getString(R.string.hc_settlement_request_failed_submitre, submitResponse.message), ToastDuration.Long)
                                 }
                             }
                         }else{
@@ -179,7 +179,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
                                                         )
                                                     val item = it[i]
                                                     frameLayout.typeTextView.text = item.name
-                                                    frameLayout.amountTextView.text =  "手续费：${item.handling_fee_percent ?: "0.00"}%"
+                                                    frameLayout.amountTextView.text = context.getString(R.string.hc_handling_fee_item_handling_fee_per, item.handling_fee_percent ?: "0.00")
 
 
                                                     frameLayout.planitemFrameLayout.setOnClickListener {
@@ -236,7 +236,7 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
 
                         if (submitResponse?.message != null){
                             withContext(Dispatchers.Main) {
-                                showToast("订单请求失败:${submitResponse.message}", ToastDuration.Long)
+                                showToast(context.getString(R.string.hc_order_request_failed_submitrespons, submitResponse.message), ToastDuration.Long)
                             }
                         }
                     }else{
@@ -265,14 +265,14 @@ class SubmitOrderViewDesign  (context: Context) : Design<SubmitOrderViewDesign.R
 
     private fun fillData(data: QueryOrderData?) {
         data.let {
-            binding.configorderPlanname  = "商品名称：${data?.plan?.name}"
-            binding.configorderTradeno = "订单号：${data?.trade_no}"
+            binding.configorderPlanname  = context.getString(R.string.hc_product_name_data_plan_name, data?.plan?.name)
+            binding.configorderTradeno = context.getString(R.string.hc_order_number_data_trade_no, data?.trade_no)
             binding.configorderPlanname2 = data?.plan?.name
             val amount = (data?.total_amount?.toDouble() ?: 0.0)/100
             binding.configorderPlanamount =  "¥ ${amount}0"
-            binding.configorderPlantype = "类型/周期：${data?.periodZh}"
-            binding.configorderPlantransfer =  "商品流量：${data?.plan?.transfer_enable} GB"
-            binding.configorderTimer = "创建时间：${ formatTimestamp((data?.created_at ?: 0) * 1000L)}"
+            binding.configorderPlantype = context.getString(R.string.hc_type_period_data_periodzh, data?.periodZh)
+            binding.configorderPlantransfer =  context.getString(R.string.hc_product_traffic_data_plan_transfer, data?.plan?.transfer_enable)
+            binding.configorderTimer = context.getString(R.string.hc_creation_time_formattimestamp_data,  formatTimestamp((data?.created_at ?: 0) * 1000L))
             binding.orderDetailsStatus.text = data?.statusZh
             if (data?.status == 0){
                 binding.confirmPaymentButton.visibility = View.VISIBLE

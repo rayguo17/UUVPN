@@ -77,7 +77,7 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
 
                             if (submitResponse?.message != null){
                                 withContext(Dispatchers.Main) {
-                                    showToast("下单失败:${submitResponse.message}", ToastDuration.Long)
+                                    showToast(context.getString(R.string.hc_order_failed_submitresponse_messag, submitResponse.message), ToastDuration.Long)
                                 }
                             }
                         }else{
@@ -95,7 +95,7 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
     fun fillData(plan: PlanData?){
 
 
-        binding.configorderPlanname = "商品名称：${plan?.name}"
+        binding.configorderPlanname = context.getString(R.string.hc_product_name_plan_name, plan?.name)
         if (plan?.onetime_price != null && plan.onetime_price > 0) {
             binding.configorderPlantype = context.getString(R.string.hc_type_cycle_disposable)
             binding.configorderPlantype2 = context.getString(R.string.hc_disposable)
@@ -106,7 +106,7 @@ class ConfigOrderDesign (context: Context) : Design<ConfigOrderDesign.Request>(c
 
         binding.configorderPlanname2 = "${plan?.name}"
 
-        binding.configorderPlantransfer = "商品流量：${plan?.transfer_enable} GB"
+        binding.configorderPlantransfer = context.getString(R.string.hc_product_traffic_plan_transfer_enab, plan?.transfer_enable)
         if (plan?.onetime_price !=null) {
             binding.configorderPlanamount = "¥ ${plan?.onetime_price.toFloat()/100}0"
         }else{

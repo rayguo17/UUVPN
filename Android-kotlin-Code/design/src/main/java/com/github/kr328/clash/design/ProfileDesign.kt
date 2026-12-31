@@ -95,17 +95,18 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
             if ( APIGlobalObject.subData?.expired_at == null){
                 binding.accountPlantime = context.getString(R.string.hc_this_subscription_is_valid_for_a_l)
             }else{
-                binding.accountPlantime = "到期时间：${ formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L)}"
+                binding.accountPlantime = context.getString(R.string.hc_expiration_time_formattimestamp_ap,  formatTimestamp((APIGlobalObject.subData?.expired_at ?: 0) * 1000L))
             }
             val total = APIGlobalObject.subData?.plan?.transfer_enable ?: 0
+            val totalGB = total.toDouble().div(1024).div(1024).div(1024)
             val upmb = (APIGlobalObject.subData?.d ?: 0.00).toDouble().div(1024).div(1024).div(1024)
             val downmb = (APIGlobalObject.subData?.u ?: 0.00).toDouble().div(1024).div(1024).div(1024)
             val usd =  upmb + downmb
-            binding.accountPlanuseinfo = "已用 ${String.format("%.2f", usd)}GB/总计 ${total}GB"
+            binding.accountPlanuseinfo = context.getString(R.string.linkvpn_plan_usage, String.format("%.2f", usd), String.format("%.2f", totalGB))
 
-            if (total>0 && usd>0) {
-                binding.accountProgressValue = (usd /total.toDouble()  * 100).toInt()
-                if(usd > total){
+            if (totalGB>0 && usd>0) {
+                binding.accountProgressValue = (usd /totalGB  * 100).toInt()
+                if(usd > totalGB){
                     binding.useedprogressBar.progressTintList =  ColorStateList.valueOf(
 //                        context.resolveThemedColor(R.attr.colorOnPrimary)
                         Color.parseColor("#ce665e")

@@ -79,7 +79,7 @@ class TicketViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         // 绑定数据
         titleTextView.text = "#${data.id ?: 0} - ${data.subject ?: ""}"
 
-        creationTimeTextView.text = "创建时间： ${formatTimestamp(data.created_at ?: 0)}"
+        creationTimeTextView.text = itemView.context.getString(R.string.hc_creation_time_formattimestamp_data_2, formatTimestamp(data.created_at ?: 0))
         if (data.status == 0){
             statusTextView.text = itemView.context.getString(R.string.hc_current_status_awaiting_reply_2)
             closeButton.visibility = View.VISIBLE

@@ -266,7 +266,7 @@ abstract class BaseListActivity<T> : AppCompatActivity() {
 
     private fun showError(error: Throwable) {
         runOnUiThread {
-            Toast.makeText(this, "加载失败: ${error.message}", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.hc_loading_failed_error_message, error.message), Toast.LENGTH_SHORT).show()
         }
     }
 

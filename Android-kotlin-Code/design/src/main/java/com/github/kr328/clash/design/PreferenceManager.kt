@@ -38,16 +38,26 @@ object PreferenceManager {
         }
 
     var selectnodeName: String
-        get() = prefs.getString("selectnodeName", appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)) ?: appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
+        get() = prefs.getString("selectnodeName", "auto") ?: "auto"
         set(value) {
             prefs.edit().putString("selectnodeName", value).apply()
         }
 
     var modeName: String
-        get() = prefs.getString("modeName", appContext.getString(com.github.kr328.clash.common.R.string.hc_smart_mode)) ?: appContext.getString(com.github.kr328.clash.common.R.string.hc_smart_mode)
+        get() = prefs.getString("modeName", "Rule") ?: "Rule"
         set(value) {
             prefs.edit().putString("modeName", value).apply()
         }
+
+    // D: prefs 存语言无关值；展示层再本地化（legacy 中文旧值兼容）
+    fun isAutoNode(v: String?): Boolean =
+        v.isNullOrEmpty() || v == "auto" || v == "自动选择" ||
+            v == appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
+
+    fun autoNodeLabel(): String =
+        appContext.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
+
+    fun displayNodeName(v: String): String = if (isAutoNode(v)) autoNodeLabel() else v
 
     var loginemail: String
         get() = prefs.getString("loginemail", "") ?: ""
@@ -195,7 +205,7 @@ object PreferenceManager {
 class PreferenceLiveData(private val context: Context,) : LiveData<String>() {
     private var pref: SharedPreferences? = null
     private val key: String = "selectnodeName"
-    private val defValue: String get() = context.getString(com.github.kr328.clash.common.R.string.hc_automatic_selection)
+    private val defValue: String get() = "auto"
     private var listener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
         if (key == this.key) {
             value = pref?.getString(key, defValue)

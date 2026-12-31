@@ -1,6 +1,7 @@
 package com.github.kr328.clash.network
 
 import android.content.Context
+import com.github.kr328.clash.design.R
 import com.google.gson.annotations.SerializedName
 import kotlinx.coroutines.time.withTimeout
 import kotlinx.coroutines.withTimeout
@@ -16,6 +17,15 @@ import java.io.Serializable
 import java.util.concurrent.TimeoutException
 
 /// 所有网络接口
+object ApiContext {
+    @Volatile
+    lateinit var appContext: Context
+
+    fun init(context: Context) {
+        appContext = context
+    }
+}
+
 interface ApiService {
 
     @GET("config")
@@ -269,22 +279,22 @@ data class QueryOrderData(
     // status 对应的中文描述
     val statusZh: String
         get() = when (status) {
-            0 -> "待支付"
-            1 -> "已支付"
-            2 -> "已取消"
-            3 -> "已支付"
-            else -> "未知"
+            0 -> ApiContext.appContext.getString(R.string.hc_to_be_paid)
+            1 -> ApiContext.appContext.getString(R.string.hc_paid)
+            2 -> ApiContext.appContext.getString(R.string.hc_canceled)
+            3 -> ApiContext.appContext.getString(R.string.hc_paid)
+            else -> ApiContext.appContext.getString(R.string.hc_unknown)
         }
     // period 对应的中文描述
     val periodZh: String
         get() = when (period) {
-            "month_price" -> "月付"
-            "quarter_price" -> "季付"
-            "half_year_price" -> "半年付"
-            "year_price" -> "年付"
-            "two_year_price" -> "两年付"
-            "three_year_price" -> "三年付"
-            "onetime_price" -> "一次性付"
+            "month_price" -> ApiContext.appContext.getString(R.string.hc_monthly_payment)
+            "quarter_price" -> ApiContext.appContext.getString(R.string.hc_quarterly_payment)
+            "half_year_price" -> ApiContext.appContext.getString(R.string.hc_paid_half_yearly)
+            "year_price" -> ApiContext.appContext.getString(R.string.hc_annual_payment)
+            "two_year_price" -> ApiContext.appContext.getString(R.string.hc_paid_for_two_years)
+            "three_year_price" -> ApiContext.appContext.getString(R.string.hc_pay_in_three_years)
+            "onetime_price" -> ApiContext.appContext.getString(R.string.hc_one_time_payment)
             else -> ""
         }
 }
@@ -454,23 +464,23 @@ data class OrderData(
     // status 对应的中文描述
     val statusZh: String
         get() = when (status) {
-            0 -> "待支付"
-            1 -> "已支付"
-            2 -> "已取消"
-            3 -> "已支付"
-            else -> "未知"
+            0 -> ApiContext.appContext.getString(R.string.hc_to_be_paid)
+            1 -> ApiContext.appContext.getString(R.string.hc_paid)
+            2 -> ApiContext.appContext.getString(R.string.hc_canceled)
+            3 -> ApiContext.appContext.getString(R.string.hc_paid)
+            else -> ApiContext.appContext.getString(R.string.hc_unknown)
         }
 
     // period 对应的中文描述
     val periodZh: String
         get() = when (period) {
-            "month_price" -> "月付"
-            "quarter_price" -> "季付"
-            "half_year_price" -> "半年付"
-            "year_price" -> "年付"
-            "two_year_price" -> "两年付"
-            "three_year_price" -> "三年付"
-            "onetime_price" -> "一次性付"
+            "month_price" -> ApiContext.appContext.getString(R.string.hc_monthly_payment)
+            "quarter_price" -> ApiContext.appContext.getString(R.string.hc_quarterly_payment)
+            "half_year_price" -> ApiContext.appContext.getString(R.string.hc_paid_half_yearly)
+            "year_price" -> ApiContext.appContext.getString(R.string.hc_annual_payment)
+            "two_year_price" -> ApiContext.appContext.getString(R.string.hc_paid_for_two_years)
+            "three_year_price" -> ApiContext.appContext.getString(R.string.hc_pay_in_three_years)
+            "onetime_price" -> ApiContext.appContext.getString(R.string.hc_one_time_payment)
             else -> ""
         }
 }

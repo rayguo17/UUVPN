@@ -752,15 +752,17 @@ class MainActivity : BaseActivity<MainDesign>() {
                                 if ( progxys.proxies.size > 2)
                                 {
 
-                                    val zutuolist = progxys.proxies.filter {  it.title == getString(R.string.hc_automatic_selection) }
+                                    val zutuolist = progxys.proxies.filter { PreferenceManager.isAutoNode(it.title) }
                                     var  autoNode = ""
                                     if (PreferenceManager.selectnodeName.length > 0){
-                                        autoNode = PreferenceManager.selectnodeName
+                                        autoNode = if (PreferenceManager.isAutoNode(PreferenceManager.selectnodeName))
+                                            (zutuolist.firstOrNull()?.title ?: PreferenceManager.selectnodeName)
+                                        else PreferenceManager.selectnodeName
 
                                     }  else{
                                         if (zutuolist.size > 0){
                                             //说明存在自动选择
-                                            autoNode = getString(R.string.hc_automatic_selection)
+                                            autoNode = zutuolist.first().title
                                         }else{
                                             autoNode = progxys.proxies.first().title
                                         }

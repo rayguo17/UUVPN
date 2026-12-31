@@ -280,14 +280,14 @@ class LoginActivity : AppCompatActivity() {
                         // Process the error message or show it to the user
                         if (!message.isNullOrEmpty()) {
                             withContext(Dispatchers.Main) {
-                                Toast.makeText(this@LoginActivity, "登录失败：${message}", Toast.LENGTH_LONG).show()
+                                Toast.makeText(this@LoginActivity, getString(R.string.hc_login_failed_message, message), Toast.LENGTH_LONG).show()
                             }
                         }
                         println( "Message: $message,  ")
                     } catch (e: JSONException) {
                         // Handle JSON parsing error
                         withContext(Dispatchers.Main) {
-                            Toast.makeText(this@LoginActivity, "登录失败：${e.message}", Toast.LENGTH_LONG).show()
+                            Toast.makeText(this@LoginActivity, getString(R.string.hc_login_failed_e_message, e.message), Toast.LENGTH_LONG).show()
                         }
                     }
                 }
