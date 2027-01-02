@@ -3836,6 +3836,20 @@
    "my": "%1$s GB အသုံးပြုပြီး စုစုပေါင်း %2$s GB",
    "src": "strings",
    "note": ""
+  },
+  "linkvpn_logs": {
+   "en": "Logs & diagnostics",
+   "zh": "日志与诊断",
+   "my": "မှတ်တမ်းများနှင့် ပြဿနာရှာဖွေရေး",
+   "src": "strings",
+   "note": "my 初稿待核（diagnostics 措辞）"
+  },
+  "linkvpn_settings_list": {
+   "en": "App settings",
+   "zh": "应用设置",
+   "my": "အက်ပ် ဆက်တင်များ",
+   "src": "strings",
+   "note": "my 初稿待核（app：表内另有 လျှောက်လွှာ）"
   }
  }
 }

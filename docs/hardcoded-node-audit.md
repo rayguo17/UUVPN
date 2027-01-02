@@ -39,3 +39,22 @@ dex 实证命令：`unzip -p <release apk> classes*.dex | strings | grep -cE '<�
 ## 5. 无残留声明
 
 截至本 commit：release 包 dex 与 main 源码中**不存在**任何硬编码节点 IP、端口段、uuid、Reality pbk/sid、ws path；节点信息唯一来源为服务器订阅/manifest 通道。历史 git 中的旧 keystore 二进制另案（用户拍板 filter-repo/转 private，未执行）。
+
+## 6. 审计清单（文件:行:类型）
+
+**节点级常量命中＝0**（源码与 release dex，模式见 §1）。以下为现存常量逐条定性：
+
+| 文件:行 | 类型 | 定性 |
+|---|---|---|
+| `design/build.gradle.kts:16-27` | 构建期注入点 | bootstrap.properties（仓外 600/gitignore）→XOR/Base64→BuildConfig BOOTSTRAP_API/BASE；非明文、非节点 |
+| `design/src/main/java/com/github/kr328/clash/design/network/ApiClient.kt:51` | 运行时解码 | Bootstrap.decode(BuildConfig.BOOTSTRAP_API)；通道端点，非节点 |
+| `design/src/main/java/com/github/kr328/clash/design/util/Bootstrap.kt:18` | 解码实现 | XOR key=SHA-256(label)[:16]；无服务器常量 |
+| `app/src/main/java/com/github/kr328/clash/util/SubscriptionConverter.kt:58-65` | 公共 resolver 名单 | DOH_RULES（doh.pub/alidns/dns.google/cloudflare-dns/doh.360）＝公共 DoH 域，非节点信息 |
+| `app/src/main/java/com/github/kr328/clash/util/SubscriptionConverter.kt:80-97,133` | 防御注入常量 | client-fingerprint: chrome / support-x25519mlkem768: true（缺则补）；协议参数非节点信息 |
+| `app/src/main/java/com/github/kr328/clash/util/SubscriptionConverter.kt:212-220` | UI 语义常量 | group 名 自动选择/故障转移/XBoard；客户端语义非节点信息 |
+| `design/src/debug/java/com/github/kr328/clash/design/util/V1Config.kt:19` | manifest 通道默认端点 | **debug 源集**，release 不编译；节点参数仍全部来自 manifest |
+| `app/src/debug/java/com/github/kr328/clash/DebugHook.kt:29-37` | debug 联调 action | SET_BOOTSTRAP/V1_IMPORT action 字符串；非节点 |
+| `app/src/nettest/java/com/github/kr328/clash/nettest/Telemetry.kt:93-94` | 遥测通道运行时注入 | endpoint 来自 prefs（debug tel_url 注入）；nettest flavor 专属，代码不写死服务器地址 |
+
+**kunmetis 明文删除 commit：`784ba1c`**（node-info hygiene II：ApiClient 明文移除＋构建期注入＋XOR/Base64；V1Config/adb 接收器移 debug 源集）。
+复核实证：`unzip -p LinkVPN-4.0.3-…-16k.apk classes*.dex | strings | grep -cE '45\.32\.109\.76|59\.148\.123\.174|203\.184\.220\.2|kunmetis|bayesian|XkjH|_22WKl|3Bm5gQ|137dd0b1'` = **0**。

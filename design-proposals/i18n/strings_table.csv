@@ -514,3 +514,5 @@ hc_time_out,time out,超时,ခဏပွဲရပ်ခြင်း,hardcoded,,P
 hc_please_wait,Please wait...,请稍等...,ကျေးဇူးပြုပြီးခဏစောင့်ပါ...,hardcoded,,LoadingIndicator.kt:16
 hc_global_mode,global mode,全局模式,ကမ္ဘာလုံးဆိုင်ရာမုဒ်,hardcoded,,DynamicNotificationModule.kt:73
 linkvpn_plan_usage,Used %1$s GB / Total %2$s GB,已用 %1$s GB／总计 %2$s GB,%1$s GB အသုံးပြုပြီး စုစုပေါင်း %2$s GB,strings,,
+linkvpn_logs,Logs & diagnostics,日志与诊断,မှတ်တမ်းများနှင့် ပြဿနာရှာဖွေရေး,strings,my 初稿待核（diagnostics 措辞）,
+linkvpn_settings_list,App settings,应用设置,အက်ပ် ဆက်တင်များ,strings,my 初稿待核（app：表内另有 လျှောက်လွှာ）,
