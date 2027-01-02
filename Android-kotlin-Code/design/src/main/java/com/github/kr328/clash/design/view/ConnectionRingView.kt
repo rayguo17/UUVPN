@@ -67,10 +67,13 @@ class ConnectionRingView @JvmOverloads constructor(
         val d = minOf(width, height).toFloat()
         if (d <= 0f) return
         val s = resources.getDimension(R.dimen.lv_ring_width)
+        // spec v2.1: reserve inset so breath scale + glow stay inside view bounds
+        val inset = resources.getDimension(R.dimen.lv_ring_inset)
+        val usable = d - 2 * inset
         val cx = d / 2f
         val cy = d / 2f
-        val r = (d - s) / 2f
-        val coreR = d / 2f - s
+        val r = (usable - s) / 2f
+        val coreR = r - s / 2f
 
         ringPaint.strokeWidth = s
         ringPaint.strokeCap = Paint.Cap.BUTT
@@ -90,7 +93,7 @@ class ConnectionRingView @JvmOverloads constructor(
             ringPaint.color = withAlpha(0x80, color(R.color.lv_blue))
         }
         if (state == RingState.ON) {
-            ringPaint.setShadowLayer(24f * density, 0f, 0f, withAlpha((0x4D * glowAlpha).toInt(), color(R.color.lv_grad_start)))
+            ringPaint.setShadowLayer(inset * 0.7f, 0f, 0f, withAlpha((0x4D * glowAlpha).toInt(), color(R.color.lv_grad_start)))
             setLayerType(LAYER_TYPE_SOFTWARE, null)
         } else {
             ringPaint.clearShadowLayer()
@@ -114,7 +117,7 @@ class ConnectionRingView @JvmOverloads constructor(
                 addUpdateListener {
                     val t = it.animatedValue as Float
                     glowAlpha = 0.55f + (1.0f - 0.55f) * t
-                    breathScale = 1.0f + 0.03f * t
+                    breathScale = 1.0f + 0.02f * t
                     rebuildPaints()
                     invalidate()
                 }
@@ -139,10 +142,12 @@ class ConnectionRingView @JvmOverloads constructor(
         val d = minOf(width, height).toFloat()
         if (d <= 0f) return
         val s = resources.getDimension(R.dimen.lv_ring_width)
+        val inset = resources.getDimension(R.dimen.lv_ring_inset)
+        val usable = d - 2 * inset
         val cx = width / 2f
         val cy = height / 2f
-        val r = (d - s) / 2f
-        val coreR = d / 2f - s
+        val r = (usable - s) / 2f
+        val coreR = r - s / 2f
 
         canvas.drawCircle(cx, cy, coreR, corePaint)
         canvas.save()

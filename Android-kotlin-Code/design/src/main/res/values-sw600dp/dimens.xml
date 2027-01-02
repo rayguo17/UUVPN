@@ -24,5 +24,7 @@
     <dimen name="lv_button_h">56dp</dimen>
     <dimen name="lv_input_h">56dp</dimen>
     <dimen name="lv_content_max_width">480dp</dimen>
-    <dimen name="lv_hero_margin_top">20dp</dimen>
+    <dimen name="lv_hero_margin_top">8dp</dimen>
+    <dimen name="lv_ring_inset">12dp</dimen>
+    <dimen name="lv_ring_box">264dp</dimen>
 </resources>

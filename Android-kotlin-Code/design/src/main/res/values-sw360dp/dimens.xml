@@ -14,5 +14,7 @@
     <dimen name="lv_login_logo">92dp</dimen>
     <dimen name="lv_brand_name">17sp</dimen>
     <dimen name="lv_content_max_width">400dp</dimen>
-    <dimen name="lv_hero_margin_top">14dp</dimen>
+    <dimen name="lv_hero_margin_top">4dp</dimen>
+    <dimen name="lv_ring_inset">10dp</dimen>
+    <dimen name="lv_ring_box">228dp</dimen>
 </resources>

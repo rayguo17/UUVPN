@@ -136,5 +136,7 @@
     <dimen name="lv_agree_text">12sp</dimen>
     <dimen name="lv_footer_text">11sp</dimen>
     <dimen name="lv_content_max_width">400dp</dimen>
-    <dimen name="lv_hero_margin_top">8dp</dimen>
+    <dimen name="lv_hero_margin_top">2dp</dimen>
+    <dimen name="lv_ring_inset">9dp</dimen>
+    <dimen name="lv_ring_box">202dp</dimen>
 </resources>

@@ -143,8 +143,8 @@
                     <!-- Hero：连接环（尺寸随 sw 桶） -->
                     <FrameLayout
                         android:id="@+id/connection_button_wrap"
-                        android:layout_width="@dimen/lv_ring_size"
-                        android:layout_height="@dimen/lv_ring_size"
+                        android:layout_width="@dimen/lv_ring_box"
+                        android:layout_height="@dimen/lv_ring_box"
                         android:layout_gravity="center_horizontal"
                         android:layout_marginTop="@dimen/lv_hero_margin_top">
 

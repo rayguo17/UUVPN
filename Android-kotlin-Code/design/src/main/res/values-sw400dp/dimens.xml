@@ -8,5 +8,7 @@
     <dimen name="lv_status_title">24sp</dimen>
     <dimen name="lv_login_logo">100dp</dimen>
     <dimen name="lv_content_max_width">420dp</dimen>
-    <dimen name="lv_hero_margin_top">18dp</dimen>
+    <dimen name="lv_hero_margin_top">7dp</dimen>
+    <dimen name="lv_ring_inset">11dp</dimen>
+    <dimen name="lv_ring_box">246dp</dimen>
 </resources>
