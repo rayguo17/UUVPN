@@ -529,4 +529,5 @@
     <string name="tun_stack_mode">堆栈模式</string>
     <string name="tun_stack_system">系统堆栈</string>
     <string name="raw_cn">国内直连</string>
+    <string name="linkvpn_settings_center">设置中心</string>
 </resources>

@@ -598,4 +598,5 @@
     <string name="hc_please_wait">Please wait...</string>
     <string name="linkvpn_language">Language</string>
     <string name="linkvpn_language_system">Follow system</string>
+    <string name="linkvpn_settings_center">Settings center</string>
 </resources>
