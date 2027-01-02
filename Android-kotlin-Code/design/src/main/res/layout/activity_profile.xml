@@ -1,4 +1,3 @@
-
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 <data>
@@ -25,11 +24,21 @@
         type="String" />
 
     <variable
+        name="account_plantotal"
+        type="String" />
+
+    <variable
+        name="account_planremain"
+        type="String" />
+
+    <variable
         name="account_blance"
         type="String" />
+
     <variable
         name="account_yongjin"
         type="String" />
+
     <variable
         name="account_ProgressValue"
         type="Integer" />
@@ -37,549 +46,13 @@
 
 </data>
 
-    <androidx.coordinatorlayout.widget.CoordinatorLayout
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:orientation="vertical"
         android:background="@drawable/gradient_background"
         android:paddingStart="@{self.surface.insets.start}"
         android:paddingEnd="@{self.surface.insets.end}">
-
-        <ScrollView
-        android:id="@+id/scroll_root"
-        android:scrollbars="none"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent" >
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-
-        android:padding="16dp">
-
-
-
-        <!-- Header with gradient background -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="80dp"
-            android:orientation="vertical"
-            android:gravity="center">
-
-            <TextView
-                android:id="@+id/tvTitle"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:textColor="@android:color/white"
-                android:textSize="24sp"
-                android:textStyle="bold" />
-        </LinearLayout>
-
-        <!-- Account Information Card -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:id="@+id/view_accountinfo"
-
-            app:cardElevation="4dp"
-            app:cardCornerRadius="6dp"
-            android:layout_margin="4dp" >
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@color/white"
-                android:orientation="vertical"
-                android:padding="8dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/hc_account_information"
-                    android:textColor="@color/black"
-                    android:textSize="16sp" />
-
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@{account_email}"
-                    android:textColor="@color/black"
-                    android:textSize="18sp"
-                    android:layout_marginTop="4dp" />
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
-
-        <!-- Subscription Information Card -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-
-            app:cardElevation="4dp"
-            app:cardCornerRadius="6dp"
-            android:layout_margin="4dp"
-            android:id="@+id/view_accountinfo2"
-            >
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@color/white"
-                android:orientation="vertical"
-                android:padding="8dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/hc_my_subscription"
-                    android:textColor="@color/black"
-                    android:textSize="16sp" />
-                <!-- Divider between TextViews -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="0.5dp"
-                    android:background="@android:color/darker_gray"
-                    android:layout_marginTop="5dp"
-                    android:alpha="0.3"
-                    />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@{account_planname}"
-                    android:textSize="16sp"
-                    android:textColor="@color/black"
-                    android:layout_marginTop="4dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@{account_plantime}"
-                    android:textColor="@color/black"
-                    android:textSize="14sp"
-                    android:layout_marginTop="4dp" />
-
-                <!-- Progress bar for data usage -->
-                <ProgressBar
-                    android:id="@+id/useedprogress_bar"
-                    android:layout_width="match_parent"
-                    android:layout_height="4dp"
-                    android:progress="@{account_ProgressValue}"
-                    android:background="@color/gray_light"
-                    android:progressTint="@android:color/holo_green_light"
-                    style="?android:attr/progressBarStyleHorizontal"
-                    android:layout_marginTop="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@{account_planuseinfo}"
-                    android:textColor="@color/black"
-                    android:textSize="14sp"
-                    android:layout_marginTop="14dp" />
-
-
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
-
-        <!-- Other sections -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_marginTop="16dp"
-
-            app:cardElevation="4dp"
-            app:cardCornerRadius="6dp"
-            android:layout_margin="4dp"
-            android:id="@+id/view_accountinfo3"
-            >
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@color/white"
-                android:orientation="vertical"
-                android:padding="8dp">
-
-
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:text="@string/hc_buy_a_subscription"
-                    android:gravity="center_vertical"
-                    android:drawablePadding="10dp"
-                    android:drawableEnd="@drawable/arrow_forward_24px"
-                    android:padding="8dp"
-                    android:focusable="true"
-                    android:textSize="16sp"
-                    android:clickable="true"
-                    android:textColor="@color/black"
-                    android:onClick="@{() -> self.request(Request.OpenBuyPlan)}"
-                    android:background="?attr/selectableItemBackground" />
-
-                <!-- Divider between TextViews -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="0.5dp"
-                    android:background="@android:color/darker_gray"
-                    android:alpha="0.3"
-                     />
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:text="@string/hc_my_order"
-                    android:gravity="center_vertical"
-                    android:drawablePadding="10dp"
-                    android:textColor="@color/black"
-                    android:drawableEnd="@drawable/arrow_forward_24px"
-                    android:padding="8dp"
-                    android:clickable="true"
-                    android:textSize="16sp"
-                    android:onClick="@{() -> self.request(Request.OpenMyOrders)}"
-
-                    android:focusable="true"
-                    android:background="?attr/selectableItemBackground" />
-
-                <!-- Divider between TextViews -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="0.5dp"
-                    android:background="@android:color/darker_gray"
-                    android:alpha="0.3"
-                    />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:text="@string/hc_my_invitation"
-                    android:textSize="16sp"
-                    android:textColor="@color/black"
-                    android:gravity="center_vertical"
-                    android:drawableEnd="@drawable/arrow_forward_24px"
-                    android:onClick="@{() -> self.request(Request.OpenMyInvites)}"
-                    android:drawablePadding="8dp"
-                    android:padding="8dp"
-                    android:focusable="true"
-                    android:clickable="true"
-                    android:background="?attr/selectableItemBackground" />
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
-
-
-        <!-- 品牌重塑：旧 UUVPN 会员促销条(profile_buy)已移除；购买套餐入口保留于本页其他按钮(OpenBuyPlan) -->
-
-
-        <!-- Other sections -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_marginTop="16dp"
-
-            android:id="@+id/view_accountinfo4"
-
-            app:cardElevation="4dp"
-            app:cardCornerRadius="6dp"
-            android:layout_margin="4dp" >
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@color/white"
-                android:orientation="vertical"
-                android:padding="8dp">
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:textColor="@color/black"
-                    android:text="@string/hc_my_work_order"
-                    android:drawableEnd="@drawable/arrow_forward_24px"
-                    android:drawablePadding="8dp"
-                    android:padding="8dp"
-                    android:clickable="true"
-                    android:onClick="@{() -> self.request(Request.OpenMyGongdan)}"
-                    android:gravity="center_vertical"
-                    android:textSize="16sp"
-                    android:focusable="true"
-                    android:background="?attr/selectableItemBackground" />
-                <!-- Divider between TextViews -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="0.5dp"
-                    android:alpha="0.3"
-                    android:background="@android:color/darker_gray"
-                    />
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:text="@string/hc_online_customer_service"
-                    android:drawableEnd="@drawable/arrow_forward_24px"
-                    android:drawablePadding="8dp"
-                    android:padding="8dp"
-                    android:textColor="@color/black"
-                    android:clickable="true"
-                    android:onClick="@{() -> self.request(Request.OpenCustomView)}"
-                    android:gravity="center_vertical"
-                    android:textSize="16sp"
-                    android:focusable="true"
-                    android:background="?attr/selectableItemBackground" />
-                <!-- Divider between TextViews -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="0.5dp"
-                    android:background="@android:color/darker_gray"
-                    android:alpha="0.3"
-                    />
-                <!--    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="48dp"
-                        android:focusable="true"
-                        android:textSize="16sp"
-                        android:text="@string/hc_my_work_order"
-                        android:onClick="@{() -> self.request(Request.OpenMyGongdan)}"
-                        android:drawableEnd="@drawable/arrow_forward_24px"
-                        android:drawablePadding="8dp"
-                        android:padding="8dp"
-                        android:gravity="center_vertical"
-                        android:textColor="@android:color/black"
-                        android:clickable="true"
-                        android:background="?attr/selectableItemBackground" />
-                     Divider between TextViews -->
-
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="horizontal">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="48dp"
-                        android:textSize="16sp"
-                        android:gravity="center_vertical"
-                        android:text="@string/hc_current_version"
-                        android:textColor="@color/black"
-                        android:onClick="@{() -> self.request(Request.OpenGSettings)}"
-                        android:drawablePadding="8dp"
-                        android:padding="8dp"
-                        android:focusable="true"
-                        android:clickable="true"
-                        android:background="?attr/selectableItemBackground" />
-                    <Space
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"/>
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="match_parent"
-                        android:textSize="16sp"
-
-                        android:id="@+id/text_version"
-                        android:gravity="center_vertical|right"
-                        android:textColor="@color/black"
-                         />
-
-                </LinearLayout>
-
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
-
-        <!-- Other sections -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:id="@+id/view_accountinfo5"
-            android:background="@color/lv_card"
-            app:cardBackgroundColor="@color/lv_card"
-            app:cardElevation="4dp"
-            app:cardCornerRadius="6dp"
-            android:layout_margin="4dp" >
-        <android.widget.GridLayout
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:columnCount="3"
-            android:layout_gravity="center_horizontal"
-            android:rowCount="3"
-            android:padding="10dp"
-            android:background="@color/lv_card">
-
-            <!-- 第一行 -->
-            <TextView
-                android:layout_row="0"
-                android:layout_column="0"
-                                android:id="@+id/button1"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_rowWeight="1"
-                android:layout_columnWeight="1"
-                android:layout_margin="10dp"
-
-                android:background="?attr/selectableItemBackground"
-                android:drawablePadding="8dp"
-                android:drawableTop="@drawable/ic_baseline_help_center"
-
-                android:drawableTint="@color/lv_text_primary"
-
-                android:onClick="@{() -> self.request(Request.OpenCustomView)}"
-                android:gravity="center"
-                android:padding="10dp"
-                android:text="@string/hc_online_customer_service"
-                android:textColor="@color/lv_text_primary"
-                android:textSize="14sp" />
-
-            <TextView
-                android:layout_row="0"
-                android:layout_column="1"
-                                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:padding="10dp"
-                android:layout_rowWeight="1"
-                android:gravity="center"
-                android:background="?attr/selectableItemBackground"
-                android:text="@string/hc_buy_a_subscription"
-                android:onClick="@{() -> self.request(Request.OpenBuyPlan)}"
-                android:textColor="@color/lv_text_primary"
-                android:textSize="14sp"
-                android:drawableTop="@drawable/ic_shopping_cart_24px"
-                android:drawableTint="@color/lv_text_primary"
-                android:drawablePadding="8dp"
-                android:layout_margin="8dp"
-               />
-
-            <TextView
-                android:layout_row="0"
-                android:layout_column="2"
-                                android:id="@+id/button3"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:gravity="center"
-                android:padding="10dp"
-                android:background="?attr/selectableItemBackground"
-                android:text="@string/hc_invitation_management"
-                android:textColor="@color/lv_text_primary"
-                android:onClick="@{() -> self.request(Request.OpenMyInvites)}"
-                android:textSize="14sp"
-                android:drawableTop="@drawable/ic_baseline_assignment"
-                android:drawableTint="@color/lv_text_primary"
-                android:drawablePadding="8dp"
-                android:layout_margin="8dp" />
-
-            <!-- 第二行 -->
-            <TextView
-                android:layout_row="1"
-                android:layout_column="0"
-                                android:id="@+id/button4"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:padding="10dp"
-                android:layout_rowWeight="1"
-                android:gravity="center"
-                android:background="?attr/selectableItemBackground"
-                android:text="@string/hc_faq"
-                android:textColor="@color/lv_text_primary"
-                android:textSize="14sp"
-                android:drawableTop="@drawable/ic_person_raised_hand_24px"
-                android:drawableTint="@color/lv_text_primary"
-                android:drawablePadding="8dp"
-                android:onClick="@{() -> self.request(Request.OpenMyGongdan)}"
-                android:layout_margin="8dp"/>
-            <TextView
-                android:layout_row="1"
-                android:layout_column="1"
-                                android:id="@+id/button5"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:padding="10dp"
-                android:gravity="center"
-                android:background="?attr/selectableItemBackground"
-                android:text="@string/hc_ip_query"
-                android:textColor="@color/lv_text_primary"
-                android:textSize="14sp"
-                android:drawableTop="@drawable/ic_host_24px"
-                android:drawableTint="@color/lv_text_primary"
-                android:drawablePadding="8dp"
-                android:onClick="@{() -> self.request(Request.OpenCustomViewIPtest)}"
-                android:layout_margin="8dp"/>
-            <TextView
-                android:layout_row="1"
-                android:layout_column="2"
-                                android:id="@+id/button6"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:gravity="center"
-                android:background="?attr/selectableItemBackground"
-                android:text="@string/hc_internet_speed_test"
-                android:onClick="@{() -> self.request(Request.OpenCustomViewSpeed)}"
-                android:padding="10dp"
-                android:textColor="@color/lv_text_primary"
-                android:textSize="14sp"
-                android:drawableTop="@drawable/ic_swap_driving_apps_wheel_24px"
-                android:drawableTint="@color/lv_text_primary"
-                android:drawablePadding="8dp"
-                android:layout_margin="8dp"
-                />
-
-
-        </android.widget.GridLayout>
-        </androidx.cardview.widget.CardView>
-
-        <!-- App settings list entry (language / logs live there; release had no path before 4.0.2) -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:text="@string/linkvpn_settings_list"
-            android:drawableEnd="@drawable/arrow_forward_24px"
-            android:drawablePadding="8dp"
-            android:padding="8dp"
-            android:textColor="@color/lv_text_primary"
-            android:clickable="true"
-            android:focusable="true"
-            android:onClick="@{() -> self.request(Request.OpenSettingsList)}"
-            android:gravity="center_vertical"
-            android:textSize="16sp"
-            android:background="?attr/selectableItemBackground" />
-
-        <!-- Logout Button -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="52dp"
-            android:text="@string/hc_log_out"
-            android:textSize="16sp"
-            android:gravity="center"
-            android:background="@drawable/bg_lv_danger_ghost"
-            android:textColor="@color/lv_danger"
-            android:layout_marginTop="16dp"
-            android:layout_margin="4dp"
-            android:clickable="true"
-            android:focusable="true"
-            android:onClick="@{() -> self.request(Request.OpenLogout)}"
-            android:layout_marginBottom="16dp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:text=""
-            android:gravity="center_horizontal"
-            android:drawablePadding="10dp"
-            android:textColor="@color/gray"
-            android:padding="8dp"
-            android:textSize="14sp"  />
-
-
-    </LinearLayout>
-</ScrollView>
 
         <com.github.kr328.clash.design.view.ActivityBarLayout
             android:id="@+id/activity_bar_layout"
@@ -590,5 +63,508 @@
 
             <include layout="@layout/common_activity_bar" />
         </com.github.kr328.clash.design.view.ActivityBarLayout>
-    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+        <ScrollView
+            android:id="@+id/scroll_root"
+            android:scrollbars="none"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- v3: account card — 48dp gradient avatar + label + ellipsized email -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/view_accountinfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/lv_card"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:id="@+id/avatar_initial"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:background="@drawable/bg_lv_avatar"
+                            android:gravity="center"
+                            android:textColor="@android:color/white"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="12dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/hc_account_information"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:text="@{account_email}"
+                                android:textColor="@color/lv_text_primary"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- v3: subscription card — plan + validity capsule, used/total, 6dp gradient progress, remain row -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/view_accountinfo2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="@color/lv_card"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/hc_my_subscription"
+                            android:textColor="@color/lv_text_secondary"
+                            android:textSize="12sp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:text="@{account_planname}"
+                                android:textColor="@color/lv_text_primary"
+                                android:textSize="18sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:background="@drawable/bg_lv_pill_soft"
+                                android:paddingStart="10dp"
+                                android:paddingEnd="10dp"
+                                android:paddingTop="4dp"
+                                android:paddingBottom="4dp"
+                                android:text="@{account_plantime}"
+                                android:textColor="@color/lv_link"
+                                android:textSize="11sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@{account_planuseinfo}"
+                                android:textColor="@color/lv_text_primary"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@{account_plantotal}"
+                                android:textColor="@color/lv_text_muted"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <ProgressBar
+                            android:id="@+id/useedprogress_bar"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="6dp"
+                            android:layout_marginTop="8dp"
+                            android:progress="@{account_ProgressValue}"
+                            android:progressDrawable="@drawable/lv_progress" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="@{account_planremain}"
+                            android:textColor="@color/lv_text_muted"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- v3: six quick entries — 44dp rounded tile + 22dp line icon, 12sp muted label, 3x2 -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/view_accountinfo5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="@color/lv_card"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <android.widget.GridLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:columnCount="3"
+                        android:rowCount="2"
+                        android:padding="8dp">
+
+                        <LinearLayout
+                            android:id="@+id/button1"
+                            android:layout_row="0"
+                            android:layout_column="0"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_columnWeight="1"
+                            android:layout_margin="4dp"
+                            android:minHeight="64dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:onClick="@{() -> self.request(Request.OpenCustomView)}"
+                            android:orientation="vertical"
+                            android:padding="8dp">
+
+                            <ImageView
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_lv_node_tile"
+                                android:padding="11dp"
+                                android:src="@drawable/ic_baseline_help_center"
+                                app:tint="@color/lv_blue" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center"
+                                android:text="@string/hc_online_customer_service"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_row="0"
+                            android:layout_column="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_columnWeight="1"
+                            android:layout_margin="4dp"
+                            android:minHeight="64dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:onClick="@{() -> self.request(Request.OpenBuyPlan)}"
+                            android:orientation="vertical"
+                            android:padding="8dp">
+
+                            <ImageView
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_lv_node_tile"
+                                android:padding="11dp"
+                                android:src="@drawable/ic_shopping_cart_24px"
+                                app:tint="@color/lv_blue" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center"
+                                android:text="@string/hc_buy_a_subscription"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/button3"
+                            android:layout_row="0"
+                            android:layout_column="2"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_columnWeight="1"
+                            android:layout_margin="4dp"
+                            android:minHeight="64dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:onClick="@{() -> self.request(Request.OpenMyInvites)}"
+                            android:orientation="vertical"
+                            android:padding="8dp">
+
+                            <ImageView
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_lv_node_tile"
+                                android:padding="11dp"
+                                android:src="@drawable/ic_baseline_assignment"
+                                app:tint="@color/lv_blue" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center"
+                                android:text="@string/hc_invitation_management"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/button4"
+                            android:layout_row="1"
+                            android:layout_column="0"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_columnWeight="1"
+                            android:layout_margin="4dp"
+                            android:minHeight="64dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:onClick="@{() -> self.request(Request.OpenMyGongdan)}"
+                            android:orientation="vertical"
+                            android:padding="8dp">
+
+                            <ImageView
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_lv_node_tile"
+                                android:padding="11dp"
+                                android:src="@drawable/ic_person_raised_hand_24px"
+                                app:tint="@color/lv_blue" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center"
+                                android:text="@string/hc_faq"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/button5"
+                            android:layout_row="1"
+                            android:layout_column="1"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_columnWeight="1"
+                            android:layout_margin="4dp"
+                            android:minHeight="64dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:onClick="@{() -> self.request(Request.OpenCustomViewIPtest)}"
+                            android:orientation="vertical"
+                            android:padding="8dp">
+
+                            <ImageView
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_lv_node_tile"
+                                android:padding="11dp"
+                                android:src="@drawable/ic_host_24px"
+                                app:tint="@color/lv_blue" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center"
+                                android:text="@string/hc_ip_query"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/button6"
+                            android:layout_row="1"
+                            android:layout_column="2"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_columnWeight="1"
+                            android:layout_margin="4dp"
+                            android:minHeight="64dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_horizontal"
+                            android:onClick="@{() -> self.request(Request.OpenCustomViewSpeed)}"
+                            android:orientation="vertical"
+                            android:padding="8dp">
+
+                            <ImageView
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_lv_node_tile"
+                                android:padding="11dp"
+                                android:src="@drawable/ic_swap_driving_apps_wheel_24px"
+                                app:tint="@color/lv_blue" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:gravity="center"
+                                android:text="@string/hc_internet_speed_test"
+                                android:textColor="@color/lv_text_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+                    </android.widget.GridLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- v3: secondary entries card (orders / tickets / app settings) — themed rows, keeps all paths -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/view_accountinfo3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="@color/lv_card"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:drawableEnd="@drawable/arrow_forward_24px"
+                            android:drawablePadding="8dp"
+                            android:drawableTint="@color/lv_text_muted"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:onClick="@{() -> self.request(Request.OpenMyOrders)}"
+                            android:padding="8dp"
+                            android:text="@string/hc_my_order"
+                            android:textColor="@color/lv_text_primary"
+                            android:textSize="15sp" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="0.5dp"
+                            android:alpha="0.5"
+                            android:background="@color/lv_stroke" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:drawableEnd="@drawable/arrow_forward_24px"
+                            android:drawablePadding="8dp"
+                            android:drawableTint="@color/lv_text_muted"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:onClick="@{() -> self.request(Request.OpenMyGongdan)}"
+                            android:padding="8dp"
+                            android:text="@string/hc_my_work_order"
+                            android:textColor="@color/lv_text_primary"
+                            android:textSize="15sp" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="0.5dp"
+                            android:alpha="0.5"
+                            android:background="@color/lv_stroke" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:drawableEnd="@drawable/arrow_forward_24px"
+                            android:drawablePadding="8dp"
+                            android:drawableTint="@color/lv_text_muted"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:onClick="@{() -> self.request(Request.OpenSettingsList)}"
+                            android:padding="8dp"
+                            android:text="@string/linkvpn_settings_list"
+                            android:textColor="@color/lv_text_primary"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- v3: danger ghost logout, 48dp / 14dp radius -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_lv_danger_ghost"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:onClick="@{() -> self.request(Request.OpenLogout)}"
+                    android:text="@string/hc_log_out"
+                    android:textColor="@color/lv_danger"
+                    android:textSize="15sp" />
+
+                <!-- v3: footer version line, 11sp faint centered, tap -> settings/about -->
+                <TextView
+                    android:id="@+id/text_version"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:onClick="@{() -> self.request(Request.OpenGSettings)}"
+                    android:padding="8dp"
+                    android:textColor="@color/lv_text_muted"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
 </layout>

@@ -82,7 +82,7 @@
                         android:id="@+id/sort_latency_chip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:background="@drawable/bg_lv_pill"
+                        android:background="@drawable/bg_lv_pill_soft"
                         android:paddingStart="10dp"
                         android:paddingEnd="10dp"
                         android:paddingTop="5dp"

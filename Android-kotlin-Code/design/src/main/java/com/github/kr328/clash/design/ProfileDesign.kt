@@ -77,7 +77,7 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
     }
 
     fun queryVersion(version: String){
-        binding.textVersion.text = version
+        binding.textVersion.text = if (version.startsWith("LinkVPN")) version else "LinkVPN · v$version"
     }
 
     suspend fun requestdataDisible() {
@@ -88,6 +88,7 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
             APIGlobalObject.subData =  cached_userSubscritedata.data
         }
         binding.accountEmail = PreferenceManager.loginemail
+        binding.avatarInitial.text = (PreferenceManager.loginemail.firstOrNull() ?: 'L').uppercase()
 
 
         if ((APIGlobalObject.subData?.plan?.id ?:0) > 0){
@@ -103,14 +104,15 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
             val upmb = (APIGlobalObject.subData?.d ?: 0.00).toDouble().div(1024).div(1024).div(1024)
             val downmb = (APIGlobalObject.subData?.u ?: 0.00).toDouble().div(1024).div(1024).div(1024)
             val usd =  upmb + downmb
-            binding.accountPlanuseinfo = context.getString(R.string.linkvpn_plan_usage, String.format("%.2f", usd), String.format("%.2f", totalGB))
+            binding.accountPlanuseinfo = context.getString(R.string.linkvpn_plan_used, String.format("%.2f", usd))
+            binding.accountPlantotal = context.getString(R.string.linkvpn_plan_total, String.format("%.2f", totalGB))
+            binding.accountPlanremain = context.getString(R.string.linkvpn_plan_remain, String.format("%.2f", (totalGB - usd).coerceAtLeast(0.0)), binding.accountPlantime ?: "")
 
             if (totalGB>0 && usd>0) {
                 binding.accountProgressValue = (usd /totalGB  * 100).toInt()
                 if(usd > totalGB){
                     binding.useedprogressBar.progressTintList =  ColorStateList.valueOf(
-//                        context.resolveThemedColor(R.attr.colorOnPrimary)
-                        Color.parseColor("#ce665e")
+                        androidx.core.content.ContextCompat.getColor(context, R.color.lv_danger)
                     )
                 }else{
 
@@ -122,7 +124,9 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
         }else{
             binding.accountPlanname = context.getString(R.string.hc_not_subscribed_to_any_package)
             binding.accountPlantime = context.getString(R.string.hc_expired)
-            binding.accountPlanuseinfo = context.getString(R.string.hc_0gb_used_0gb_total)
+            binding.accountPlanuseinfo = context.getString(R.string.linkvpn_plan_used, "0.00")
+            binding.accountPlantotal = context.getString(R.string.linkvpn_plan_total, "0.00")
+            binding.accountPlanremain = context.getString(R.string.linkvpn_plan_remain, "0.00", binding.accountPlantime ?: "")
         }
 
     }

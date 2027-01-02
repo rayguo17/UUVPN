@@ -599,4 +599,7 @@
     <string name="linkvpn_language">Language</string>
     <string name="linkvpn_language_system">Follow system</string>
     <string name="linkvpn_settings_center">Settings center</string>
+    <string name="linkvpn_plan_used">Used %1$s GB</string>
+    <string name="linkvpn_plan_total">Total %1$s GB</string>
+    <string name="linkvpn_plan_remain">Remaining %1$s GB · next reset: %2$s</string>
 </resources>
