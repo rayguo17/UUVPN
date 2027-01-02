@@ -4,7 +4,7 @@
     <string name="receive_broadcasts_of_clash">Receive broadcasts of clash services</string>
 
     <string name="hc_smart_mode">Smart mode</string>
-    <string name="hc_global_mode">global mode</string>
-    <string name="hc_the_node_data_is_refreshed_success">The node data is refreshed successfully. Please click Connect to VPN again.</string>
-    <string name="hc_automatic_selection">automatic selection</string>
+    <string name="hc_global_mode">Global mode</string>
+    <string name="hc_the_node_data_is_refreshed_success">Node data refreshed. Please tap Connect to VPN again.</string>
+    <string name="hc_automatic_selection">Automatic selection</string>
 </resources>

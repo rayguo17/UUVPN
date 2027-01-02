@@ -85,7 +85,7 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
         if ( APIGlobalObject.subData == null){
             val gson = Gson()
             val cached_userSubscritedata =  gson.fromJson(PreferenceManager.cached_userSubscritedata, SubscribeResponse::class.java)
-            APIGlobalObject.subData =  cached_userSubscritedata.data
+            APIGlobalObject.subData =  cached_userSubscritedata?.data
         }
         binding.accountEmail = PreferenceManager.loginemail
         binding.avatarInitial.text = (PreferenceManager.loginemail.firstOrNull() ?: 'L').uppercase()

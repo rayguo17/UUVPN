@@ -30,6 +30,12 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         val sheet = if (names.isEmpty()) ProfileNodes.readActive(this) else null
         val offline = sheet != null && sheet.nodes.isNotEmpty()
         val displayNames = if (offline) listOf(sheet!!.groupName ?: getString(R.string.linkvpn_nodes)) else names
+        if (displayNames.isEmpty()) {
+            // no core groups AND no imported profile: nothing to show (fresh install / wiped data)
+            android.widget.Toast.makeText(this, R.string.linkvpn_nodes_need_connection, android.widget.Toast.LENGTH_LONG).show()
+            finish()
+            return
+        }
         val states = MutableList(displayNames.size) { ProxyState("?") }
         val unorderedStates = displayNames.indices.map { displayNames[it] to states[it] }.toMap()
         val reloadLock = Semaphore(10)
