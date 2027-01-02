@@ -288,8 +288,12 @@
     <string name="linkvpn_settings_list">应用设置</string>
     <string name="linkvpn_nodes_need_connection">连接后即可加载节点列表</string>
     <string name="linkvpn_nodes">节点</string>
-    <string name="linkvpn_speedtest_need_connection">连接后即可测速</string>
     <string name="linkvpn_nodes_offline_hint">未连接 · 你的选择会保存，连接时生效</string>
+    <string name="linkvpn_speedtest">测试延迟</string>
+    <string name="linkvpn_speedtest_testing">测速中…</string>
+    <string name="linkvpn_speedtest_timeout">超时</string>
+    <string name="linkvpn_speedtest_no_vpn">测速不会开启连接</string>
+    <string name="linkvpn_sort_by_latency">按延迟排序</string>
     <string name="hc_sure">确定</string>
     <string name="hc_cancel">取消</string>
     <string name="hc_hint">提示</string>

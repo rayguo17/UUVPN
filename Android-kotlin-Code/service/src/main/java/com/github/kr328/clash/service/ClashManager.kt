@@ -9,6 +9,7 @@ import com.github.kr328.clash.service.data.SelectionDao
 import com.github.kr328.clash.service.remote.IClashManager
 import com.github.kr328.clash.service.remote.ILogObserver
 import com.github.kr328.clash.service.store.ServiceStore
+import com.github.kr328.clash.service.util.importedDir
 import com.github.kr328.clash.service.util.sendOverrideChanged
 import kotlinx.coroutines.*
 import kotlinx.coroutines.channels.ReceiveChannel
@@ -74,6 +75,47 @@ class ClashManager(private val context: Context) : IClashManager,
 
     override suspend fun healthCheck(group: String) {
         return Clash.healthCheck(group).await()
+    }
+
+    // v5.1: offline latency test — load profile into core WITHOUT tun/VPN consent,
+    // healthCheck with the same url-test caliber as online, then reset core.
+    override suspend fun offlineHealthCheck(group: String): ProxyGroup {
+        val loaded = Clash.queryGroupNames(false).isNotEmpty()
+        if (!loaded) {
+            val uuid = store.activeProfile ?: error("no active profile")
+            val file = context.importedDir.resolve(uuid.toString())
+            Clash.load(file).await()
+            coreOnly = true
+        }
+        offlineTestJob = coroutineContext[Job]
+        return try {
+            Clash.healthCheck(group).await()
+            Clash.queryGroup(group, ProxySort.Default)
+        } finally {
+            offlineTestJob = null
+            if (coreOnly) {
+                coreOnly = false
+                Clash.reset()
+            }
+        }
+    }
+
+    override fun cancelOfflineHealthCheck() {
+        offlineTestJob?.cancel()
+    }
+
+    companion object {
+        @Volatile
+        private var coreOnly = false
+
+        @Volatile
+        private var offlineTestJob: Job? = null
+
+        // TunService starting: core ownership transfers to the tunnel runtime
+        fun invalidateCoreOnly() {
+            coreOnly = false
+            offlineTestJob?.cancel()
+        }
     }
 
     override suspend fun updateProvider(type: Provider.Type, name: String) {

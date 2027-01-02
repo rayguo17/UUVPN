@@ -43,6 +43,7 @@ class ProxyDesign(
         data class Reload(val index: Int) : Request()
         data class Select(val index: Int, val name: String) : Request()
         data class UrlTest(val index: Int) : Request()
+        object SortLatency : Request()
     }
 
     private val binding = DesignProxyBinding
@@ -59,11 +60,31 @@ class ProxyDesign(
 
     override val root: View = binding.root
 
-    /** spec v5: offline sheet visuals — greyed speed test + top hint row. */
+    /** spec v5: offline sheet visuals — top hint row (speed test stays enabled per v5.1). */
     fun setOfflineMode(offline: Boolean) {
-        binding.urlTestView.alpha = if (offline) 0.4f else 1f
-        binding.urlTestFloatView.alpha = if (offline) 0.4f else 1f
         binding.offlineHint.visibility = if (offline) View.VISIBLE else View.GONE
+        if (offline) {
+            binding.offlineHint.text = context.getString(R.string.linkvpn_nodes_offline_hint) +
+                " · ⚡ " + context.getString(R.string.linkvpn_speedtest_no_vpn)
+        }
+    }
+
+    /** spec v5.1: latency-sort chip next to the group label. */
+    fun setSortChip(visible: Boolean, active: Boolean) {
+        binding.sortLatencyChip.visibility = if (visible) View.VISIBLE else View.GONE
+        binding.sortLatencyChip.alpha = if (active) 1f else 0.7f
+    }
+
+    fun onSortChipClick() {
+        requests.trySend(Request.SortLatency)
+    }
+
+    /** spec v5.1: testing state — greyed bolt + per-row spinner text. */
+    fun setTesting(on: Boolean) {
+        urlTesting = on
+        adapter.urlTesting = on
+        updateUrlTestButtonStatus()
+        adapter.notifyDataSetChanged()
     }
 
     /** spec v5: group-name label (PROXY / XBoard) shown in both connection states. */

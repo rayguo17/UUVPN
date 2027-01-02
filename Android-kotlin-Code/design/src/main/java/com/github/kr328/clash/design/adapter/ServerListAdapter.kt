@@ -208,12 +208,24 @@ class ServerListAdapter(private val surface: Surface,
 
             //holder.signal.setImageResource(server.signalRes)
 
-            if ( server.proxy.delay < 0) {
+            if (urlTesting) {
+                // v5.1: testing in progress — row spinner text, grey
+                val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
+                holder.signal.setImageResource(resourcelow)
+                holder.latency.text = " " + holder.itemView.context.getString(R.string.linkvpn_speedtest_testing)
+                holder.latency.setTextColor(Color.parseColor("#6b6d6a"))
+            } else if ( server.proxy.delay < 0) {
                 // offline sheet: untested — dash, grey signal
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
                 holder.latency.text = " —"
                 holder.latency.setTextColor(Color.parseColor("#6b6d6a"))
+            } else if (server.proxy.delay > Short.MAX_VALUE) {
+                // v5.1: timeout — red
+                val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
+                holder.signal.setImageResource(resourcelow)
+                holder.latency.text = " " + holder.itemView.context.getString(R.string.linkvpn_speedtest_timeout)
+                holder.latency.setTextColor(Color.parseColor("#ce665e"))
             } else if ( server.proxy.delay > 5000){
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
@@ -231,7 +243,7 @@ class ServerListAdapter(private val surface: Surface,
                 holder.signal.setImageResource(resourcelow)
             }
 
-            if (server.proxy.delay >= 0) {
+            if (!urlTesting && server.proxy.delay in 0..Short.MAX_VALUE.toInt()) {
                 if (server.delayText.length > 0){
                     holder.latency.text =  " ${server.delayText}ms"
                 }else{

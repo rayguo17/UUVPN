@@ -46,19 +46,31 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         setContentDesign(design)
         design.setGroupLabel(displayNames[0])
 
+        // v5.1: offline latency results live only in this sheet instance (not persisted)
+        var offlineDelays: Map<String, Int>? = null
+        var latencySorted = false
+        suspend fun applyOffline() {
+            val nodes = sheet!!.nodes.map { p -> offlineDelays?.let { d -> p.copy(delay = d[p.name] ?: -1) } ?: p }
+            val ordered = if (latencySorted)
+                nodes.sortedWith(compareBy({ it.delay < 0 || it.delay > Short.MAX_VALUE }, { it.delay }))
+            else nodes
+            val saved = PreferenceManager.selectnodeName
+            val nowName = if (saved.isNotEmpty() && !PreferenceManager.isAutoNode(saved) && ordered.any { it.name == saved })
+                saved else ordered.first().name
+            val st = ProxyState(nowName)
+            states[0] = st
+            design.updateGroup(0, ordered, true, st, mapOf(displayNames[0] to st))
+            design.setSortChip(offlineDelays != null, latencySorted)
+        }
+
 
         //刷新所以Groups
         //design.requests.send(ProxyDesign.Request.ReloadAll)
 
         // crash fix: service stopped => names empty; Reload(0) would index out of bounds
         if (offline) {
-            val saved = PreferenceManager.selectnodeName
-            val nowName = if (saved.isNotEmpty() && !PreferenceManager.isAutoNode(saved) && sheet!!.nodes.any { it.name == saved })
-                saved else sheet!!.nodes.first().name
-            val st = ProxyState(nowName)
-            states[0] = st
-            design.updateGroup(0, sheet.nodes, true, st, mapOf(displayNames[0] to st))
             design.setOfflineMode(true)
+            applyOffline()
             design.finishreferesh()
         } else if (names.isNotEmpty()) {
             design.requests.send(ProxyDesign.Request.Reload(0))
@@ -176,7 +188,20 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                         is ProxyDesign.Request.UrlTest -> {
                             launch {
                                 if (offline) {
-                                    design.showToast(R.string.linkvpn_speedtest_need_connection, ToastDuration.Long)
+                                    // v5.1: core-only latency test, no tun / no VPN consent
+                                    design.setTesting(true)
+                                    val res = try {
+                                        withClash { offlineHealthCheck(displayNames[0]) }
+                                    } catch (e: Exception) {
+                                        null
+                                    }
+                                    design.setTesting(false)
+                                    if (res != null) {
+                                        offlineDelays = res.proxies.associate { it.name to it.delay }
+                                        applyOffline()
+                                    } else {
+                                        design.showToast(R.string.linkvpn_speedtest_timeout, ToastDuration.Long)
+                                    }
                                     return@launch
                                 }
                                 withClash {
@@ -184,6 +209,12 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                                 }
 
                                 design.requests.send(ProxyDesign.Request.Reload(it.index))
+                            }
+                        }
+                        is ProxyDesign.Request.SortLatency -> {
+                            if (offline) {
+                                latencySorted = !latencySorted
+                                applyOffline()
                             }
                         }
                         is ProxyDesign.Request.PatchMode -> {
