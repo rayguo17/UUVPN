@@ -10,6 +10,7 @@ import com.github.kr328.clash.design.PreferenceManager
 import com.github.kr328.clash.design.ProxyDesign
 import com.github.kr328.clash.design.model.ProxyState
 import com.github.kr328.clash.design.ui.ToastDuration
+import com.github.kr328.clash.util.ProfileNodes
 import com.github.kr328.clash.util.withClash
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.GlobalScope
@@ -25,8 +26,12 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
     override suspend fun main() {
         val mode = withClash { queryOverride(Clash.OverrideSlot.Session).mode }
         val names = withClash { queryProxyGroupNames(uiStore.proxyExcludeNotSelectable) }
-        val states = List(names.size) { ProxyState("?") }
-        val unorderedStates = names.indices.map { names[it] to states[it] }.toMap()
+        // offline mode: core stopped => read nodes from the imported profile yaml on disk
+        val offlineNodes = if (names.isEmpty()) ProfileNodes.readActive(this) else emptyList()
+        val offline = offlineNodes.isNotEmpty()
+        val displayNames = if (offline) listOf(getString(R.string.linkvpn_nodes)) else names
+        val states = MutableList(displayNames.size) { ProxyState("?") }
+        val unorderedStates = displayNames.indices.map { displayNames[it] to states[it] }.toMap()
         val reloadLock = Semaphore(10)
 
         setTitle(getString(R.string.hc_select_node))
@@ -34,7 +39,7 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         val design = ProxyDesign(
             this,
             mode,
-            names,
+            displayNames,
             uiStore
         )
 
@@ -45,7 +50,12 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         //design.requests.send(ProxyDesign.Request.ReloadAll)
 
         // crash fix: service stopped => names empty; Reload(0) would index out of bounds
-        if (names.isNotEmpty()) {
+        if (offline) {
+            val st = ProxyState(PreferenceManager.selectnodeName.ifEmpty { "?" })
+            states[0] = st
+            design.updateGroup(0, offlineNodes, true, st, mapOf(displayNames[0] to st))
+            design.finishreferesh()
+        } else if (names.isNotEmpty()) {
             design.requests.send(ProxyDesign.Request.Reload(0))
         } else {
             design.showToast(R.string.linkvpn_nodes_need_connection, ToastDuration.Long)
@@ -144,8 +154,12 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                             }
                         }
                         is ProxyDesign.Request.Select -> {
-                            withClash {
-                                patchSelector(names[it.index], it.name)
+                            if (!offline) {
+                                withClash {
+                                    patchSelector(names[it.index], it.name)
+                                    states[it.index].now = it.name
+                                }
+                            } else {
                                 states[it.index].now = it.name
                             }
                             PreferenceManager.selectnodeName = it.name
@@ -156,6 +170,10 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                         }
                         is ProxyDesign.Request.UrlTest -> {
                             launch {
+                                if (offline) {
+                                    design.showToast(R.string.linkvpn_nodes_need_connection, ToastDuration.Long)
+                                    return@launch
+                                }
                                 withClash {
                                     healthCheck(names[it.index])
                                 }

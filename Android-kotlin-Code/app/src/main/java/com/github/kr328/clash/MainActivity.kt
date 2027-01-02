@@ -108,6 +108,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                 if (PreferenceManager.cached_userSubscritedata.length > 0){
                     val subcache =  gson.fromJson(PreferenceManager.cached_userSubscritedata, SubscribeResponse::class.java)
                     subData =  subcache.data
+                    ensureSubscriptionProfile()
 
                     //存储到本地
                     val plainid = subcache.data.plan_id ?: 0
@@ -406,6 +407,7 @@ class MainActivity : BaseActivity<MainDesign>() {
                     it.isSuccessful) {
                     println(" performSubscrite : ${it.body()?.data}")
                     subData = it.body()?.data
+                    ensureSubscriptionProfile()
 
                     val gson = Gson()
                     PreferenceManager.cached_userSubscritedata =  gson.toJson( it.body())
@@ -505,6 +507,46 @@ class MainActivity : BaseActivity<MainDesign>() {
         withClash {
             setUploadedSeep(queryTrafficNow())
             setDownloadedSeep(queryTrafficNow())
+        }
+    }
+
+    // Import subscription as a File profile WITHOUT starting the tunnel so the node list is
+    // browsable/selectable right after login; connect then only starts tun with the chosen node.
+    private suspend fun ensureSubscriptionProfile() {
+        val sd = subData ?: return
+        val suburl = sd.subscribe_url ?: return
+        if (sd.plan?.name == null || sd.plan?.id == null) return
+        val name = sd.plan?.name ?: "VPN"
+        withProfile {
+            val active = queryActive()
+            if (active != null && active.source == suburl) return@withProfile
+            queryAll().forEach { delete(it.uuid) }
+            val encodeURL = java.net.URLEncoder.encode(suburl, "utf-8").replace("?", "%3F")
+            var newULR = suburl
+            if (ApiClientConfig.ConfigNodeURL.length > 3) {
+                newULR = ApiClientConfig.ConfigNodeURL + encodeURL
+            }
+            val flagUrl = suburl + if (suburl.contains("?")) "&flag=clash" else "?flag=clash"
+            val yaml = try {
+                SubscriptionConverter.convert(SubscriptionConverter.fetch(flagUrl))
+                    ?: SubscriptionConverter.convert(SubscriptionConverter.fetch(suburl))
+            } catch (e: Exception) {
+                println("subscription convert failed: ${e.message}")
+                null
+            }
+            val uuid = if (yaml != null) {
+                val u = create(Profile.Type.File, name)
+                java.io.File(filesDir, "pending/$u/config.yaml").apply {
+                    parentFile?.mkdirs()
+                    writeText(yaml)
+                }
+                patch(u, name, suburl, 0)
+                u
+            } else {
+                create(Profile.Type.Url, name).also { patch(it, name, newULR, 0) }
+            }
+            commit(uuid, null)
+            setActive(queryAll().first { it.uuid == uuid })
         }
     }
 

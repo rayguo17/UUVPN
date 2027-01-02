@@ -287,6 +287,7 @@
     <string name="linkvpn_logs">日志与诊断</string>
     <string name="linkvpn_settings_list">应用设置</string>
     <string name="linkvpn_nodes_need_connection">连接后即可加载节点列表</string>
+    <string name="linkvpn_nodes">节点</string>
     <string name="hc_sure">确定</string>
     <string name="hc_cancel">取消</string>
     <string name="hc_hint">提示</string>
