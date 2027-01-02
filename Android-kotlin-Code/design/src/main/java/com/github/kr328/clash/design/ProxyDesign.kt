@@ -201,7 +201,7 @@ class ProxyDesign(
             }
 
 // 设置自定义分割线
-            val customDivider = CustomDividerItemDecoration(1, Color.LTGRAY) // 4px高的灰色分割线
+            val customDivider = CustomDividerItemDecoration(1, androidx.core.content.ContextCompat.getColor(context, R.color.lv_stroke)) // 4px高的灰色分割线
             recyclerView.addItemDecoration(customDivider)
 
 //            val firstObj = groupNames.first()

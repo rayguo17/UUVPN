@@ -43,4 +43,5 @@
     <color name="lv_ring_c3">#4A7CFF</color>               <!-- sweep 渐变第 3 色（第 2 色用 lv_grad_start） -->
     <color name="lv_danger">#D6455D</color>
     <color name="lv_danger_bg">#1AD6455D</color>           <!-- 危险色底 10% -->
+    <color name="lv_warning">#B45309</color>
 </resources>

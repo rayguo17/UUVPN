@@ -213,19 +213,19 @@ class ServerListAdapter(private val surface: Surface,
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
                 holder.latency.text = " " + holder.itemView.context.getString(R.string.linkvpn_speedtest_testing)
-                holder.latency.setTextColor(Color.parseColor("#6b6d6a"))
-            } else if ( server.proxy.delay < 0) {
-                // offline sheet: untested — dash, grey signal
+                holder.latency.setTextColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_text_muted))
+            } else if ( server.proxy.delay <= 0 || (server.proxy.type.group && server.proxy.delay > Short.MAX_VALUE)) {
+                // untested (offline -1 / online group 0 or alive:false 65535): dash, never misleading 0ms/Timeout
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
                 holder.latency.text = " —"
-                holder.latency.setTextColor(Color.parseColor("#6b6d6a"))
+                holder.latency.setTextColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_text_muted))
             } else if (server.proxy.delay > Short.MAX_VALUE) {
                 // v5.1: timeout — red
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
                 holder.latency.text = " " + holder.itemView.context.getString(R.string.linkvpn_speedtest_timeout)
-                holder.latency.setTextColor(Color.parseColor("#ce665e"))
+                holder.latency.setTextColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_danger))
             } else if ( server.proxy.delay > 5000){
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
@@ -243,20 +243,39 @@ class ServerListAdapter(private val surface: Surface,
                 holder.signal.setImageResource(resourcelow)
             }
 
-            if (!urlTesting && server.proxy.delay in 0..Short.MAX_VALUE.toInt()) {
+            if (!urlTesting && server.proxy.delay in 1..Short.MAX_VALUE.toInt()) {
                 if (server.delayText.length > 0){
                     holder.latency.text =  " ${server.delayText}ms"
                 }else{
-                    holder.latency.text =  " 0ms"
+                    holder.latency.text =  " —"
                 }
+                holder.latency.setTextColor(
+                    androidx.core.content.ContextCompat.getColor(
+                        holder.itemView.context,
+                        when {
+                            server.proxy.delay > 5000 -> R.color.lv_danger
+                            server.proxy.delay > 500 -> R.color.lv_warning
+                            else -> R.color.lv_connected
+                        }
+                    )
+                )
             }
 
             if (server.selected)
             {
-                holder.serverInfo.setTextColor(Color.parseColor("#2a9843"))
+                holder.serverInfo.setTextColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_selected_text))
+                holder.serverInfo.setCompoundDrawablesWithIntrinsicBounds(0, 0, R.drawable.ic_lv_check, 0)
+                holder.serverInfo.compoundDrawableTintList = android.content.res.ColorStateList.valueOf(
+                    androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_selected_text)
+                )
+                holder.vpnnodemainid.setBackgroundColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_selected_bg))
             }else{
-                holder.serverInfo.setTextColor(Color.parseColor("#888888"))
+                holder.serverInfo.setTextColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_text_primary))
+                holder.serverInfo.setCompoundDrawablesWithIntrinsicBounds(0, 0, 0, 0)
+                holder.vpnnodemainid.setBackgroundColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_card))
             }
+            holder.serverLimit.setTextColor(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_text_secondary))
+            holder.signal.setColorFilter(androidx.core.content.ContextCompat.getColor(holder.itemView.context, R.color.lv_text_secondary))
 
             val current = server
             holder.vpnnodemainid.setOnClickListener {

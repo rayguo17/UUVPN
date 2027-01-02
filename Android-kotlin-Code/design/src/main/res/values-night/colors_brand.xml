@@ -43,4 +43,5 @@
     <color name="lv_ring_c3">#4A7CFF</color>
     <color name="lv_danger">#FF6B7A</color>
     <color name="lv_danger_bg">#21FF6B7A</color>           <!-- 危险色底 13% -->
+    <color name="lv_warning">#FAB610</color>
 </resources>

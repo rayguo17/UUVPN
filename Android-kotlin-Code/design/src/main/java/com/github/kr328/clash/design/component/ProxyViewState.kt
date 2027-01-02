@@ -38,19 +38,8 @@ class ProxyViewState(
 
         if (proxy.type.group) {
             title = proxy.name
-
-            if (link == null) {
-                subtitle = proxy.type.name
-            } else {
-                if (linkNow !== link.now) {
-                    linkNow = link.now
-
-                    subtitle = "%s(%s)".format(
-                        proxy.type.name,
-                        link.now.ifEmpty { "*" }
-                    )
-                }
-            }
+            // v5 nit: group subtitle = type name only (no "(now)" suffix, online/offline identical)
+            subtitle = proxy.type.name
         } else {
             title = proxy.title
             subtitle = proxy.subtitle
