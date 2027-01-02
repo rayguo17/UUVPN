@@ -4,7 +4,7 @@
     <string name="stopped">Stopped</string>
     <string name="tap_to_start">Tap to start</string>
     <string name="running">Running</string>
-    <string name="format_traffic_forwarded"> formatted="false">%s Forwarded</string>
+    <string name="format_traffic_forwarded" formatted="false">%s Forwarded</string>
 
     <string name="proxy">Proxy</string>
     <string name="direct_mode">Direct Mode</string>
@@ -14,7 +14,7 @@
 
     <string name="profiles">Profiles</string>
     <string name="not_selected">Not selected</string>
-    <string name="format_profile_activated"> formatted="false">%s Activated</string>
+    <string name="format_profile_activated" formatted="false">%s Activated</string>
 
     <string name="logs">Logs</string>
     <string name="settings">Settings</string>
@@ -25,14 +25,14 @@
 
     <string name="recently">Recently</string>
 
-    <string name="format_minutes"> formatted="false">%d min</string>
-    <string name="format_elements"> formatted="false">%d elements</string>
+    <string name="format_minutes" formatted="false">%d min</string>
+    <string name="format_elements" formatted="false">%d elements</string>
 
-    <string name="format_minutes_ago"> formatted="false">%d min ago</string>
-    <string name="format_hours_ago"> formatted="false">%d hours ago</string>
-    <string name="format_days_ago"> formatted="false">%d days ago</string>
-    <string name="format_months_ago"> formatted="false">%d months ago</string>
-    <string name="format_years_ago"> formatted="false">%d years ago</string>
+    <string name="format_minutes_ago" formatted="false">%d min ago</string>
+    <string name="format_hours_ago" formatted="false">%d hours ago</string>
+    <string name="format_days_ago" formatted="false">%d days ago</string>
+    <string name="format_months_ago" formatted="false">%d months ago</string>
+    <string name="format_years_ago" formatted="false">%d years ago</string>
 
     <string name="create_profile">Create Profile</string>
     <string name="file">File</string>
@@ -40,7 +40,7 @@
     <string name="url">URL</string>
     <string name="import_from_url">Import from URL</string>
     <string name="external">External</string>
-    <string name="format_type_unsaved"> formatted="false">%s (Unsaved)</string>
+    <string name="format_type_unsaved" formatted="false">%s (Unsaved)</string>
 
     <string name="application_broken">Application Broken</string>
     <string name="application_crashed">Application Crashed</string>
@@ -78,8 +78,8 @@
     <string name="invalid_url">Invalid URL</string>
     <string name="loading">Loading</string>
 
-    <string name="format_fetching_configuration"> formatted="false">Fetching configuration from \'%s\'</string>
-    <string name="format_fetching_provider"> formatted="false">Fetching provider \'%s\'</string>
+    <string name="format_fetching_configuration" formatted="false">Fetching configuration from \'%s\'</string>
+    <string name="format_fetching_provider" formatted="false">Fetching provider \'%s\'</string>
     <string name="initializing">Initializing</string>
     <string name="verifying">Verifying</string>
 
@@ -270,11 +270,11 @@
     <string name="save">Save</string>
     <string name="delay_test">Delay Test</string>
 
-    <string name="format_provider_type"> formatted="false">%1$s(%2$s)</string>
+    <string name="format_provider_type" formatted="false">%1$s(%2$s)</string>
     <string name="rule">Rule</string>
     <string name="http">HTTP</string>
     <string name="compatible">Compatible</string>
-    <string name="format_update_provider_failure"> formatted="false">Update %1$s: %2$s</string>
+    <string name="format_update_provider_failure" formatted="false">Update %1$s: %2$s</string>
     <string name="update_all">Update All</string>
 
     <string name="close">Close</string>
@@ -322,10 +322,10 @@
     <string name="import_asn_file">Import ASN Database</string>
     <string name="geofile_import_failed">Import failed</string>
     <string name="geofile_unknown_db_format">Unknown Database format</string>
-    <string name="geofile_unknown_db_format_message"> formatted="false">Only %1$s are supported</string>
-    <string name="geofile_imported"> formatted="false">%1$s imported</string>
-    <string name="toast_profile_updated_complete"> formatted="false">Update profile %s completed</string>
-    <string name="toast_profile_updated_failed"> formatted="false">Update profile %1$s failed: %2$s</string>
+    <string name="geofile_unknown_db_format_message" formatted="false">Only %1$s are supported</string>
+    <string name="geofile_imported" formatted="false">%1$s imported</string>
+    <string name="toast_profile_updated_complete" formatted="false">Update profile %s completed</string>
+    <string name="toast_profile_updated_failed" formatted="false">Update profile %1$s failed: %2$s</string>
     <string name="external_control_activity">External Control</string>
     <string name="external_control_started">LinkVPN service started</string>
     <string name="external_control_stopped">LinkVPN service stopped</string>
@@ -337,7 +337,7 @@
     <string name="linkvpn_tap_to_connect">Tap to connect</string>
     <string name="linkvpn_tap_to_disconnect">Tap to disconnect</string>
     <string name="linkvpn_connecting">Connecting…</string>
-    <string name="linkvpn_connecting_time"> formatted="false">Encrypted · %1$s</string>
+    <string name="linkvpn_connecting_time" formatted="false">Encrypted · %1$s</string>
     <string name="linkvpn_tap_to_protect">Tap the button to start protection</string>
     <string name="linkvpn_upload">Upload</string>
     <string name="linkvpn_download">Download</string>
@@ -425,7 +425,7 @@
     <string name="hc_internet_speed_test">Internet speed test</string>
     <string name="hc_log_out">Log out</string>
     <string name="hc_recommended_and_rewarded">Recommended and rewarded</string>
-    <string name="hc_after_your_friend_installs_the_app"> formatted="false">After your friend installs the App and fills in your invitation code, the recommendation is considered successful; you will receive a 20% commission for each successful recommendation! Valid forever!</string>
+    <string name="hc_after_your_friend_installs_the_app" formatted="false">After your friend installs the App and fills in your invitation code, the recommendation is considered successful; you will receive a 20% commission for each successful recommendation! Valid forever!</string>
     <string name="hc_share_via_link">Share via link</string>
     <string name="hc_successfully_recommended">Successfully recommended</string>
     <string name="hc_accumulated_gains">Accumulated gains</string>
@@ -436,7 +436,7 @@
     <string name="hc_readingxasdjfkl_asjhklfjaskjdfkl_a">Readingxasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;Reading</string>
     <string name="hc_copy_link">Copy link</string>
     <string name="hc_wechat_alipay_ssssss">WeChat Alipay ssssss</string>
-    <string name="hc_handling_fee_2"> formatted="false">Handling fee: 2%</string>
+    <string name="hc_handling_fee_2" formatted="false">Handling fee: 2%</string>
     <string name="hc_read_read_read_read_read_read_read">Read read read read read read read read read try try</string>
     <string name="hc_subscription_details">Subscription details</string>
     <string name="hc_payment_cycle">payment cycle</string>
@@ -444,12 +444,12 @@
     <string name="hc_germany_frankfurt_free">Germany - Frankfurt - Free</string>
     <string name="hc_ban_bittorrent">Ban BitTorrent</string>
     <string name="hc_1_month">1 month</string>
-    <string name="hc_10_off"> formatted="false">10% off</string>
+    <string name="hc_10_off" formatted="false">10% off</string>
     <string name="hc_1_quarter">1 quarter</string>
-    <string name="hc_20_off"> formatted="false">20% off</string>
-    <string name="hc_22_off"> formatted="false">22% off</string>
+    <string name="hc_20_off" formatted="false">20% off</string>
+    <string name="hc_22_off" formatted="false">22% off</string>
     <string name="hc_1_year">1 year</string>
-    <string name="hc_5_1_off"> formatted="false">5.1% off</string>
+    <string name="hc_5_1_off" formatted="false">5.1% off</string>
     <string name="hc_11_quick_and">#11 – Quick and</string>
     <string name="hc_creation_time_2024_11_07_21_18">Creation time: 2024-11-07 21:18</string>
     <string name="hc_current_status_awaiting_reply">Current status: awaiting reply</string>

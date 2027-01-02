@@ -16,6 +16,7 @@ import com.github.kr328.clash.design.ui.ToastDuration
 import com.github.kr328.clash.util.startClashService
 import com.github.kr328.clash.util.stopClashService
 import com.github.kr328.clash.util.withClash
+import com.github.kr328.clash.util.SubscriptionConverter
 import com.github.kr328.clash.util.withProfile
 import com.github.kr328.clash.core.bridge.*
 import com.github.kr328.clash.core.model.FetchStatus
@@ -556,12 +557,30 @@ class MainActivity : BaseActivity<MainDesign>() {
                     //val uuid: UUID = create(Profile.Type.Url,subData?.plan?.name ?: "VPN",newULR)
 
                     launch {
+                        val name = subData?.plan?.name ?: "VPN"
                         val uuid2 = withProfile {
-                            val type = Profile.Type.Url
-                            val name = subData?.plan?.name ?: "VPN"
-
-                            create(type, name).also {
-                                patch(it, name, newULR, 0)
+                            // Hotfix: panel clash converter drops vless-reality (proxies: []),
+                            // default format = vless:// links mihomo cannot parse -> normalize client-side.
+                            val flagUrl = suburl + if (suburl.contains("?")) "&flag=clash" else "?flag=clash"
+                            val yaml = try {
+                                SubscriptionConverter.convert(SubscriptionConverter.fetch(flagUrl))
+                                    ?: SubscriptionConverter.convert(SubscriptionConverter.fetch(suburl))
+                            } catch (e: Exception) {
+                                println("subscription convert failed: ${e.message}")
+                                null
+                            }
+                            if (yaml != null) {
+                                val uuid = create(Profile.Type.File, name)
+                                java.io.File(filesDir, "pending/$uuid/config.yaml").apply {
+                                    parentFile?.mkdirs()
+                                    writeText(yaml)
+                                }
+                                patch(uuid, name, suburl, 0)
+                                uuid
+                            } else {
+                                create(Profile.Type.Url, name).also {
+                                    patch(it, name, newULR, 0)
+                                }
                             }
                         }
 
@@ -674,10 +693,18 @@ class MainActivity : BaseActivity<MainDesign>() {
                 if (it.action == FetchStatus.Action.Verifying) {
                     //验证通过
                     CoroutineScope(Dispatchers.IO).launch {
-                        //选中节点
-                        activeProfile()
-                        //自动开启订阅
-                        startServer()
+                        try {
+                            //选中节点
+                            activeProfile()
+                            //自动开启订阅
+                            startServer()
+                        } catch (e: Exception) {
+                            println("activeProfile/startServer failed: ${e.message}")
+                            withContext(Dispatchers.Main) {
+                                LoadingDialog.hide()
+                                design?.showExceptionToast(this@MainActivity.getString(R.string.hc_failed_to_initialize_node_data_ple))
+                            }
+                        }
                     }
                 }else{
                     //请求中
@@ -806,7 +833,15 @@ class MainActivity : BaseActivity<MainDesign>() {
 
     private suspend fun activeProfile(){
         withProfile {
-            setActive(queryAll().first())
+            // Hotfix guard: imported row lands async after commit; wait instead of throwing on empty.
+            var target: com.github.kr328.clash.service.model.Profile? = null
+            for (i in 0 until 20) {
+                target = queryAll().firstOrNull { it.imported }
+                if (target != null) break
+                delay(300)
+            }
+            if (target != null) setActive(target)
+            else error("no imported profile after commit")
         }
 
     }

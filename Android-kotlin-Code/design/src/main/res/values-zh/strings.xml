@@ -33,9 +33,9 @@
     <string name="external">外部</string>
     <string name="file">文件</string>
     <string name="file_exported">文件已导出</string>
-    <string name="format_minutes"> formatted="false">%d 分钟</string>
-    <string name="format_profile_activated"> formatted="false">%s 已激活</string>
-    <string name="format_traffic_forwarded"> formatted="false">%s 已转发</string>
+    <string name="format_minutes" formatted="false">%d 分钟</string>
+    <string name="format_profile_activated" formatted="false">%s 已激活</string>
+    <string name="format_traffic_forwarded" formatted="false">%s 已转发</string>
     <string name="global_mode">全局模式</string>
     <string name="history">历史</string>
     <string name="import_from_file">从文件导入</string>
@@ -116,7 +116,7 @@
     <string name="error">错误</string>
     <string name="debug">调试</string>
     <string name="silent">停用</string>
-    <string name="format_elements"> formatted="false">%d 个条目</string>
+    <string name="format_elements" formatted="false">%d 个条目</string>
     <string name="strategy">策略</string>
     <string name="enhanced_mode">增强模式</string>
     <string name="name_server">名称服务器</string>
@@ -150,12 +150,12 @@
     <string name="browse_configuration_providers">浏览配置文件和外部资源</string>
     <string name="rename">重命名</string>
     <string name="file_name">文件名</string>
-    <string name="format_type_unsaved"> formatted="false">%s (未保存)</string>
-    <string name="format_minutes_ago"> formatted="false">%d 分钟前</string>
-    <string name="format_hours_ago"> formatted="false">%d 小时前</string>
-    <string name="format_days_ago"> formatted="false">%d 天前</string>
-    <string name="format_months_ago"> formatted="false">%d 月前</string>
-    <string name="format_years_ago"> formatted="false">%d 年前</string>
+    <string name="format_type_unsaved" formatted="false">%s (未保存)</string>
+    <string name="format_minutes_ago" formatted="false">%d 分钟前</string>
+    <string name="format_hours_ago" formatted="false">%d 小时前</string>
+    <string name="format_days_ago" formatted="false">%d 天前</string>
+    <string name="format_months_ago" formatted="false">%d 月前</string>
+    <string name="format_years_ago" formatted="false">%d 年前</string>
     <string name="system_proxy">系统代理</string>
     <string name="system_proxy_summary">为 VpnService 附加 HTTP 代理</string>
     <string name="dont_modify">不修改</string>
@@ -171,8 +171,8 @@
     <string name="auto_update_minutes">自动更新 (分钟)</string>
     <string name="profile_url">配置 URL</string>
     <string name="should_not_be_blank">不能为空</string>
-    <string name="format_fetching_configuration"> formatted="false">正在从 %s 下载配置文件</string>
-    <string name="format_fetching_provider"> formatted="false">正在下载外部资源 %s</string>
+    <string name="format_fetching_configuration" formatted="false">正在从 %s 下载配置文件</string>
+    <string name="format_fetching_provider" formatted="false">正在下载外部资源 %s</string>
     <string name="initializing">正在初始化</string>
     <string name="verifying">正在校验</string>
     <string name="force_enable">强制启用</string>
@@ -185,11 +185,11 @@
     <string name="more">更多</string>
     <string name="save">保存</string>
     <string name="delay_test">延迟测试</string>
-    <string name="format_provider_type"> formatted="false">%1$s(%2$s)</string>
+    <string name="format_provider_type" formatted="false">%1$s(%2$s)</string>
     <string name="rule">规则</string>
     <string name="http">HTTP</string>
     <string name="compatible">兼容</string>
-    <string name="format_update_provider_failure"> formatted="false">更新 %1$s: %2$s</string>
+    <string name="format_update_provider_failure" formatted="false">更新 %1$s: %2$s</string>
     <string name="update_all">更新全部</string>
     <string name="proxy_empty_tips">没有数据</string>
     <string name="reverse">反转</string>
@@ -243,10 +243,10 @@
     <string name="import_country_file">导入 Country 数据库</string>
     <string name="geofile_import_failed">导入失败</string>
     <string name="geofile_unknown_db_format">数据库类型错误</string>
-    <string name="geofile_unknown_db_format_message"> formatted="false">只支持 %1$s 格式的Geo数据库</string>
-    <string name="geofile_imported"> formatted="false">%1$s 已导入</string>
-    <string name="toast_profile_updated_complete"> formatted="false">更新配置 %s 成功</string>
-    <string name="toast_profile_updated_failed"> formatted="false">更新配置 %1$s 失败: %2$s</string>
+    <string name="geofile_unknown_db_format_message" formatted="false">只支持 %1$s 格式的Geo数据库</string>
+    <string name="geofile_imported" formatted="false">%1$s 已导入</string>
+    <string name="toast_profile_updated_complete" formatted="false">更新配置 %s 成功</string>
+    <string name="toast_profile_updated_failed" formatted="false">更新配置 %1$s 失败: %2$s</string>
     <string name="external_control_activity">外部控制</string>
     <string name="external_control_started">VPN服务已启动</string>
     <string name="external_control_stopped">VPN服务已停止</string>
@@ -258,7 +258,7 @@
     <string name="linkvpn_tap_to_connect">点击连接</string>
     <string name="linkvpn_tap_to_disconnect">点击断开</string>
     <string name="linkvpn_connecting">正在连接…</string>
-    <string name="linkvpn_connecting_time"> formatted="false">已加密 · 连接 %1$s</string>
+    <string name="linkvpn_connecting_time" formatted="false">已加密 · 连接 %1$s</string>
     <string name="linkvpn_tap_to_protect">点击上方按钮，一键开启保护</string>
     <string name="linkvpn_upload">上传</string>
     <string name="linkvpn_download">下载</string>
@@ -345,7 +345,7 @@
     <string name="hc_internet_speed_test">网速测试</string>
     <string name="hc_log_out">退出登录</string>
     <string name="hc_recommended_and_rewarded">推荐有奖</string>
-    <string name="hc_after_your_friend_installs_the_app"> formatted="false">好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！</string>
+    <string name="hc_after_your_friend_installs_the_app" formatted="false">好友安装App后，填写您的邀请码，即算推荐成功；当其每次推荐成功，您均可获得 20% 的佣金！永久有效！</string>
     <string name="hc_share_via_link">通过链接分享</string>
     <string name="hc_successfully_recommended">成功推荐</string>
     <string name="hc_accumulated_gains">累计获得</string>
@@ -356,7 +356,7 @@
     <string name="hc_readingxasdjfkl_asjhklfjaskjdfkl_a">读书xasdjfkl;asjhklfjaskjdfkl;ajskldfjklasjdfkl;jl;kjlk;读书读的</string>
     <string name="hc_copy_link">复制链接</string>
     <string name="hc_wechat_alipay_ssssss">微信支付宝ssssss</string>
-    <string name="hc_handling_fee_2"> formatted="false">手续费:2%</string>
+    <string name="hc_handling_fee_2" formatted="false">手续费:2%</string>
     <string name="hc_read_read_read_read_read_read_read">读书读读书读读书读读书读读试试试试</string>
     <string name="hc_subscription_details">订阅详情</string>
     <string name="hc_payment_cycle">付款周期</string>
