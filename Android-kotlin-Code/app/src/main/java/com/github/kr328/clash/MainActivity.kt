@@ -510,6 +510,12 @@ class MainActivity : BaseActivity<MainDesign>() {
 
     private suspend fun MainDesign.startClash() {
 
+        // upgrade guard: drop stale converter profiles so subscription is re-parsed with current rules
+        if (PreferenceManager.forceReimport) {
+            withProfile { queryAll().forEach { delete(it.uuid) } }
+            PreferenceManager.forceReimport = false
+        }
+
         //删除所有节点
         withProfile {
             var allProfiles = queryAll()

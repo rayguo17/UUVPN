@@ -59,6 +59,19 @@ object PreferenceManager {
 
     fun displayNodeName(v: String): String = if (isAutoNode(v)) autoNodeLabel() else v
 
+    // upgrade guard: converter-built File profiles must be re-imported after app upgrade
+    var forceReimport: Boolean
+        get() = prefs.getBoolean("force_reimport", false)
+        set(value) {
+            prefs.edit().putBoolean("force_reimport", value).apply()
+        }
+
+    var lastVersionCode: Int
+        get() = prefs.getInt("last_version_code", 0)
+        set(value) {
+            prefs.edit().putInt("last_version_code", value).apply()
+        }
+
     var loginemail: String
         get() = prefs.getString("loginemail", "") ?: ""
         set(value) {

@@ -24,6 +24,10 @@ class MainApplication : Application() {
 
         PreferenceManagerServer.init(this)
         PreferenceManager.init(this)
+        if (PreferenceManager.lastVersionCode != BuildConfig.VERSION_CODE) {
+            PreferenceManager.forceReimport = true
+            PreferenceManager.lastVersionCode = BuildConfig.VERSION_CODE
+        }
         com.github.kr328.clash.network.ApiContext.init(this)
 
         Global.init(this)
