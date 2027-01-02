@@ -9,6 +9,7 @@ import com.github.kr328.clash.core.model.Proxy
 import com.github.kr328.clash.design.PreferenceManager
 import com.github.kr328.clash.design.ProxyDesign
 import com.github.kr328.clash.design.model.ProxyState
+import com.github.kr328.clash.design.ui.ToastDuration
 import com.github.kr328.clash.util.withClash
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.GlobalScope
@@ -43,7 +44,12 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         //刷新所以Groups
         //design.requests.send(ProxyDesign.Request.ReloadAll)
 
-        design.requests.send(ProxyDesign.Request.Reload(0))
+        // crash fix: service stopped => names empty; Reload(0) would index out of bounds
+        if (names.isNotEmpty()) {
+            design.requests.send(ProxyDesign.Request.Reload(0))
+        } else {
+            design.showToast(R.string.linkvpn_nodes_need_connection, ToastDuration.Long)
+        }
 
         while (isActive) {
             select<Unit> {
@@ -77,6 +83,7 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                         }
                         is ProxyDesign.Request.Reload -> {
                             launch {
+                                if (it.index !in names.indices) return@launch
                                 design.urlTesting = false
                                 val group = reloadLock.withPermit {
                                     withClash {
@@ -89,7 +96,7 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                                 println(">>>>>>>>>>>> ${names}")
                                 println(">>>>>>>>>>>> ${it.index} group: "+group + "  ${group.type.name}  ${group.proxies.size}")
 
-                                if (group.proxies.first().name == "GLOBAL"){
+                                if (group.proxies.firstOrNull()?.name == "GLOBAL"){
                                     println(">>>>>>>>>>>> GLOBAL ")
                                 }
 
