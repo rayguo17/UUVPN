@@ -456,8 +456,6 @@
     <string name="hc_submission_failed">提交失败</string>
     <string name="hc_this_subscription_is_valid_for_a_l">该订阅长期有效</string>
     <string name="hc_expiration_time_formattimestamp_ap">到期时间：%1$s</string>
-    <string name="hc_used_string_format">已用 ${String.format(</string>
-    <string name="hc_usd_gb_total_total_gb">, usd)}GB/总计 ${total}GB</string>
     <string name="hc_not_subscribed_to_any_package">未订阅任何套餐</string>
     <string name="hc_expired">已过期</string>
     <string name="hc_0gb_used_0gb_total">已用 0GB/总计 0GB</string>

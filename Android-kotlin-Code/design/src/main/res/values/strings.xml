@@ -536,8 +536,6 @@
     <string name="hc_submission_failed">Submission failed</string>
     <string name="hc_this_subscription_is_valid_for_a_l">This subscription is valid for a long time</string>
     <string name="hc_expiration_time_formattimestamp_ap">Expiration time: %1$s</string>
-    <string name="hc_used_string_format">Used ${String.format(</string>
-    <string name="hc_usd_gb_total_total_gb">, usd)}GB/total ${total}GB</string>
     <string name="hc_not_subscribed_to_any_package">Not subscribed to any package</string>
     <string name="hc_expired">Expired</string>
     <string name="hc_0gb_used_0gb_total">0GB used/0GB total</string>
