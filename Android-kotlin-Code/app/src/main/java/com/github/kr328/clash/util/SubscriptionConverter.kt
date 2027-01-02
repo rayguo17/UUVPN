@@ -33,7 +33,7 @@ object SubscriptionConverter {
     /** Returns clash yaml text, or null when input is neither usable yaml nor convertible links. */
     fun convert(raw: ByteArray): String? {
         val text = String(raw, Charsets.UTF_8).trim()
-        if (text.contains("proxies:") && !text.contains("proxies: []")) return withDohRules(text)
+        if (text.contains("proxies:") && !text.contains("proxies: []")) return injectRealityFields(withDohRules(text))
         val decoded = try {
             String(Base64.decode(text, Base64.DEFAULT), Charsets.UTF_8)
         } catch (e: IllegalArgumentException) {
@@ -70,6 +70,26 @@ object SubscriptionConverter {
         if (idx < 0) return yaml
         val insert = idx + "rules:".length
         return yaml.substring(0, insert) + "\n" + DOH_RULES.joinToString("\n") { "  - $it" } + yaml.substring(insert)
+    }
+
+    /**
+     * Defensive injection (PM-directed, panel-independent): reality proxies missing
+     * client-fingerprint / support-x25519mlkem768 always fail (uTLS error / REALITY auth failed).
+     * Same caliber as the manifest yaml generator (V1Config): fp at proxy level, mlkem inside reality-opts.
+     */
+    private fun injectRealityFields(yaml: String): String {
+        val blockRe = Regex("(?m)^  - name:.*?(?=^  - name:|^proxy-groups:|^rules:|\\z)", RegexOption.DOT_MATCHES_ALL)
+        return blockRe.replace(yaml) { m ->
+            var b = m.value
+            if (!b.contains("reality-opts:")) return@replace b
+            if (!b.contains("client-fingerprint:")) {
+                b = b.replace("    reality-opts:", "    client-fingerprint: chrome\n    reality-opts:")
+            }
+            if (!b.contains("support-x25519mlkem768")) {
+                b = b.replace("    reality-opts:", "    reality-opts:\n      support-x25519mlkem768: true")
+            }
+            b
+        }
     }
 
     private fun q(s: String): String = "\"" + s.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
@@ -109,6 +129,8 @@ object SubscriptionConverter {
                     sb.append("    reality-opts:\n")
                     sb.append("      public-key: ").append(pbk).append('\n')
                     sb.append("      short-id: ").append(sid).append('\n')
+                    // defensive injection (PM): panel templates may omit fp/mlkem -> Reality always fails
+                    sb.append("      support-x25519mlkem768: true\n")
                 }
             }
             val alpn = p["alpn"] ?: ""
