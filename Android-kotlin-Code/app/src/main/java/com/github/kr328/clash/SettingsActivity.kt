@@ -28,6 +28,8 @@ class SettingsActivity : BaseActivity<SettingsDesign>() {
                             startActivity(MetaFeatureSettingsActivity::class.intent)
                         SettingsDesign.Request.StartLanguage ->
                             com.github.kr328.clash.design.LanguageSheet.show(this@SettingsActivity)
+                        SettingsDesign.Request.StartLogs ->
+                            startActivity(LogcatActivity::class.intent)
                     }
                 }
             }

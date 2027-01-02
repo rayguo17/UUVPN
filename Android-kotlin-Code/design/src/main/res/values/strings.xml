@@ -363,6 +363,8 @@
     <string name="linkvpn_privacy_terms">Privacy Policy &amp; Terms of Service</string>
     <string name="linkvpn_and">" and "</string>
     <string name="linkvpn_plan_usage">Used %1$s GB / Total %2$s GB</string>
+    <string name="linkvpn_logs">Logs &amp; diagnostics</string>
+    <string name="linkvpn_settings_list">App settings</string>
     <string name="clash_wiki"></string>
     <string name="hc_sure">Sure</string>
     <string name="hc_cancel">Cancel</string>

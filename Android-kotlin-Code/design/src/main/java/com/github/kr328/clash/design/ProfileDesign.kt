@@ -39,6 +39,7 @@ class ProfileDesign (context: Context) : Design<ProfileDesign.Request>(context) 
         OpenMyInvites,
         OpenCustomView,
         OpenMyGongdan,
+        OpenSettingsList,
         OpenLogout,
         OpenGSettings,
         OpenCustomViewIPtest,

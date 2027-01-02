@@ -284,6 +284,8 @@
     <string name="linkvpn_privacy_terms">《隐私政策》及《用户协议》</string>
     <string name="linkvpn_and">及</string>
     <string name="linkvpn_plan_usage">已用 %1$s GB／总计 %2$s GB</string>
+    <string name="linkvpn_logs">日志与诊断</string>
+    <string name="linkvpn_settings_list">应用设置</string>
     <string name="hc_sure">确定</string>
     <string name="hc_cancel">取消</string>
     <string name="hc_hint">提示</string>

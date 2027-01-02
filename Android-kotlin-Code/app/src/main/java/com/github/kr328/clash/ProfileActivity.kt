@@ -73,6 +73,8 @@ class ProfileActivity  : BaseActivity<ProfileDesign>()  {
 
                             } */
 
+                        ProfileDesign.Request.OpenSettingsList ->
+                            startActivity(SettingsActivity::class.intent)
                         ProfileDesign.Request.OpenLogout -> {
                             showCustomDialog(
                                 title = getString(R.string.hc_hint),

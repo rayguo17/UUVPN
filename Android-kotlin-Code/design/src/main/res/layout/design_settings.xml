@@ -37,6 +37,14 @@
                     app:text="@string/linkvpn_language" />
 
                 <com.github.kr328.clash.design.view.ActionLabel
+                    android:id="@+id/logs_row"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="@{() -> self.request(Request.StartLogs)}"
+                    app:icon="@drawable/ic_baseline_settings"
+                    app:text="@string/linkvpn_logs" />
+
+                <com.github.kr328.clash.design.view.ActionLabel
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:onClick="@{() -> self.request(Request.StartApp)}"

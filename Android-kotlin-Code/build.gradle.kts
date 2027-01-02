@@ -43,8 +43,8 @@ subprojects {
 
             compileSdkVersion(34)
             targetSdkVersion(34)
-            versionName = "4.0.1"
-            versionCode = 423002
+            versionName = "4.0.2"
+            versionCode = 423003
 
             resValue("string", "release_name", "v$versionName")
             resValue("integer", "release_code", "$versionCode")

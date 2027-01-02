@@ -535,6 +535,22 @@
         </android.widget.GridLayout>
         </androidx.cardview.widget.CardView>
 
+        <!-- App settings list entry (language / logs live there; release had no path before 4.0.2) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/linkvpn_settings_list"
+            android:drawableEnd="@drawable/arrow_forward_24px"
+            android:drawablePadding="8dp"
+            android:padding="8dp"
+            android:textColor="@color/lv_text_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:onClick="@{() -> self.request(Request.OpenSettingsList)}"
+            android:gravity="center_vertical"
+            android:textSize="16sp"
+            android:background="?attr/selectableItemBackground" />
+
         <!-- Logout Button -->
         <TextView
             android:layout_width="match_parent"

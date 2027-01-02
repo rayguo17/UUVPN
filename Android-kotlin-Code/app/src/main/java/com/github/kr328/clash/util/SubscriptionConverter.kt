@@ -33,7 +33,7 @@ object SubscriptionConverter {
     /** Returns clash yaml text, or null when input is neither usable yaml nor convertible links. */
     fun convert(raw: ByteArray): String? {
         val text = String(raw, Charsets.UTF_8).trim()
-        if (text.contains("proxies:") && !text.contains("proxies: []")) return text
+        if (text.contains("proxies:") && !text.contains("proxies: []")) return withDohRules(text)
         val decoded = try {
             String(Base64.decode(text, Base64.DEFAULT), Charsets.UTF_8)
         } catch (e: IllegalArgumentException) {
@@ -52,6 +52,25 @@ object SubscriptionConverter {
     }
 
     private data class Node(val name: String, val yaml: String)
+
+    // Mainland browser DoH/HTTPDNS to CN resolvers egressing DIRECT returns polluted Google IPs;
+    // force common DoH endpoints through the proxy so bypass-DNS apps still get clean answers.
+    private val DOH_RULES = listOf(
+        "DOMAIN-SUFFIX,doh.pub,XBoard",
+        "DOMAIN-SUFFIX,alidns.com,XBoard",
+        "DOMAIN-SUFFIX,dns.google,XBoard",
+        "DOMAIN-SUFFIX,cloudflare-dns.com,XBoard",
+        "DOMAIN-SUFFIX,dns.cloudflare.com,XBoard",
+        "DOMAIN-SUFFIX,doh.360.cn,XBoard",
+    )
+
+    private fun withDohRules(yaml: String): String {
+        if (yaml.contains("doh.pub")) return yaml
+        val idx = yaml.indexOf("rules:")
+        if (idx < 0) return yaml
+        val insert = idx + "rules:".length
+        return yaml.substring(0, insert) + "\n" + DOH_RULES.joinToString("\n") { "  - $it" } + yaml.substring(insert)
+    }
 
     private fun q(s: String): String = "\"" + s.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
 
@@ -182,6 +201,7 @@ object SubscriptionConverter {
             append("    type: select\n")
             append("    proxies: [自动选择, 故障转移, DIRECT]\n")
             append("rules:\n")
+            DOH_RULES.forEach { append("  - ").append(it).append('\n') }
             append("  - GEOIP,CN,DIRECT\n")
             append("  - MATCH,XBoard\n")
         }
