@@ -208,7 +208,13 @@ class ServerListAdapter(private val surface: Surface,
 
             //holder.signal.setImageResource(server.signalRes)
 
-            if ( server.proxy.delay > 5000){
+            if ( server.proxy.delay < 0) {
+                // offline sheet: untested — dash, grey signal
+                val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
+                holder.signal.setImageResource(resourcelow)
+                holder.latency.text = " —"
+                holder.latency.setTextColor(Color.parseColor("#6b6d6a"))
+            } else if ( server.proxy.delay > 5000){
                 val resourcelow = holder.itemView.context.resources.getIdentifier("ic_signal_no", "drawable", holder.itemView.context.packageName)
                 holder.signal.setImageResource(resourcelow)
             }else if (server.proxy.delay >= 1000  && server.proxy.delay < 5000){
@@ -225,10 +231,12 @@ class ServerListAdapter(private val surface: Surface,
                 holder.signal.setImageResource(resourcelow)
             }
 
-            if (server.delayText.length > 0){
-                holder.latency.text =  " ${server.delayText}ms"
-            }else{
-                holder.latency.text =  " 0ms"
+            if (server.proxy.delay >= 0) {
+                if (server.delayText.length > 0){
+                    holder.latency.text =  " ${server.delayText}ms"
+                }else{
+                    holder.latency.text =  " 0ms"
+                }
             }
 
             if (server.selected)

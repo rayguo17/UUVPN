@@ -39,14 +39,45 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent" android:layout_marginTop="90dp">
 
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/recycler_view"
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/offline_hint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginEnd="12dp"
+                    android:layout_marginTop="8dp"
+                    android:padding="10dp"
+                    android:background="@color/lv_chip_bg"
+                    android:textColor="@color/lv_link"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    android:text="@string/linkvpn_nodes_offline_hint" />
+
+                <TextView
+                    android:id="@+id/group_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/lv_link"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recycler_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
                 android:clipToPadding="false"
                 android:layout_marginTop="10dp"
                 android:scrollIndicators="right"
                 android:scrollbars="vertical" />
+            </LinearLayout>
         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 
 

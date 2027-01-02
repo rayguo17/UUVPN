@@ -59,6 +59,19 @@ class ProxyDesign(
 
     override val root: View = binding.root
 
+    /** spec v5: offline sheet visuals — greyed speed test + top hint row. */
+    fun setOfflineMode(offline: Boolean) {
+        binding.urlTestView.alpha = if (offline) 0.4f else 1f
+        binding.urlTestFloatView.alpha = if (offline) 0.4f else 1f
+        binding.offlineHint.visibility = if (offline) View.VISIBLE else View.GONE
+    }
+
+    /** spec v5: group-name label (PROXY / XBoard) shown in both connection states. */
+    fun setGroupLabel(name: String) {
+        binding.groupLabel.text = name
+        binding.groupLabel.visibility = View.VISIBLE
+    }
+
 
     private lateinit var recyclerView: RecyclerView
     private lateinit var adapter: ServerListAdapter

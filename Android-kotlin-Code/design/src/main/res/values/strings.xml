@@ -367,6 +367,8 @@
     <string name="linkvpn_settings_list">App settings</string>
     <string name="linkvpn_nodes_need_connection">Connect to load the node list</string>
     <string name="linkvpn_nodes">Nodes</string>
+    <string name="linkvpn_speedtest_need_connection">Connect to run a speed test</string>
+    <string name="linkvpn_nodes_offline_hint">Not connected · your pick is saved and takes effect on connect</string>
     <string name="clash_wiki"></string>
     <string name="hc_sure">Sure</string>
     <string name="hc_cancel">Cancel</string>

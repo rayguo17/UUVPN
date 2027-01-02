@@ -493,7 +493,7 @@ class MainActivity : BaseActivity<MainDesign>() {
 
         withProfile {
             setProfileName(queryActive()?.name)
-            setSelectNodeName(PreferenceManager.selectnodeName )
+            setSelectNodeName(PreferenceManager.displayNodeName(PreferenceManager.selectnodeName))
             setSubscriptionEmpty(queryAll().isEmpty())
         }
     }
@@ -547,6 +547,14 @@ class MainActivity : BaseActivity<MainDesign>() {
             }
             commit(uuid, null)
             setActive(queryAll().first { it.uuid == uuid })
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // spec v5: node card mirrors offline picks when returning from the sheet
+        CoroutineScope(Dispatchers.Main).launch {
+            design?.setSelectNodeName(PreferenceManager.displayNodeName(PreferenceManager.selectnodeName))
         }
     }
 

@@ -68,7 +68,7 @@ class ConnectionRingView @JvmOverloads constructor(
         if (d <= 0f) return
         val s = resources.getDimension(R.dimen.lv_ring_width)
         // spec v2.1: reserve inset so breath scale + glow stay inside view bounds
-        val inset = resources.getDimension(R.dimen.lv_ring_inset)
+        val inset = maxOf(resources.getDimension(R.dimen.lv_ring_inset), d * 0.06f)
         val usable = d - 2 * inset
         val cx = d / 2f
         val cy = d / 2f
@@ -142,7 +142,7 @@ class ConnectionRingView @JvmOverloads constructor(
         val d = minOf(width, height).toFloat()
         if (d <= 0f) return
         val s = resources.getDimension(R.dimen.lv_ring_width)
-        val inset = resources.getDimension(R.dimen.lv_ring_inset)
+        val inset = maxOf(resources.getDimension(R.dimen.lv_ring_inset), d * 0.06f)
         val usable = d - 2 * inset
         val cx = width / 2f
         val cy = height / 2f

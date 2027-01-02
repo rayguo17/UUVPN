@@ -26,10 +26,10 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
     override suspend fun main() {
         val mode = withClash { queryOverride(Clash.OverrideSlot.Session).mode }
         val names = withClash { queryProxyGroupNames(uiStore.proxyExcludeNotSelectable) }
-        // offline mode: core stopped => read nodes from the imported profile yaml on disk
-        val offlineNodes = if (names.isEmpty()) ProfileNodes.readActive(this) else emptyList()
-        val offline = offlineNodes.isNotEmpty()
-        val displayNames = if (offline) listOf(getString(R.string.linkvpn_nodes)) else names
+        // offline mode: core stopped => mirror online list from imported profile yaml (spec v5)
+        val sheet = if (names.isEmpty()) ProfileNodes.readActive(this) else null
+        val offline = sheet != null && sheet.nodes.isNotEmpty()
+        val displayNames = if (offline) listOf(sheet!!.groupName ?: getString(R.string.linkvpn_nodes)) else names
         val states = MutableList(displayNames.size) { ProxyState("?") }
         val unorderedStates = displayNames.indices.map { displayNames[it] to states[it] }.toMap()
         val reloadLock = Semaphore(10)
@@ -44,6 +44,7 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
         )
 
         setContentDesign(design)
+        design.setGroupLabel(displayNames[0])
 
 
         //刷新所以Groups
@@ -51,9 +52,13 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
 
         // crash fix: service stopped => names empty; Reload(0) would index out of bounds
         if (offline) {
-            val st = ProxyState(PreferenceManager.selectnodeName.ifEmpty { "?" })
+            val saved = PreferenceManager.selectnodeName
+            val nowName = if (saved.isNotEmpty() && !PreferenceManager.isAutoNode(saved) && sheet!!.nodes.any { it.name == saved })
+                saved else sheet!!.nodes.first().name
+            val st = ProxyState(nowName)
             states[0] = st
-            design.updateGroup(0, offlineNodes, true, st, mapOf(displayNames[0] to st))
+            design.updateGroup(0, sheet.nodes, true, st, mapOf(displayNames[0] to st))
+            design.setOfflineMode(true)
             design.finishreferesh()
         } else if (names.isNotEmpty()) {
             design.requests.send(ProxyDesign.Request.Reload(0))
@@ -171,7 +176,7 @@ class ProxyActivity : BaseActivity<ProxyDesign>() {
                         is ProxyDesign.Request.UrlTest -> {
                             launch {
                                 if (offline) {
-                                    design.showToast(R.string.linkvpn_nodes_need_connection, ToastDuration.Long)
+                                    design.showToast(R.string.linkvpn_speedtest_need_connection, ToastDuration.Long)
                                     return@launch
                                 }
                                 withClash {

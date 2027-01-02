@@ -119,7 +119,14 @@ class ProxyAdapter(
             proxyName.text = current.proxy.name
             //proxySubName.setColorFilter(ContextCompat.getColor(context, R.color.yourColor), PorterDuff.Mode.SRC_IN)
 
-            if (current.proxy.delay > 10000){
+            if (current.proxy.delay < 0) {
+                // offline sheet: untested, no fake 0ms
+                proxyLatency.text = "—"
+                proxyLatency.setTextColor(Color.parseColor("#6b6d6a"))
+                proxySubName.text = current.proxy.subtitle
+                proxySubName.setTextColor(Color.parseColor("#6b6d6a"))
+                proxySubName.setCompoundDrawablesWithIntrinsicBounds(drawableStartGray, null, null, null)
+            } else if (current.proxy.delay > 10000){
                 proxySubName.text = itemView.context.getString(R.string.hc_time_out) //current.proxy.subtitle
                 proxySubName.setTextColor(Color.parseColor("#6b6d6a"))
                 proxySubName.setCompoundDrawablesWithIntrinsicBounds(drawableStartGray, null, null, null)
